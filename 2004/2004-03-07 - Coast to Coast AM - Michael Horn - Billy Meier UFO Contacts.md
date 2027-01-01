@@ -263,7 +263,13 @@ All right, good.
 And he said, "I find the photographs themselves credible. They're good photographs. They appear to represent a real phenomenon. The story that some farmer in Switzerland is on a first-name basis with dozens of aliens who come to visit him, I find that incredible."
 
 [00:26:47] Art Bell:  
-Well, so do I. Yeah, but from Malin, that's quite a statement.
+Well, so do I.
+
+[00:26:48] Michael Horn:  
+Yeah.
+
+[00:26:48] Art Bell:  
+But from Malin, that's quite a statement, because
 
 [00:26:51] Michael Horn:  
 Well, he goes on. He says, "But I find the photographs more credible. They're reasonable evidence of something. What that something is, I don't know. If the photographs are hoaxes, then I am intrigued by the quality of the hoax. How did he do it? I'm always interested in seeing a master at work." Now, let's just jump. Since we're talking about people that looked at the photos, there was a man whose name was Wally Gentleman, and Wally was apparently a major player in the special effects world in films. He was the director of special effects on the Canadian Film Board. He was the director of special photographic effects for Kubrick's 2001. He had seen Meier’s eight-millimeter film segments,
@@ -340,10 +346,10 @@ You know, and
 But did she?
 
 [00:30:26] Michael Horn:  
-She came out afterwards, after they separated, divorced, and said, "Oh, it's all a fake. He he faked it." Unfortunately for her, there is a recording and a video of her talking about the ships and the reality of the whole case prior to that. So what we have to say here is, I don't rest the proof of the case on simply what Billy Meier says or Mrs. the ex Mrs. Meier says, there are higher standards. But I wanted to I want to present that so the people can look at this. I give you a couple photographic experts. Let's just for a second go to this, and then maybe the guy who's who knows that this case is a you know a big hoax, maybe he'll have an answer for this, and maybe also what he'll do is attempt to do what the professional skeptics have attempted and failed to do after three years, and that's to duplicate any of the evidence. So let me quote a little bit here. I told you that metal samples had been turned over to Marcel Vogel at IBM. Correct.
+She came out afterwards, after they separated, divorced, and said, "Oh, it's all a fake. He he faked it." Unfortunately for her, there is a recording and a video of her talking about the ships and the reality of the whole case prior to that. So what we have to say here is, I don't rest the proof of the case on simply what Billy Meier says or Mrs. the ex Mrs. Meier says, there are higher standards. But I wanted to I want to present that so the people can look at this. I give you a couple photographic experts. Let's just for a second go to this, and then maybe the guy who's who knows that this case is a you know a big hoax, maybe he'll have an answer for this, and maybe also what he'll do is attempt to do what the professional skeptics have attempted and failed to do after three years, and that's to duplicate any of the evidence. So let me quote a little bit here. I told you that metal samples had been turned over to Marcel Vogel at IBM.
 
 [00:31:20] Art Bell:  
-Yes.
+Correct, yes.
 
 [00:31:20] Michael Horn:  
 Okay. A little background. At the time, he had been a research chemist for IBM. He'd been there 22 years. He held 32 patents himself. He'd invented the magnetic disc coding memory system that apparently, up until recently, if not still currently, is used in the IBM disc memories. He was a specialist in the conversion of energy inside crystals.
@@ -498,7 +504,19 @@ I would assume some of the photographs. Do you have some?
 Yeah, yeah, we've got all that stuff.
 
 [00:50:23] Art Bell:  
-All right, they're at `www.theyfly.com`, correct? All right, we've got a link to the website on that. But just in case, and for some reason you can't get to it, that's it. `www.theyfly.com`.
+All right, they're at `www.`
+
+[00:50:25] Michael Horn:  
+They fly.
+
+[00:50:25] Art Bell:  
+`theyfly.com`, correct?
+
+[00:50:27] Michael Horn:  
+Right.
+
+[00:50:28] Art Bell:  
+All right, we've got a link to the website on that. But just in case, and for some reason you can't get to it, that's it. `www.theyfly.com`.
 
 [00:50:34] Michael Horn:  
 Now it's possible I'm trying to bring up the website. You know, whenever anybody goes there,
@@ -1493,10 +1511,10 @@ You're a skeptic group.
 Yes, I am.
 
 [01:59:52] Art Bell:  
-Okay.
+Okay. Okay.
 
-[01:59:53] Michael Horn:  
-Okay. That you could duplicate the effect. You're saying is that right, Vaughn?
+[01:59:54] Michael Horn:  
+That you could duplicate the effect, you're saying. Is that right, Vaughn?
 
 [01:59:56] Caller 1 (Vaughn):  
 The effect is what we discussed, but at that expo, you told me, well, it wouldn't make any difference whether or not we duplicated or not, because you're still going to believe that Meier actually had these experiences.
@@ -1652,7 +1670,7 @@ Vaughn, do you believe-
 We expect him to provide those negatives to us too.
 
 [02:05:15] Michael Horn:  
-Vaughn. Did the bomb go off at Hiroshima, even though you weren't there to verify it? You know, you don't have credentials that that come anywhere near all of the experts who've done this. But if you want to focus on the physical evidence, step up to the plate, have the report that matches the kind of examination, duplicate the sounds, and produce the film with the two.
+Vaughn. Did the bomb go off at Hiroshima, even though you weren't there to verify it? You know, you don't have credentials that that come anywhere near all of the experts who've done this. But if you want to focus on the physical evidence, step up to the plate, have the report that matches the kind of examination, duplicate the sounds, and produce the film with the two lights going
 
 [02:05:35] Caller 1 (Vaughn):  
 You keep changing the goalposts. Now, at first, first it was just photos.
@@ -2084,7 +2102,13 @@ Which books?
 The books of the prophecies that were he said something about 1978 or something.
 
 [02:23:38] Michael Horn:  
-Okay. All of that's Wendelle Stevens published the books through a company that I believe was called Genesis III with the Roman numeral three. Does those books exist? Genesis III, as in you know the biblical Genesis term.
+Okay. All of that's Wendelle Stevens published the books through a company that I believe was called Genesis III with the Roman numeral three.
+
+[02:23:48] Caller 4:  
+Do they still exist?
+
+[02:23:48] Michael Horn:  
+Those books, Genesis III, as in you know the biblical Genesis term.
 
 [02:23:52] Art Bell:  
 She's asking if she can still get the book.
@@ -2198,7 +2222,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is. Every now and then I scan my email, you know, sort of looking at what the reaction of the audience is like and all the rest of it. Ha! I kind of like the guy who told me to go to hell. This is left-wing propaganda. I'm turning it off right now. Said go to hell. And then he sent 15 more emails after that about every single word that was said. Oh well, Michael Horn is my guest, and we're talking about the Billy Meier case, an extremely controversial. And as of tonight, perhaps with some of this information, even much now more controversial story, whether you believe it or not, that's up to you. We are but the messenger. Well, Michael, you've made a very impassioned case for Billy Meier, and so I feel like I should give you a chance to hawk your wares. And your wares are a DVD, right?
 
 [02:34:13] Michael Horn:  
-Yes, and the new book will be out. This is what I wanted to say to your listeners about that. There's two books coming out. One is a softcover copy, and one is the hardcover on. And Still They Fly. It will.
+Yes, and the new book will be out. This is what I wanted to say to your listeners about that. There's two books coming out. One is a softcover copy, and one is the hardcover on. And Still They Fly. It will have
 
 [02:34:26] Art Bell:  
 All right, you're going to have to speak up. All of a sudden, you got weak.
@@ -2250,6 +2274,9 @@ This is David from Toronto, Mr. Crawford in the EFnet room. My question for you,
 
 [02:37:24] Michael Horn:  
 There is.
+
+[02:37:25] Art Bell:  
+Very good.
 
 [02:37:25] Caller 7 (David):  
 I'll listen, I'll listen on the air. Thanks.

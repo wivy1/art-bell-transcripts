@@ -359,13 +359,13 @@ I have no answers.
 Well, we know that the three cases that I've just been talking about are so different and they're so bizarre. It is quite obvious that sharp instruments have been used. It's quite obvious that hostile intent has been used because they're all similar in the fact that they're either newborn or they're just born calves.
 
 [00:34:04] Art Bell:  
-Colm, this sounds all sounds more like some kind of horrible ritualistic just killing. I mean, I think a lot of people can wrap their heads around the possibility of whoever, even aliens, doing you know some kind of research, some kind of environmental sampling, whatever. I mean, there's a reason for it then. But wrapping your head around just a horrible horrible killing, ritualistic at that.
+But Colm, this sounds all- all sounds more like some kind of horrible ritualistic just killing. I mean, I think a lot of people can wrap their heads around the possibility of whoever, even aliens, doing you know some kind of research, some kind of environmental sampling, whatever. I mean, there's a reason for it then. But wrapping your head around just a horrible horrible killing, ritualistic at that.
 
 [00:34:32] Colm A. Kelleher:  
 Yeah.
 
 [00:34:32] Art Bell:  
-That doesn't sound good at all. I bet you chewed it over before.
+Mm-mm. That doesn't sound good at all. I bet you chewed it over before.
 
 [00:34:36] Colm A. Kelleher:  
 Yeah, we did. We were we actually never published the first case for several years because it was so obviously bizarre and hostile.
@@ -910,8 +910,8 @@ I'm sorry. The light coming from what?
 [01:10:36] Joyce Hawkes:  
 Grass, the hills, the sky.
 
-[01:10:38] Art Bell:  
-Right. So, so you were in a world.
+[01:10:37] Art Bell:  
+Grass. Oh, grass and hills. All right. So, so you were in a world.
 
 [01:10:41] Joyce Hawkes:  
 I was in a landscape, of a sense, yeah.
@@ -2123,7 +2123,19 @@ Yeah, because I was just thinking, since there's no cure, and you contract it, n
 Well, the answer is I think that she does not contract it, but I wonder, doctor, early in your and by the way, police officers are in real danger every day working with the public of contracting that disease. But early in your career, could you have made that tragic mistake? Could that happen to a healer? In other words, the gift is there. They don't yet be even begin to know how to control it. They encounter somebody with something as serious as HIV, and their own immune system becomes compromised in the process.
 
 [02:29:26] Joyce Hawkes:  
-You know, it's certainly possible, and the most natural healing technique there is is to take someone else's stuff on. We are empathic in that sense. There are lots of teachings in our culture about not doing that, taking you know having boundaries so that you don't take someone else's illness in. But in the Tibetan traditions, the ancient Tibetan texts teach their healers to consciously someone else's pain or illness. They believe that they build in their meditation so much light and energy in their heart space that whatever illness or disease comes in is then transformed.
+You know, it's certainly possible, and the most natural healing technique there is is to take someone else's stuff on. We are empathic in that sense. There are lots of teachings in our culture about not doing that, taking you know having boundaries so that you don't take someone else's illness in. But in the Tibetan traditions, the ancient Tibetan texts teach their healers to consciously take someone else's
+
+[02:30:01] Art Bell:  
+Hmm.
+
+[02:30:01] Joyce Hawkes:  
+Pain or illness.
+
+[02:30:03] Art Bell:  
+Hmm.
+
+[02:30:03] Joyce Hawkes:  
+They believe that they build in their meditation so much light and energy in their heart space that whatever illness or disease comes in is then transformed.
 
 [02:30:14] Art Bell:  
 Gotcha.

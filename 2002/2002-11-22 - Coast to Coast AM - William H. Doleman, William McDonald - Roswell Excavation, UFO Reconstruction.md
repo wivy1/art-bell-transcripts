@@ -1658,7 +1658,7 @@ Do we imagine what her mission was?
 Yeah,
 
 [01:59:36] Art Bell:  
-With regard to
+With regard to Earth?
 
 [01:59:36] William McDonald:  
 Based on the design, reconnaissance. There was no room for cargo, only life support.

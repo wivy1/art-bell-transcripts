@@ -1216,7 +1216,7 @@ And I said, "What can I do for you?" He said, "I have a new heart." I've had it 
 Oh my God!
 
 [01:22:38] Paul Pearsall:  
-Again, these two stories, and we'll talk more about them tonight. These are reported to me, so anybody calling can say you can't prove that I can't. These are stories just told to me. The other ones I got
+Again, these two stories, and we'll talk more about them tonight. These are reported to me, so anybody calling could say, "You can't prove that." I can't. These are stories just told to me. The other ones I got
 
 [01:22:48] Art Bell:  
 You have personally.
@@ -1378,16 +1378,13 @@ I know.
 So I've had to guard their confidence so so carefully, and you have to remember, I'm a clinical neuropsychologist. I was trained to just worship this brain as the be-all and end-all, but I have learned now that all these metaphors, everything we've said about the heart, is literally true. It thinks, it connects with other hearts. If we, you know, the brain's had its turn for a few decades, maybe it's time to look at the heart.
 
 [01:33:45] Art Bell:  
-But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, "Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary "How is Aunt So-and-so?"
+But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, "Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary "How is Aunt So-and-so?" I, I'm-
 
 [01:34:49] Paul Pearsall:  
 I think you're absolutely right.
 
 [01:34:52] Paul Pearsall:  
-I'm glad you said it, not me, but I think that's where the research is heading, Art.
-
-[01:34:57] Paul Pearsall:  
-We've always put consciousness in the brain, sort of.
+I'm glad you said it, not me, but I think that's where the research is, is heading, Art. We've always put consciousness in the brain, sort of.
 
 [01:35:02] Art Bell:  
 Of course,
@@ -2252,7 +2249,7 @@ I am in Lakewood, Ohio, which is by Cleveland.
 Okay.
 
 [02:34:39] Caller 2:  
-I only have two questions for Doctor Pearsall. I have no stories. I would like to know if the synchronized pulsing of the cells from two different people also applicable to people in animal blood, like perhaps Mrs. Hawkins, the chicken heart? Are you familiar with Mrs. Hawkins?
+I only have two questions for Doctor Pearsall. I have no stories. I would like to know if... Are the synchronized pulsing of the cells from two different people also applicable to people and animal blood, like perhaps Mrs. Hawkins, the chicken heart? Are you familiar with Mrs. Hawkins?
 
 [02:34:58] Paul Pearsall:  
 No, I'm not. No.
@@ -2267,10 +2264,10 @@ In other words, does an animal? Would an animal heart synchronize in the same wa
 Or even the blood cells.
 
 [02:35:18] Art Bell:  
-No, it's a very good. It's an interesting.
+No, it's a very good. It's an interesting question.
 
 [02:35:19] Paul Pearsall:  
-That's an interesting question, and I have to answer that we've certainly not done research on that.
+That's an interesting question, and, you know, I have to answer that we've certainly not done research on that.
 
 [02:35:23] Caller 2:  
 Well, people and animals together, perhaps would the blood still beat in synchrony?

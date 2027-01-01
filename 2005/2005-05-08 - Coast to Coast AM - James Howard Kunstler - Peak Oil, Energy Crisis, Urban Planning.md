@@ -156,10 +156,10 @@ Congratulations to you!
 Hey, thank you.
 
 [00:28:26] Art Bell:  
-That's really a cool thing to have done. Thank you very much. And the opposite of that story, I had to read in the last half hour. That's incredible. She was so happy, I guess, just to be involved in motherhood. She probably knew, but it probably didn't matter. You're on the air, Coast to Coast AM, with Art Bell.
+That's really a cool thing to have done. Thank you very much. And the opposite of that story, I had to read in the last half hour. That's incredible. She was so happy, I guess, just to be involved in motherhood. She probably knew, but it probably didn't matter. You're on the air, Coast to Coast AM, with Art Bell. Hi.
 
 [00:28:45] Caller 4 (JC):  
-Hi. Yes, Mister Bell. I'm going to give you an explanation of why the so-called global warming is occurring. Instead of just letting you and all your liberal listeners attack our glorious oil companies, our great American oil companies,
+Yes, Mister Bell. I'm going to give you an explanation of why the so-called global warming is occurring. Instead of just letting you and all your liberal listeners attack our glorious oil companies, our great American oil companies,
 
 [00:28:58] Art Bell:  
 Glorious oil companies.

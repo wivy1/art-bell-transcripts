@@ -1368,7 +1368,19 @@ The measurements are taken. Okay, first of all, the tether is 12 miles long.
 So you've got a reference.
 
 [01:39:46] David B. Sereda:  
-You've got relativity. Sure, you can clearly see the objects are going behind the tethers. So that absolutely confirms that you're not looking at an optical illusion. If I put a piece of fluff near the camera lens and I measured it against something 100 miles away, I couldn't get a true relativity measurement. But we can clearly see they're going behind, and so
+You've got, you've got relativity.
+
+[01:39:48] Art Bell:  
+Sure.
+
+[01:39:48] David B. Sereda:  
+You can clearly see the objects are going behind the tether.
+
+[01:39:52] Dan Aykroyd:  
+And I mean hundreds of-
+
+[01:39:52] David B. Sereda:  
+So that absolutely confirms that you're not looking at an optical illusion. If I put a piece of fluff near the camera lens and I measured it against something 100 miles away, I couldn't get a true relativity measurement. But we can clearly see they're going behind, and, and so we can-
 
 [01:40:08] Dan Aykroyd:  
 Many, many of them, David.
@@ -1387,6 +1399,9 @@ Those are big, big objects. Now let's backtrack just a little bit. The tether br
 
 [01:40:46] Dan Aykroyd:  
 It was an energy gathering thing, right?
+
+[01:40:48] David B. Sereda:  
+Exactly.
 
 [01:40:48] Art Bell:  
 It sure was. And as a matter of fact, they gathered so much energy. When we say the tether broke, that's not exactly what occurred.
@@ -1531,7 +1546,13 @@ Exactly. I used to know the scientist at NASA, retired now at Berkeley, Dr. John
 Now, I didn't know where this investigation was going, but many years later, basically five or six years later, when I had made through a researcher named David Ballard made the connection to the Dropa stones, and I researched how they were connected to the star system Sirius, and then I decided to read Robert Temple's book, The Sirius Mystery, and I learned, oh my God, here was my answer: the ancient Sirian gods were known as the masters of water; they were known as the water gods who were from watery planets in the Sirius star system, and everything came crashing together. In Temple's book, The Sirius Mystery, he talks of a tribe, an African tribe called the Dogon tribe in northwest Africa, who prophesy the return of these Sirian gods, and in the day of the return would be called the day of the fish, which is quite interesting to describe the aquatic or watery nature of these gods. And lo and behold, during the STS tether incident, the tether and the satellite and the shuttle were passing directly over Northwest Africa, moving on over to Egypt, the precise home and location of the Dogon tribe, who prophesied their return. So, was all this a coincidence? Was the original investigation into water and the intelligence around water, and then the enormous UFOs and how they led me to the star system of Sirius, and then finding out that the Sirian gods, which again you can learn about all this in great detail in the documentary, were the masters of water and that they had mastery over water. And in fact, if we look back in biblical history, we can see the God of Moses parting the Red Sea, we can see Jesus Christ walking on the water and commanding the sea to a calm. We can see all of these great gods of Egypt, who were known as masters of water. So it really looks like we're looking at something far beyond coincidence. That we could not have so many coincidences if this were just
 
 [02:04:04] Dan Aykroyd:  
-Extrapolate it right out. There could be a benevolent species which is grafting the damaged ozone layer with a view towards healing this planet, and that gives me a lot of hope. If there's any grounds for credible you know for credible evidence here, and I believe David's book and the documentary set it out as far as one can, he's laid it all out here. And
+Extrapolate it right out.
+
+[02:04:06] David B. Sereda:  
+Exactly.
+
+[02:04:06] Dan Aykroyd:  
+There could be a benevolent species which is grafting the damaged ozone layer with a view towards healing this planet, and that gives me a lot of hope. If there's any grounds for credible you know for credible evidence here, and I believe David's book and the documentary set it out as far as one can, he's laid it all out here. And
 
 [02:04:32] Art Bell:  
 All right, we're at the top of the hour. You guys good to go for one more?
@@ -1543,7 +1564,13 @@ Yeah,
 Yeah.
 
 [02:04:36] Art Bell:  
-All right, good. That number to order the tapes, 1-877-UFO-NASA. I bet they, I bet NASA loves that number. UFO NASA, UFO NASA. Yeah, they've got to love that. All right, you two hold on, we'll be right back. From the high desert, this is Coast to Coast AM with Dan Aykroyd, David Sereda, and of course, moi.
+All right, good. That number to order the tapes, 1-877-UFO-NASA. I bet they, I bet NASA loves that number.
+
+[02:04:45] David B. Sereda:  
+Oh, yeah.
+
+[02:04:45] Art Bell:  
+UFO NASA, UFO NASA. Yeah, they've got to love that. All right, you two hold on, we'll be right back. From the high desert, this is Coast to Coast AM with Dan Aykroyd, David Sereda, and of course, moi.
 
 [02:06:27] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

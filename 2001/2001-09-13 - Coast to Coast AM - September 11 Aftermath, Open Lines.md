@@ -45,16 +45,16 @@ Listen, if you have a radio on in the background, turn it off, please.
 Oh, okay.
 
 [00:06:03] Art Bell:  
-It's very confusing to everybody concerned, and right,
+It's very confusing to everybody concerned, and it -
 
 [00:06:06] Caller 1 (Jenny):  
-Right,
+Right. Right. Exactly.
 
 [00:06:07] Art Bell:  
-Exactly.
+Okay, good.
 
 [00:06:08] Caller 1 (Jenny):  
-Well, one of the things is that they said that the they want the president and the vice president in separate areas for safety concerns, which is understandable.
+Well, one of - one of the things is, is that they said that the they want the president and the vice president in separate areas for safety concerns, which is understandable.
 
 [00:06:17] Art Bell:  
 Yes. Okay.
@@ -108,10 +108,16 @@ I think it's time that they use some of that.
 What might we have? God, you could just use your imagination for that. I'm sure we have a lot. I think they should start using that. Space-based weapons, things that would come from the sky like fire. Who knows?
 
 [00:08:41] Caller 2:  
-Yeah, I think they should start using that to our benefit. And my comment is, I think we should, you know, test the hydrogen bomb out.
+Yeah, I think they should start using that to our benefit. And my comment is, I think we should, you know, test the hydrogen bomb out and see what -
 
 [00:08:53] Art Bell:  
-Oh, see, you don't really mean that. Well, you can't. You can't really mean that.
+Oh, see, you don't really mean that.
+
+[00:08:56] Caller 2:  
+Well -
+
+[00:08:57] Art Bell:  
+You can't. You can't really mean that.
 
 [00:08:58] Caller 2:  
 Well, I hope it doesn't happen, but I think it might come. I mean, my worst fear is it's going to escalate into a, you know, a major world war.
@@ -186,10 +192,22 @@ Absolutely, and my great grandfather. And that's and people forget that we are t
 Do you kn- Do you know, sir? Do you know? You remember those scenes of the Palestinians celebrating?
 
 [00:13:19] Caller 3:  
-Oh, I absolutely.
+Oh, I - absolutely. Very vividly.
 
 [00:13:20] Art Bell:  
-A lot of the people who showed those scenes are receiving death threats by the bucketful. You know, they say either stop showing that, or you're dead. I appreciate the call. That's a whole other issue. Arab Americans are having a rough day and days ahead. There's a lot of nasty stuff going on out there, and I don't know how to curb it. I don't know how we can curb it. I think that most of you intelligent adults, my listeners, would not be the sort to do that. I would like to think that anyway. Though I must say, I don't know that to be true for sure. I think the majority of you certainly would feel that way, would harbor no ill will toward somebody who is here as a citizen or even a soon-to-be citizen. You wouldn't take out your anger and frustration at those people, would you? But apparently, there are a lot of people across the nation that are doing that. A wild card line, you're on the air. Hi.
+A lot of the people who, who showed those scenes are receiving death threats by the bucketful.
+
+[00:13:27] Caller 3:  
+Very true.
+
+[00:13:27] Art Bell:  
+You know, they, they say either stop showing that, or you're dead.
+
+[00:13:30] Caller 3:  
+Mm-hmm.
+
+[00:13:31] Art Bell:  
+Yeah. I, I appreciate the call. That's a whole other issue. Arab Americans are having a rough day and days ahead. There's a lot of nasty stuff going on out there, and I don't know how to curb it. I don't know how we can curb it. I think that most of you intelligent adults, my listeners, would not be the sort to do that. I would like to think that anyway. Though I must say, I don't know that to be true for sure. I think the majority of you certainly would feel that way, would harbor no ill will toward somebody who is here as a citizen or even a soon-to-be citizen. You wouldn't take out your anger and frustration at those people, would you? But apparently, there are a lot of people across the nation that are doing that. A wild card line, you're on the air. Hi.
 
 [00:14:24] Caller 4:  
 Hi, Art. How are you?

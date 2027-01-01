@@ -651,7 +651,7 @@ Well, I hope you end up as governor, senator, or president. All right.
 No, well, you know, people thought I was running for governor. I'm not running for anything. I just want to be the sheriff and do the job. I'm 62 years old, and I did my 33 years fighting drugs and crime around the world. But I have to do something for the public. I promise that I'm going to serve the public, and the people are my bosses, and I'm going to do what I can. If they don't like what I do, fire me. Just don't vote for me next time.
 
 [00:38:15] Art Bell:  
-Right, thank you, and thank you, caller. Well, have they tried to do that, Sheriff? Are they liable to try to do that? Fire you?
+All right, thank you, and thank you, caller. Well, have they tried to do that, Sheriff? Are they liable to try to do that? Fire you?
 
 [00:38:22] Joe Arpaio:  
 Well, what I see, no, they can't fire. Well-
@@ -660,10 +660,10 @@ Well, what I see, no, they can't fire. Well-
 They really can't fire.
 
 [00:38:26] Joe Arpaio:  
-I mean, when election time comes, if they don't like me, I- I call it fire- Don't vote for me, in the sense they're firing me.
+I mean, when election time comes, if they don't like me, I- I call it fire- Don't vote for me, in the sense they're firing me, so-
 
 [00:38:32] Art Bell:  
-So, well, yeah, but I guess what I meant was, have you had any sense that they're coming after you? That some of the officials in power are either embarrassed by or upset with what you're doing, and they're kind of coming after you wherever they can?
+Uh-huh. Well, yeah, but I guess what I meant was, have you had any sense that they're coming after you? That some of the officials in power are either embarrassed by or upset with what you're doing, and they're kind of coming after you wherever they can?
 
 [00:38:46] Joe Arpaio:  
 Well, not really. I hate to say this. I- well, I'll say it. Possibly some people are waiting for something to happen. That's a shame. On the other hand, I have the public behind me, the public who I serve, and that's all I care about, is if the people are happy with what I'm doing, then I'll continue doing it. If the people are not happy, then I'll make that decision whether to continue. And if I do continue and they're not happy, then don't vote for me. Vote for somebody else when the time comes.
@@ -787,7 +787,7 @@ This is Paavo, the leader of the W-
 Oh no, Sheriff. This is a man who is a Nazi. He claims he's a Nazi, and I think he is a Nazi.
 
 [00:46:03] Joe Arpaio:  
-A Nazi?
+He's a Nazi?
 
 [00:46:03] Art Bell:  
 He's a Nazi.
@@ -796,7 +796,13 @@ He's a Nazi.
 From Germany?
 
 [00:46:05] Art Bell:  
-Well, no, I'm afraid not. From your area at the moment, I think he's got in your area. What's your question, Paavo?
+Well, no, I'm afraid not. From your area at the moment, I think he's-
+
+[00:46:09] Joe Arpaio:  
+Oh, okay.
+
+[00:46:09] Art Bell:  
+He's got in your area. What's your question, Paavo?
 
 [00:46:12] Caller 9 (Paavo):  
 I would like to ask Sheriff Arpaio, and I would like to thank him first for taking the black man off the street. I want to know what he is doing about Mexicans who are taking jobs away from white people, not based on qualifications, but based on a quota.

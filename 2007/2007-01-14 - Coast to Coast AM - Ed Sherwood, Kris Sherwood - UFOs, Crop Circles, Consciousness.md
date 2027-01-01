@@ -773,10 +773,22 @@ Most of them.
 Yes, most of them, and that there were many messages and much information contained in that communication, and what we have devoted most of our effort toward documenting what we have gleaned from what we've seen in these formations, from the beginning through the cycle, through the completion of the communication.
 
 [01:21:18] Art Bell:  
-Okay, that's a general answer. Give me a specific.
+Okay, well, that's a general answer. Give me a specific.
 
-[01:21:22] Ed Sherwood:  
-Sorry, sorry to cut you off. If there was an overall message, I would say that it's that we co-create our physical world reality psychokinetically, and this is one of those phenomenons that reveal that we're not the creators of it, but we do co-create it psychokinetically by the energy of our consciousness, and there is so much evidence has been so much evidence in the fields in the form of pictographic formations that affirm the potency of our consciousness. For example, in '92, I was with Dr. Steven Greer and a group of people on a hill in Wiltshire, and late at night. And this is one of many examples I could give you. He spontaneously asked the group, "Let's think of a design for the circle-making intelligence or intelligences to make." So, in silence, we sat for two minutes, and then he asked. There were nine of us in total. Each and every one of us, well, what did you think? And seven out of nine of us all thought the same thing, which was very interesting. I thought at the time, and that was three circles in an equilateral triangle, connected by a straight pathway. You can see the image on page 2, figure 13. And so we then visualized this crop circle design for about 20 minutes. We sent the thought out into the universe. We didn't know if anything would appear, and we didn't try to will anything to occur. But for the very first time, a few miles away, the very next morning, the exact design was found in a field.
+[01:21:20] Ed Sherwood:  
+Yeah, if there was an overall message- Sorry, sorry to cut you off.
+
+[01:21:23] Kris Sherwood:  
+Yeah.
+
+[01:21:24] Ed Sherwood:  
+If there was an overall message,
+
+[01:21:24] Art Bell:  
+That's all right.
+
+[01:21:26] Ed Sherwood:  
+I would say that it's that we co-create our physical world reality psychokinetically, and this is one of those phenomenons that reveal that we're not the creators of it, but we do co-create it psychokinetically by the energy of our consciousness, and there is so much evidence has been so much evidence in the fields in the form of pictographic formations that affirm the potency of our consciousness. For example, in '92, I was with Dr. Steven Greer and a group of people on a hill in Wiltshire, and late at night. And this is one of many examples I could give you. He spontaneously asked the group, "Let's think of a design for the circle-making intelligence or intelligences to make." So, in silence, we sat for two minutes, and then he asked. There were nine of us in total. Each and every one of us, well, what did you think? And seven out of nine of us all thought the same thing, which was very interesting. I thought at the time, and that was three circles in an equilateral triangle, connected by a straight pathway. You can see the image on page 2, figure 13. And so we then visualized this crop circle design for about 20 minutes. We sent the thought out into the universe. We didn't know if anything would appear, and we didn't try to will anything to occur. But for the very first time, a few miles away, the very next morning, the exact design was found in a field.
 
 [01:23:09] Art Bell:  
 But you were willing it to appear. You were transmitting. But you were transmitting intent.
@@ -851,13 +863,19 @@ All right, Ed, we're going to have to finish this up after the break. All right,
 Well, all right, Ed. You want to continue with your story, and I want to get a few phone calls in here shortly.
 
 [01:37:58] Ed Sherwood:  
-Sure. Very quickly, this gentleman, a physicist, found very interesting numbers from two pictograms, and when he looked at those numbers, or rather looked at the table of elements. The numbers referring to elements on a table of elements, and then looked at the numbers generated from this formation, the two formations. He recognised the numbers of elements there, and because he had means to mix those elements, he made several breakthrough discoveries in his field, which was a major major development in his particular.
+Sure. Very quickly, this gentleman, a physicist, found very interesting numbers from two pictograms, and when he looked at those numbers, or rather looked at the table of elements. The numbers referring to elements on a table of elements, and then looked at the numbers generated from this formation, the two formations. He recognised the numbers of elements there, and because he had means to mix those elements, he made several breakthrough discoveries in his field, which was a major major development in his particular area.
 
 [01:38:38] Art Bell:  
-What was his field?
+What- what was his field?
 
 [01:38:41] Ed Sherwood:  
-Nuclear physics, and he was involved, as were many other people in different countries, trying to create new types of materials, such as superconducting materials and polymer type materials, and some of this information was Within crop circles, within two pictograms, and these were 1991 formations. And during that summer, we had several pictograms, including these flying saucer, dolphin gram-looking formations. Which you know, I looked at those formations, for example, and you know, if you look at it, you see the cross-section symbolised cross-section of a flying saucer, and it has a ring at each end. And I looked at those rings. If you look at pic number 8 on page 2, and I thought, what could they represent? And I imagined them three-dimensionally, and I imagined them as spheres rather than rings. And because I've seen craft emitting plasma, and I've seen balls of plasma appear in conjunction with devices, discs included. This, to me, looked like a representation of a spinning flying saucer with ball plasma on the rim of the disc.
+Nuclear physi- physics.
+
+[01:38:44] Art Bell:  
+Hmm.
+
+[01:38:44] Ed Sherwood:  
+And he was involved, as were many other people in different countries, trying to create new types of materials, such as superconducting materials and polymer type materials, and some of this information was Within crop circles, within two pictograms, and these were 1991 formations. And during that summer, we had several pictograms, including these flying saucer, dolphin gram-looking formations. Which you know, I looked at those formations, for example, and you know, if you look at it, you see the cross-section symbolised cross-section of a flying saucer, and it has a ring at each end. And I looked at those rings. If you look at pic number 8 on page 2, and I thought, what could they represent? And I imagined them three-dimensionally, and I imagined them as spheres rather than rings. And because I've seen craft emitting plasma, and I've seen balls of plasma appear in conjunction with devices, discs included. This, to me, looked like a representation of a spinning flying saucer with ball plasma on the rim of the disc.
 
 [01:39:59] Art Bell:  
 It would sure be helpful if somebody like the scientist you mentioned, for example, would go public and say, "Look, I made some strides in physics because of these two crop circles."
@@ -1157,7 +1175,7 @@ Your entire life is an insultation.
 Well, you had that man on earlier that was claiming to be one of my disciples was not one of my disciples. He was a liar, a Canadian operative, and he was just trying to discredit me. Let me tell you that all of my disciples are well and accounted for, except for Edna, who has been taken away from me by pornography. And that people are talking about talking to plants. That sounds to me like they're all smoking reefer!
 
 [02:04:17] Art Bell:  
-Actually, I thought it was a motorcycle that took her away.
+Actually, I thought it was a- I thought it was a motorcycle that took her away.
 
 [02:04:21] Caller 13 (J.C.):  
 That's right, that's right. A dirty, filthy, flea bitten biker mongrel, no good. That was was part of your. It was all part of your.
@@ -1166,7 +1184,7 @@ That's right, that's right. A dirty, filthy, flea bitten biker mongrel, no good.
 You know, you know. Hey, you know, JC, she's got a website. You know,
 
 [02:04:33] Caller 13 (J.C.):  
-It's not really her. That would not be her. I wouldn't believe that she would go on the filthy internet and try to service it more more people to have relations with.
+It's not really her. That would not be her. I wouldn't believe that she would go on the filthy internet and try to solicit more, more people to have relations with.
 
 [02:04:43] Art Bell:  
 I just don't believe it, JC, because it sounds just like her. I got all kinds of email from Edna years ago, and it sounds just like Edna.
@@ -1553,13 +1571,19 @@ You had a guest, and it was months ago. I don't know how long ago, and he remote
 Well, I had Ed Dames who remote viewed Lucifer.
 
 [02:18:56] Caller 19 (Christopher):  
-Okay, this person basically went through the day to day day the day to day operations of this person who was the Antichrist, and it was pretty mundane things, actually. And he actually knew that I wouldn't remember his name. He was. He thought that I thought he would be Ed Dames.
+Okay, this person basically went through the day to day day the day to day operations of this person who was the Antichrist, and it was pretty mundane things, actually. And he actually knew that I wouldn't remember his name.
+
+[02:19:17] Art Bell:  
+Hmm.
+
+[02:19:18] Caller 19 (Christopher):  
+He was- he thought that I thought he would be Ed Dames.
 
 [02:19:22] Art Bell:  
 Was it Ed Dames?
 
 [02:19:24] Caller 19 (Christopher):  
-Ah, I don't know. But -
+Ah, I don't know. But basically-
 
 [02:19:28] Art Bell:  
 Okay, well, all I can tell you, sir, is that I, in fact, interviewed Ed Dames, and he had remote viewed Lucifer, and it is my considered opinion that Ed has never been the same since. I know he would argue with that, but that's simply my opinion. Wildcard line, you're on the air. Barb in Ontario.
@@ -1589,7 +1613,7 @@ It was a chair like that, and the only thing that was wrong with it was the like
 Sure.
 
 [02:20:23] Caller 20 (Barb):  
-And then what I did is I painted the chair all in white oil paint after, and it was really beautiful. And we had it all summer, and then in the fall time, my husband and I came back. I forget where we went, and the chair was gone. And I said to my husband, "Well, holy gee, someone stole our chair." And then we looked around the yard, and then my husband goes, "Honey, nobody stole the chair." And I says, "Well, what do you mean?" And he was standing at his feet was our chair. There was absolutely no wood left. It was just a pile of ash, but it was in a perfect circle. And on top of the circle, it looked like someone took all of the white paint, scraped it because it wasn't melted; it was chipped, and it's like they took the white paint after it was completely ashed and just sprinkled it on top of the ashes. And all the little twist ties that I had were just sitting on top. It was
+And then what I did is I painted the chair all in white oil paint after, and it was really beautiful. And we had it all summer, and then in the fall time, my husband and I came back. I forget where we went, and the chair was gone. And I said to my husband, "Well, holy gee, someone stole our chair." And then we looked around the yard, and then my husband goes, "Honey, nobody stole the chair." And I says, "Well, what do you mean?" And he was standing at his feet was our chair. There was absolutely no wood left. It was just a pile of ash, but it was in a perfect circle. And on top of the circle, it looked like someone took all of the white paint, scraped it because it wasn't melted; it was chipped, and it's like they took the white paint after it was completely ashed and just sprinkled it on top of the ashes. And all the little twist ties that I had were just sitting on top. It was the weirdest-
 
 [02:21:14] Art Bell:  
 Barb. That's really weird.

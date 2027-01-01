@@ -1012,7 +1012,13 @@ And so I think they had an error.
 A little little CC error.
 
 [01:09:12] Caller 11 (Susan):  
-Yes, because I worked in a vet hospital that was all cat practice for five years, and that's what the breeders want is the genetics to produce exactly the same coat or-
+Yes, because I worked in a vet hospital that was all cat practice for five years, and that's what the breeders want is the genetics to-
+
+[01:09:22] Art Bell:  
+Produce exactly the same coat?
+
+[01:09:24] Caller 11 (Susan):  
+Or-
 
 [01:09:25] Art Bell:  
 And markings.
@@ -1771,10 +1777,10 @@ I don't claim to be invincible, but I might be a little bit unbreakable.
 What leads you to believe that?
 
 [01:40:40] Caller 21 (Doug):  
-Well, the first thing I noticed when I was about seven years old, I was saying goodbye to my friend. He was pulling away in his car, and he pulled me towards the car, and the car ran over my arm, and I didn't have a scratch. It ran completely over.
+Well, the first thing I noticed when I was about seven years old, I was saying goodbye to my friend. He was pulling away in his car, and he pulled me towards the car, and the car ran over my arm, and I didn't have a scratch. It ran completely over my arm.
 
 [01:40:57] Art Bell:  
-Now, see, that's
+Now, see, that's-that's-
 
 [01:41:00] Caller 21 (Doug):  
 That's the first one.
@@ -1807,7 +1813,7 @@ Bullet. And I looked down the street, and three houses away from me, some little
 Oh my God! Now that is also important. Yeah, you're beginning to convince me, sir.
 
 [01:41:55] Caller 21 (Doug):  
-That's pretty unreal.
+That's pretty weir- unreal, huh?
 
 [01:41:57] Art Bell:  
 Yeah.
@@ -2413,7 +2419,13 @@ Hello.
 Hi.
 
 [02:17:50] Caller 28:  
-I was calling about immortality, too. Okay. One that's done through cell regeneration. If that was the possibility, one of the possibilities.
+I was calling about immortality, too.
+
+[02:17:53] Art Bell:  
+Okay.
+
+[02:17:54] Caller 28:  
+One that's done through cell regeneration. If that was the possibility, one of the possibilities.
 
 [02:17:59] Art Bell:  
 Well, of course it is. If you know, we're on the verge as a civilization of immortality genetically, and so it would make sense that if there are people who have something close to it now, it would be passed on genetically.
@@ -2650,7 +2662,13 @@ Oh yeah.
 Can I ask you anything about spirits?
 
 [02:27:40] Art Bell:  
-Well, I don't know if I can answer you. Well, you can ask.
+Well, I don't know if I can answer you.
+
+[02:27:42] Caller 32:  
+Well-
+
+[02:27:42] Art Bell:  
+You can ask.
 
 [02:27:43] Caller 32:  
 Yeah. When I was a little kid, I grew up in a haunted house for like about nine years, right?
@@ -2983,7 +3001,13 @@ Yeah,
 It's weird to think about, but I'm told that science believes it to be true.
 
 [02:40:48] Caller 36:  
-That I would believe is just it's like taking what's that that that weight you have on your wheel because it creates a good balance when you're turning on you know on the highway. Right, this is the same concept. If you change the balance around, your wheel won't turn even anymore.
+That I would believe is just it's like taking what's that that that weight you have on your wheel because it creates a good balance when you're turning on you know on the highway?
+
+[02:40:57] Art Bell:  
+Right.
+
+[02:40:58] Caller 36:  
+This is the same concept. If you change the balance around, your wheel won't turn even anymore.
 
 [02:41:02] Art Bell:  
 It may be true. Yeah, I appreciate your call, sir.
@@ -3103,10 +3127,10 @@ I don't know. I don't know. I'm the kind of person that would like to believe th
 So you think you might have encountered a Bigfoot or something like that?
 
 [02:45:16] Caller 38:  
-I don't know.
+I don't know. I don't know.
 
 [02:45:19] Art Bell:  
-I don't know. Well, it was something. I don't know what I can tell you, but welcome to the club of those who have encountered something they cannot explain. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Hello. Hello there.
+Well, it was something. I don't know what I can tell you, but welcome to the club of those who have encountered something they cannot explain. Wildcard line, you're on the air. Whoops, would have been east of the Rockies. You're on the air. Hello. Hello there.
 
 [02:45:34] Caller 39 (Jim):  
 Hi there. This is Jim listening to WLS.

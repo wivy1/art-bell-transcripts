@@ -776,7 +776,7 @@ I know.
 It's awesome when it happens right in your hometown.
 
 [01:10:52] Art Bell:  
-Yeah, little hometown.
+Yeah. Yeah, little hometown.
 
 [01:10:54] Hal Lindsey:  
 Yeah,
@@ -1127,7 +1127,13 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 I am not a religious person. I like to think of myself as a spiritual person. That probably makes me sound, you know, New Agey or something. But I'm not a deeply religious person. Nevertheless, I'm pragmatic, and I can see the signs. They're everywhere. They're all around us. They're increasing in frequency, and they are as listed the signs. And so, whether you're religious or not, in my case, the answer is not. It sure looks like it to me. I mean, when you look at the list, and you look at the world, and look at the list, and look at the world. It's kind of obvious. Lot of my biblical knowledge of what is to come comes from movies rather than the Bible, and I remember a movie called The Seventh Sign. And in The Seventh Sign, it was the end. I mean, they, you know, these seals were beginning to be broken open, and I've got the Hollywood version of that. What can you tell me about the seals, Hal?
 
 [02:06:33] Hal Lindsey:  
-Yeah, well, the seals. It's a picture of a scroll, and in ancient times they would have, like, you'd have judgments written a column on a scroll, and then after each one you would have a wax seal that would be affixed. Okay. And so when you would open the scroll and begin to read those judgments, you'd have to unroll to the point where there was a wax seal. You'd read that part, then you would break the next seal and read the next part. And that's the imagery that is part of the first stage of judgments in the Book of Revelation. There are actually three series of judgments. Seven, there are seven judgments in each of the three, and the first is the judgment of the seals, where these are broken and unravelled, and they begin to read off the judgments they're coming upon man. You know, incidentally, I checked with my statistician while we were going through this last break, Mark Morales, and you know, we say that all of these signs Jesus predicted were going to go through like birth pangs, increase in frequency and intensity.
+Yeah, well, the seals. It's a picture of a scroll, and in ancient times they would have, like, you'd have judgments written a column on a scroll, and then after each one you would have a wax seal that would be affixed.
+
+[02:06:53] Art Bell:  
+Okay.
+
+[02:06:54] Hal Lindsey:  
+And so when you would open the scroll and begin to read those judgments, you'd have to unroll to the point where there was a wax seal. You'd read that part, then you would break the next seal and read the next part. And that's the imagery that is part of the first stage of judgments in the Book of Revelation. There are actually three series of judgments. Seven, there are seven judgments in each of the three, and the first is the judgment of the seals, where these are broken and unravelled, and they begin to read off the judgments they're coming upon man. You know, incidentally, I checked with my statistician while we were going through this last break, Mark Morales, and you know, we say that all of these signs Jesus predicted were going to go through like birth pangs, increase in frequency and intensity.
 
 [02:07:59] Art Bell:  
 Yes.
@@ -1547,13 +1553,19 @@ Ah,
 And so will all those who have received the gift of pardon.
 
 [02:45:28] Art Bell:  
-There is some controversy about
+There is some-
+
+[02:45:28] Hal Lindsey:  
+Jesus-
+
+[02:45:29] Art Bell:  
+There is some controversy about-
 
 [02:45:32] Hal Lindsey:  
 Yeah, about the timing.
 
 [02:45:32] Art Bell:  
-About all of this about even about all of the Christians suddenly being gone. I mean, is there biblical support for the rapture? Really?
+About all- about all of this about even about all of the Christians suddenly being gone. I mean, is there biblical support for the rapture? Really?
 
 [02:45:45] Hal Lindsey:  
 Yes, yes, there is. I wrote a book called, in fact, it's relatively new. It's a book called "Vanished into Thin Air."
@@ -1685,7 +1697,7 @@ Well, I do know that the phenomenon is it does exist. I know that Grant Jeffrey 
 Oh yes,
 
 [03:11:39] Hal Lindsey:  
-He is one I put a lot of credit in. And what this is is they count that you know there are no vowels in the original Hebrew, and so they count consonants. And what they do is, for instance, they will count every fifth consonant and see if there's a message that emerges. And as they began to do this, equidistant distances between the letters, and as they began to do this, they found amazing things took place that only a divinely inspired revelation could have hidden within it.
+Ram- he is one I put a lot of credit in. And what this is is they count that you know there are no vowels in the original Hebrew, and so they count consonants. And what they do is, for instance, they will count every fifth consonant and see if there's a message that emerges. And as they began to do this, equidistant distances between the letters, and as they began to do this, they found amazing things took place that only a divinely inspired revelation could have hidden within it.
 
 [03:12:16] Art Bell:  
 That's right.
@@ -1736,10 +1748,16 @@ Yeah, well, how far from that are we?
 I think we're very close because, frankly, I think the mark it says that will receive it either in their hand or in their forehead. I think the mark will be a what do you call it? One of these little
 
 [03:14:32] Art Bell:  
-Chips,
+Chips.
 
 [03:14:33] Hal Lindsey:  
-Chips, right? That'll be put under the skin.
+Chips.
+
+[03:14:33] Art Bell:  
+Yeah.
+
+[03:14:33] Hal Lindsey:  
+Right. That'll be in- put under the skin.
 
 [03:14:36] Art Bell:  
 You know, I've been interviewing some scientists lately. One from Great Britain who just had a computer chip implanted in his arm. Very interesting, actually connected to nerves that go to the brain in his arm, and you have to wonder. I mean, now of course they're implanting chips in pets, you know, just for lost pets and all the rest.
@@ -1898,16 +1916,22 @@ Okay.
 Well, number one, I don't think there's going to be a sophisticated knowledge of prophecy In the world after all the Christians are gone. Number one, number two, as we're not sure that everyone will know when that covenant is signed. It may be a secret agreement.
 
 [03:19:45] Caller 3:  
-Okay, it's not going to be like so, like the UN general, and the Israelis sign the covenant, and it's going to be on CNN.
+Okay, it's not going to be like so, like the UN general, and the Israelis sign the covenant, and it's going to be on CNN. It's not going to be like that at all.
 
-[03:19:55] Hal Lindsey:  
-It's not going to be like that at all. May not be.
+[03:19:57] Hal Lindsey:  
+May not be.
 
 [03:19:58] Caller 3:  
 Okay, that answers my question. Thank you, guys.
 
 [03:20:00] Art Bell:  
-Thank you very much for calling. Thank you. West of the Rockies. You're on the air with Hal Lindsey. Hello.
+All right. Thank you very much for calling.
+
+[03:20:02] Hal Lindsey:  
+Thank you.
+
+[03:20:02] Art Bell:  
+West of the Rockies. You're on the air with Hal Lindsey. Hello.
 
 [03:20:04] Caller 4:  
 Hi, Hal. I've got two quick questions for you. My first was with modern construction equipment. How fast could the Israelis rebuild the temple to spec, and number two is: Do you think that liberalism today is the beginnings of the strong delusion that will come over the world during the tribulation?

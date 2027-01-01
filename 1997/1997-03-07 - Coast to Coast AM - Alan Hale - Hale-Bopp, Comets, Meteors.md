@@ -1612,13 +1612,13 @@ Yes. In fact, there's Hubble images from as recently as October 1996.
 What about the work of Sitchin, Zecharia Sitchin? Any comments?
 
 [01:44:45] Alan Hale:  
-I be truthful. I have not read it, but I have read critiques of some of his work, and I have a tendency to disbelieve that type of thing. I don't really necessarily see the evidence There again, having again, I've not necessarily read the work, but again, I've read critiques of it, and maybe I shouldn't.
+I be truthful. I have not read it, but I have read critiques of some of his work, and I have a tendency to disbelieve that type of thing. I don't really necessarily see the evidence There again, having again, I've not necessarily read the work, but again, I've read critiques of it, and maybe I shouldn't-
 
 [01:45:07] Art Bell:  
-All right,
+All right, all right.
 
 [01:45:08] Alan Hale:  
-All right. Overblow that too much. As far as a previous return of Hale-Bopp, yes, we do know that it was around once before. Unless there's a specific amount of positional information which can identify an object as this comet, there are lots of comets. Comets with two tails happens all the time. Almost every comet that comes close to the sun develops two tails, so that is really nothing unusual.
+Maybe o-overblow that too much. As far as a previous return of Hale-Bopp, yes, we do know that it was around once before. Unless there's a specific amount of positional information which can identify an object as this comet, there are lots of comets. Comets with two tails happens all the time. Almost every comet that comes close to the sun develops two tails, so that is really nothing unusual.
 
 [01:45:31] Art Bell:  
 And we don't have the name of the guy who might have seen it the last time it was around.
@@ -1660,7 +1660,13 @@ Re-entering satellites.
 Sure.
 
 [01:47:33] Alan Hale:  
-Auroras. We had an aurora here a few years ago. It was like the whole northern part of the sky is on fire. And I realize the listeners that live in the more northern latitudes go aurora, big deal.
+Auroras. We had an aurora here a few years ago. It was like the whole northern part of the sky is on fire. And I realize that-
+
+[01:47:41] Art Bell:  
+Oh, yes.
+
+[01:47:41] Alan Hale:  
+The listeners that live in the more northern latitudes go aurora, big deal.
 
 [01:47:44] Art Bell:  
 Yeah, I know they know all about. I lived in Anchorage. I saw you. It is a big deal, actually. It's beautiful.
@@ -2311,13 +2317,19 @@ Basically, it just struck me kind of funny. I don't lend myself to any kind of f
 Right?
 
 [02:24:33] Caller 11:  
-And are you familiar with it?
+And are you familiar with it at all?
 
 [02:24:37] Art Bell:  
-I've heard of it.
+I've heard of it. I haven't- I don't know specifically about it.
 
-[02:24:38] Caller 11:  
-I haven't. I don't know specifically about it. It's basically a long drawn out poem. It's more more like Nostradamus's quatrains more than anything, but it really kind of struck me because it hit on things like Vietnam, not specific, saying anything specifically, but it hit on things like Vietnam and Korea and World World War II. Even you can even pick out the OJ trial in it, but yeah, at the very end of it, this was the this was kind of the scary thing that kind of fits in with the tone of the evening. All right, may I read from it real real briefly here? It's just the last eight lines basically.
+[02:24:40] Caller 11:  
+It- it's basically a long drawn out poem. It's more more like Nostradamus's quatrains more than anything, but it really kind of struck me because it hit on things like Vietnam, not specific, saying anything specifically, but it hit on things like Vietnam and Korea and World World War II. Even you can even pick out the OJ trial in it, but yeah, at the very end of it, this was the this was kind of the scary thing that kind of fits in with the tone of the evening.
+
+[02:25:14] Art Bell:  
+All right.
+
+[02:25:16] Caller 11:  
+May I read from it real real briefly here? It's- it's just the last eight lines basically.
 
 [02:25:22] Art Bell:  
 All right, go.

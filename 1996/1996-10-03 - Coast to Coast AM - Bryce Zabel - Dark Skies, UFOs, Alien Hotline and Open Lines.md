@@ -413,7 +413,13 @@ Oh yes,
 Exactly. They were, and that's how we portrayed them. The story that Betty told, as to and Barney told, as to what happened to them that night up near Portsmouth, in the White Mountains, actually in New Hampshire. That story is lifted from, you know, their actual descriptions of what happened to them. So, depending on what particular thing we're talking about, there's a lot of fact in there. Also, when it comes to history, to answer your listener's question, one of the things we want to do with history is, is in so far as it is possible to stay true to things that we all know how they really went down. We want to not contradict those things, and we want the Dark Skies interpretation to be the thing that sneaks in the cracks or comes in the back door.
 
 [00:33:00] Art Bell:  
-There will be those who will charge you're muddying the waters, disinformation, taking a seed of truth and building a mountain of disinformation that's going to do damage to the to ufology.
+There will be those who will charge you're muddying the waters, disinformation, taking a seed of truth and building a
+
+[00:33:06] Bryce Zabel:  
+Sure.
+
+[00:33:06] Art Bell:  
+mountain of disinformation that's going to do damage to the to ufology.
 
 [00:33:11] Bryce Zabel:  
 Well, I don't know that anybody can go do damage to ufology at this point, and you know I think that the whole business has to kind of pull itself up by the bootstraps, and there are some people out there really trying to do it. You know, although it is interesting because I have been asked by people, well, are you worried that if you actually go forward with this show that you know someone will try to shut you down or or you feel threatened in any way?
@@ -524,7 +530,19 @@ Sure,
 Of course, and I assume that the ganglion scene with the ganglion coming out of that guy's brain must have come to some degree from that because it did to my stomach exactly the same thing, maybe even more out of the head. Oh man!
 
 [00:39:57] Bryce Zabel:  
-Well, the ganglion, you know, there's a couple of things about the ganglion. First of all, the ganglion is as much a metaphor as a real, you know, real thing. In other words, there are some people who say, "Well, there aren't." I think one of your questions earlier was, "Look real to me." What's that?
+Well, the ganglion, you know, there's a couple of things about the ganglion. First of all, the ganglion is as much a metaphor as a real, you know, real thing. In other words,
+
+[00:40:07] Art Bell:  
+Look-
+
+[00:40:07] Bryce Zabel:  
+there are some people who say, "Well, there aren't." I think one of your questions earlier was about the ganglion.
+
+[00:40:11] Art Bell:  
+Looked real to me.
+
+[00:40:12] Bryce Zabel:  
+What's that?
 
 [00:40:12] Art Bell:  
 I said it looked real to me.
@@ -707,16 +725,34 @@ Okay, so basically just watch trailers and that kind of thing at the end of the 
 Yeah, you know, yeah, you we do something in the TV business at the beginning of an episode called a saga sell, which is to sort of bring you up to date on what's happened in the series. So when you see the next episode of Dark Skies, you'll see one of those 45-second blurbs previously on Dark Skies, and they'll kind of bring you up to date. So yeah, it's a very user-friendly show. If you miss an episode, don't feel shut out. You can always come back.
 
 [00:48:44] Caller 2:  
-Yeah, we I think we pretty much got up to speed on the second episode, but nonetheless, if you ever want to have a good time with somebody, when you're explaining how your show operates, especially with the ganglion,
+Yeah, we I think we pretty much got up to speed on the second episode, but nonetheless, if you ever want to have a good time with somebody, when you're explaining how your show operates,
+
+[00:48:53] Bryce Zabel:  
+Sure.
+
+[00:48:53] Caller 2:  
+especially with the ganglion,
 
 [00:48:54] Bryce Zabel:  
 Yeah,
 
 [00:48:55] Caller 2:  
-When you get in the middle of the part where you're explaining how the where the ganglion is, take their hand and put it on the back of your head and trap it there very lightly, and then and right when you get to the good part, telling how it comes out of the mouth and everything, turn around neck like you're gonna bite them, scare the crap out of them.
+When you get in the middle of the part where you're explaining how the where the ganglion is,
+
+[00:48:59] Bryce Zabel:  
+Yeah.
+
+[00:49:00] Caller 2:  
+take their hand and put it on the back of your head and trap it there very lightly, and then and right when you get to the good part, telling how it comes out of the mouth and everything, turn around and act like you're gonna bite them, scare the crap out of them.
 
 [00:49:11] Art Bell:  
-Yeah, it would do that. All right, thank you very much, and I've got to tell you, Bryce, when before the advertising began, so I might know what it would be about. NBC sent me a videotape that has all kinds of stuff at the beginning saying you will not divulge this, you cannot keep this, you must send this back. You know, Bryce, I'm not going to send it back.
+Yeah, it would do that. All right, thank you very much, and I've got to tell you, Bryce, when before the advertising began, so I might know what it would be about. NBC sent me a videotape
+
+[00:49:22] Bryce Zabel:  
+Sure.
+
+[00:49:22] Art Bell:  
+that has all kinds of stuff at the beginning saying you will not divulge this, you cannot keep this, you must send this back. You know, Bryce, I'm not going to send it back.
 
 [00:49:32] Bryce Zabel:  
 Doggone it, Art! Just keep the damn thing.
@@ -1355,7 +1391,13 @@ Well, I'm coming up with my own theories. What do you think it is?
 Pods. Pods, Bryce Pods.
 
 [01:24:26] Bryce Zabel:  
-Well, I'll tell you one thing. I'm enjoying is I'm loving how this the word ganglion slips so naturally into conversation. You think we've got something here?
+Well, I'll tell you one thing. I'm enjoying is I'm loving how this the word ganglion slips so naturally into conversation.
+
+[01:24:33] Art Bell:  
+Yeah, I suppose so.
+
+[01:24:33] Bryce Zabel:  
+I think we've got something here.
 
 [01:24:34] Art Bell:  
 Oh, I'm sure you do. I'm telling you, it was a it was it was one of the you've almost got to turn away from the TV screen moments.

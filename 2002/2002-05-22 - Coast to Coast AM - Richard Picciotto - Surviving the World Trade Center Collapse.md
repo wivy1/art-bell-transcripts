@@ -407,7 +407,13 @@ Absolutely. Well, you've been my second seat here for a long, long time for many
 Anyway, what's up beyond that?
 
 [00:38:42] Caller 7:  
-I was listening to yesterday, probably getting yesterday, and you were talking about striking back with a nuclear strike. Well, you know that's very interesting. I feel much the same way for terrorists. Like they strike us.
+I was listening to you yesterday, tried to get in yesterday, and you were talking about striking back with a nuclear strike. Well, you know-
+
+[00:38:51] Art Bell:  
+That's right.
+
+[00:38:51] Caller 7:  
+That's very interesting. I feel much the same way for terrorists. Like if they-they strike us and-
 
 [00:38:57] Art Bell:  
 You know the alternative, sir, and I've said it, and let me say it again: is that us and our children and their children will face increasing terror. They'll face increasing losses of their freedom as we try and deal with it by clamping down and getting to be a police state. Believe me, they'll erode the Bill of Rights. All kinds of horrible things will happen, including what the terrorists do to us and more.
@@ -422,13 +428,19 @@ I agree with you. I mean, there are not many instances in which I would, but in 
 Absolutely. By the way, how does my evil cell phone sound right now?
 
 [00:40:19] Art Bell:  
-Well, it's a little evil. You know. What happened is they took this giant step backward. Cell phones actually used to sound better when they were analog. When they went digital, then it's people started to sound like they were underwater, and the cell phones sold us. Cell phone companies sold us a bill of goods that it's so much better.
+Well, it's a little evil. You know. What happened is they took this giant step backward. Cell phones actually used to sound better when they were analog. When they went digital, then it's people started to sound like they were underwater, and the cell phones sold us. Cell phone companies sold us a bill of goods that it's so much better. No, it's not.
 
 [00:40:38] Caller 7:  
-No, mine does both. Mine does both, the analog and the-
+Mine does both. Mine does both, the analog and, uh, and dig-
 
 [00:40:42] Art Bell:  
-Yeah, but the nation is, you know, like 80% digital now, so it's mostly going to go digital.
+Yeah, but the nation is, you know, like 80% digital now, so-
+
+[00:40:46] Caller 7:  
+Yeah.
+
+[00:40:46] Art Bell:  
+It's mostly going to go digital.
 
 [00:40:48] Caller 7:  
 Okay, one more thing before I go.
@@ -590,13 +602,19 @@ Did you, you know, I this is something to ask. Since you were involved in what h
 I expected that there was going to be other attacks of terrorism in this country. I don't know if I really expected that to be another attack on the World Trade Center.
 
 [00:52:23] Art Bell:  
-That they would try again. You didn't.
+That they would try again. You didn't necessarily-
 
 [00:52:24] Richard Picciotto:  
 They would try again, especially not in the same fashion, because they closed the parking lots. The public parking lot was, you know, what they did the last time is they just drove a panel truck filled with, you know, with the bomb fertilizer and they just parked it in the parking lot underneath the World Trade Center. That's been closed off. You're not allowed to do that anymore. There's no public parking in the Trade Center, so that you know avenue was eliminated from them. Obviously, they had other ways of doing it, like they did. You know, I don't think anyone foresaw that you know hijack planes would run into the Trade Center.
 
 [00:53:07] Art Bell:  
-There's a big argument going on about that right now, actually. But really, I sure didn't think about it, and I'm sure a lot of other people didn't think about it, and obviously you weren't thinking that was going to happen.
+There's a big argument going on about that right now, actually.
+
+[00:53:09] Richard Picciotto:  
+Yeah.
+
+[00:53:10] Art Bell:  
+But really, I sure didn't think about it, and I'm sure a lot of other people didn't think about it, and obviously you weren't thinking that was going to happen.
 
 [00:53:20] Richard Picciotto:  
 No.
@@ -896,10 +914,10 @@ Yeah, because they really there was that word about don't evacuate. I suppose th
 Right, right, and that's you know that was some people's view.
 
 [01:12:08] Art Bell:  
-And it's understandable, right?
+And it's understandable.
 
 [01:12:10] Richard Picciotto:  
-And well, you know, we never had a collapse of a high-rise building in the history of New York or in his like to that extent. I don't think of the history of the world. So it was something that was, you know, I won't say it wasn't considered because we did, you know, people were considering the effect of that heat on the metal structure of the building. What they were considering is an isolated collapse, a couple floors maybe collapsing. I don't think anyone considered the pancake collapse that actually did happen, the total devastation that happened. I, you know, that wasn't considered in the initial stages. Later on, it was being considered by some of the chiefs down in the command post, or the new makeshift command post.
+Right. And, and well, you know, we never had a high- we never had a collapse of a high-rise building in the history of New York or in the his- like to that extent, I don't think, in the history of the world. So it was something that was, you know, I won't say it wasn't considered because we did consi- you know, people were considering the effect of that heat on the metal structure of the building. What they were considering is an isolated collapse, a couple floors maybe collapsing. I don't think anyone considered the pancake collapse that actually did happen, the total devastation that happened. I, you know, that wasn't considered in the initial stages. Later on, it was being considered by some of the chiefs down in the command post, or the new makeshift command post.
 
 [01:13:00] Art Bell:  
 Some terrorist somewhere must have had an extremely good structural engineer, who knew exactly the way those towers were put together and exactly how much heat would be generated from the jet fuel that would be burning and what would happen. Do you think they knew all that?
@@ -1190,7 +1208,19 @@ And logically, in your mind, you had to think, "I'm going to die."
 Yeah, it's the end. It's going to be it's going to be you know it's going to happen. And basically, I thought it was going to happen quick. You know, and I was praying that it was going to happen quick. A lot of things flashed in front of your mind in that eight seconds. Like I said, that eight seconds it's exceedingly fast and exceedingly slow.
 
 [01:31:14] Art Bell:  
-Well, we've all you know everybody's seen the pictures a million times of that wreckage, and it does not seem possible to me that anybody period could have survived being inside that building when it came down. It just absolutely doesn't seem even remotely plausible. Not not even remotely. How could you have survived this?
+Well, we've all you know everybody's seen the pictures a million times of that wreckage, and it does not seem possible to me that anybody period could have survived being inside that building when it came down. It just absolutely doesn't seem-
+
+[01:31:34] Richard Picciotto:  
+Plausible.
+
+[01:31:34] Art Bell:  
+Even remotely plausible. Not not even remotely.
+
+[01:31:37] Richard Picciotto:  
+Right.
+
+[01:31:37] Art Bell:  
+How could you have survived this?
 
 [01:31:39] Richard Picciotto:  
 Well, what happened is in the stairwell where we were, the stairwell stretches from a little bit above the lobby because where the lobby was crushed, but so a little bit above that, maybe half a floor above, till approximately almost the fifth floor of the C stairwell basically was intact. That wasn't really intact, but it was semi intact. It was filled with debris. It was black because it went black almost essentially. We lost lights and was filled with debris. Like the stairs were torn aside in some places. The landings weren't there. Some places they were. It was almost like a funnel or a cave. But in this one little air pocket or void, where 12 firemen, myself being one of them, there was this woman, Josephine, who we, which I didn't talk about before, how I came across this group of people. If you want, I'll explain some of that.
@@ -1442,16 +1472,16 @@ You're right, and but you would have no way of really knowing how much was aroun
 No, I just assumed that there was. I assumed wrongly so that there was a hundred over a hundred feet of debris on top of us.
 
 [01:46:16] Art Bell:  
-Which also would have been a death sentence, right?
+Which also would have been a death sentence.
 
 [01:46:20] Richard Picciotto:  
-Well, I thought, like I said, my mind had had a hundred thoughts a minute. One of them was previously we had a fire last Father's Day, a Father's Day fire they called it, where we had three firemen in a two-story building that was that collapsed in Queens. They were alive; they were in the basement. We had radio contact with them, and we couldn't get to them in time because any type of collapse and any type of rescue is a hand operation. You can't bring heavy machinery in because if there is a void, you bring a bulldozer or a crane on top of it. It's just collapsing, crushing. So it's a hand operation. When we had this two-story building in Queens, and we knew we had three firemen in the basement alive, we couldn't get to them in time.
+Right. Well, I thought, like I said, my mind had had a hundred thoughts a minute. One of them was previously we had a fire last Father's Day, a Father's Day fire they called it, where we had three firemen in a two-story building that was that collapsed in Queens. They were alive; they were in the basement. We had radio contact with them, and we couldn't get to them in time because any type of collapse and any type of rescue is a hand operation. You can't bring heavy machinery in because if there is a void, you bring a bulldozer or a crane on top of it. It's just collapsing, crushing. So it's a hand operation. When we had this two-story building in Queens, and we knew we had three firemen in the basement alive, we couldn't get to them in time.
 
 [01:47:11] Art Bell:  
-So you thought you were promising that?
+So you thought you were probably in that s-
 
 [01:47:12] Richard Picciotto:  
-I said, well, if we can't get to guys with a two-story building, what chance do I have with a 110-story building?
+I said, well, if- if we can't get to guys with a two-story building, what chance do I have with a 110-story building?
 
 [01:47:17] Art Bell:  
 Yeah, that makes sense to me. Hold on, Chief. We'll be right back. From the high desert. I'm Art Bell, and this is Coast to Coast AM. You try and imagine. You close your eyes. You listen to this, and you try and imagine. Try and imagine.
@@ -1967,10 +1997,22 @@ I know. First of all, I just want to say we love you in South Texas. I'm coming 
 No, I wanted to be the chief. I wanted to be chief my whole career. I guess it's the type of personality that calls on the fire department. You know, and that studies to become a chief. I studied hard. These are life and death decisions. Someone has to make them, and I feel I'm competent to make them. I, you know, they're tough decisions to make, but I feel I'm competent to do it.
 
 [02:23:46] Art Bell:  
-Did he asked you also if you regretted any decision?
+Did- di- he asked you also if you, uh, if you regretted any decision that you did make?
 
 [02:23:52] Richard Picciotto:  
-I do not regret a single decision I made that day. No, believe me, I went through every decision I made numerous times. You know, we talked before about that guilt feeling and that guilt feeling is there, but when I step by step go through every decision I made, it's I'm happy with every decision I made.
+I do not regret a single decision I made that day.
+
+[02:23:54] Art Bell:  
+Now, wha-
+
+[02:23:55] Richard Picciotto:  
+And believe me, I went through- I went through every decision I made numerous times. You know, we talked before about that guilt feeling and that guilt feeling is there, but when I step by step go through every decision I made-
+
+[02:24:07] Art Bell:  
+It's comforting.
+
+[02:24:07] Richard Picciotto:  
+I'm happy with every decision I made.
 
 [02:24:09] Art Bell:  
 That's an amazing thing to say for a day of that magnitude and all of that happening.

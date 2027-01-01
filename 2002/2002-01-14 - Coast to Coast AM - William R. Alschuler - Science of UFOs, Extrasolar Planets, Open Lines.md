@@ -184,7 +184,13 @@ Oh, you mean by mail?
 Yeah.
 
 [00:22:50] Art Bell:  
-Well, yes, it does include UPS because there's nowhere to deliver to. Okay. So, yes, I'm afraid. You know, it's just it's ruined it, and I wonder when we are going to be all feeling safe enough, particularly public people, to accept mail. I don't know what the answer to that is, but I'll let you know.
+Well, yes, it does include UPS because there's nowhere to deliver to.
+
+[00:22:54] Caller 5:  
+Okay.
+
+[00:22:54] Art Bell:  
+So, yes, I'm afraid. You know, it's just it's ruined it, and I wonder when we are going to be all feeling safe enough, particularly public people, to accept mail. I don't know what the answer to that is, but I'll let you know.
 
 [00:23:07] Caller 5:  
 Well, you said you've got quite a complete song list. How about if I tell you some of the titles, and these are ones that are picked out, they kind of fit with some of the themes on the show.
@@ -565,7 +571,13 @@ Hello, Art.
 Hello.
 
 [00:36:43] Caller 11 (Don):  
-Good talk to you, long time listener.
+Good talk to you.
+
+[00:36:44] Art Bell:  
+And you, sir.
+
+[00:36:45] Caller 11 (Don):  
+Long time listener.
 
 [00:36:45] Art Bell:  
 Where are you?
@@ -864,10 +876,10 @@ Mm-hmm. Well,
 But I had no, you know, real immediate clue to it, and by that time I was in college. I had a lot of observing under my belt. I was well traveled, so I was interested by the fact that I couldn't figure out what it was without going to talk to someone else.
 
 [00:51:23] Art Bell:  
-Uh huh. So if you'd been an average Joe and you could not have walked back into the planetarium, most people can't just walk into a planetarium. You might have, to this very day, you might have imagined that you saw a flying saucer, right?
+Uh huh. So if you'd been an average Joe and you could not have walked back into the planetarium, most people can't just walk into a planetarium. You might have, to this very day, you might have imagined that you saw a flying saucer.
 
 [00:51:39] William R. Alschuler:  
-Though it wasn't very zippy.
+Right. Though it wasn't very zippy.
 
 [00:51:43] Art Bell:  
 Good point. When you look out into the sky and you look at all those stars, and now I hear we're discovering increasing numbers of planets about the stars,
@@ -1400,8 +1412,8 @@ Who are spending a little time examining that possibility?
 [01:21:46] William R. Alschuler:  
 Exactly. They're looking back over old records and trying to find out if anything appears in any of those. But it would be anomalous enough, I think, that anyone who saw a bright spike at a laser frequency would suddenly say, "Hmm, that's not a natural frequency you see in stars generally. What's that?" And would have already glommed onto it and tried to make something of it.
 
-[01:22:09] Art Bell:  
-In SETI, they call that a Wow signal.
+[01:22:08] Art Bell:  
+Well, in SETI, they call that a Wow signal.
 
 [01:22:12] William R. Alschuler:  
 Yes.

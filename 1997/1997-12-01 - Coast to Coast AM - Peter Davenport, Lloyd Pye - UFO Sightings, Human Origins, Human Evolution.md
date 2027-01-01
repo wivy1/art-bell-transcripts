@@ -1094,7 +1094,19 @@ Well, the archaeological evidence are is their bones that we are told are our an
 Okay, but there's not one, not one that's been captured.
 
 [01:38:08] Lloyd Pye:  
-Wrong. They have been captured. They have been killed. They have been enslaved. There's a lot of records of that. Okay. For example, we have the famous Roger Patterson film of 1967. All right, Roger Patterson took that film, and here, here's that film has probably been looked at maybe second only to the Kennedy assassination film of people trying to figure out how did he fake it or is it real?
+Wrong. They have been captured.
+
+[01:38:10] Art Bell:  
+Okay.
+
+[01:38:10] Lloyd Pye:  
+They have been killed. They have been enslaved. There's a lot of records of that. Okay. For example, we have the famous Roger Patterson film of 1967. All right.
+
+[01:38:20] Art Bell:  
+Mm-hmm.
+
+[01:38:20] Lloyd Pye:  
+Roger Patterson took that film, and here, here's that film has probably been looked at maybe second only to the Kennedy assassination film of people trying to figure out how did he fake it or is it real?
 
 [01:38:31] Art Bell:  
 Sure, but it's only a film though.

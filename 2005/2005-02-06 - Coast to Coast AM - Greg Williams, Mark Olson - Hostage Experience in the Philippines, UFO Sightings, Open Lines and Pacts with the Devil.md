@@ -225,10 +225,10 @@ And you know, I was still even during these interrogations, we're getting a litt
 Yes.
 
 [00:28:21] Greg Williams:  
-And I did strange little things like playing marbles with seeds in little holes. And one of the highlights was when I was feeling quite in despair. I had this little mole, this little black mole. You know, they have the big long snout. He used to visit once in a while and eat some of my scraps, like any rice that I had on the ground. And one day during the afternoon, he came to visit me, and he didn't even look for food. I was lying down, and he curled up in the back of my knee and went to sleep. And it was like the hand of God touched me and said, "You know, I'm still here."
+And I did strange little things like playing marbles with seeds in little holes. And one of the highlights was when I was feeling quite in despair. I had this little mole, this little black mole. You know, they have the big long snout. He used to visit once in a while and eat some of my scraps, like any rice that I had on the ground. And one day during the afternoon, he came to visit me, and he didn't even look for food. I was lying down, and he curled up in the back of my knee and went to sleep. And it was like the hand of God touched me and said, "You know, we're - I'm still here."
 
 [00:28:59] Art Bell:  
-Yeah. Anyway, you're you were tortured during that time.
+Mm-hmm. Anyway, you're - you were tortured during that time?
 
 [00:29:02] Greg Williams:  
 Yeah. Yeah, um, after -
@@ -636,7 +636,7 @@ And so, what? You ran inside and grabbed a video recorder? Or how did - camcorde
 Well, actually, we've had so many different sightings of aerial phenomena here. I had the camera ready, and as the first thing I saw was a shooting star. It was beautiful. It went over towards the mountain, and as I followed it with my eyes, then I saw the object bob up from behind the mountain and then bob back down.
 
 [00:59:44] Art Bell:  
-Do you know 99.9% of the people that ever get to see something like this never have the presence of mind to have a video camcorder nearby? I'm one of them. I mean, it's just not something you do. You know, haul around a camcorder for a once-in-a-lifetime shot of a UFO. God, I wish I'd had one when I saw mine, but of course I did not. You did. Congratulations.
+Do you know ninety-nine and nine tenths of the people that ever get to see something like this never have the presence of mind to have a video camcorder nearby? I'm one of them. I mean, it's just not something you do. You know, haul around a camcorder for a once-in-a-lifetime shot of a UFO. God, I wish I'd had one when I saw mine, but of course I did not. You did. Congratulations.
 
 [01:00:08] Mark Olson:  
 Thank you, sir. I've had that camera glued to my hand ever since May 2004 because we've had so many sightings here.
@@ -654,10 +654,10 @@ A few days ago. All right. Well, anything else other than what we - was there an
 It was very, very quiet. There was no sound whatsoever, and it flew so slowly that if it was any conventional aircraft, it would have been falling out of the sky.
 
 [01:00:43] Art Bell:  
-Just the way I described it. All right. Listen. Thank you. Thank you for coming on the air and congratulations on doing something that 99.9 of us can't do.
+Just the way I described it. All right. Listen. Thank you. Thank you for coming on the air and - and congratulations on doing something that ninety-nine and nine tenths of us can't do.
 
 [01:00:55] Mark Olson:  
-Thank you, Art. I appreciate it. I've been a long-time listener.
+Thank you, Art. I appreciate it. I've been a long-time listener. Thank you.
 
 [01:00:58] Art Bell:  
 Take care. Take care, my friend. All right. There you have it. Now, you go see this video. This is worth seeing. This is one of those. We got some proof here. Look at it. See what you think. I do. I do say it's mighty coincidental that all of this occurred on the very night that ABC was here. On my Let's Make a Deal line. You're on the air.
@@ -1191,10 +1191,16 @@ Because they didn't go with you?
 Yeah, we'd go into a house, start CPR, work on somebody. I'd see them sitting over there in a chair or hovering around us, you know, standing around, and never see them again. So I'm sure they're not going to go with us. They were separated, and they're not back in their body.
 
 [01:26:00] Art Bell:  
-Were there ever any people that you saw that went back and then ended?
+Were there ever any people that you saw that went back and then ended -
 
 [01:26:05] Caller 4 (Gene):  
-Yes, yes, yes, and those were the ones I knew that were going to make it, you know, because they would wind up in the ambulance with us. I'd see them at the emergency room.
+Yes.
+
+[01:26:06] Art Bell:  
+Yes?
+
+[01:26:06] Caller 4 (Gene):  
+Yes. Yes, and those were the ones I knew that were going to make it, you know, because they would wind up in the ambulance with us. I'd see them at the emergency room.
 
 [01:26:15] Art Bell:  
 Oh my God! So, you see dead people?
@@ -2853,7 +2859,13 @@ Really in a deep sleep, and you're aware of everything. And I saw a vision of wh
 Oh.
 
 [02:48:13] Caller 18 (Kathy):  
-And he appeared to be a man, a very, very good-looking man, as a matter of fact. And he-it was all sort of telepathic. He didn't speak, but he was offering me a pact with him that if I were to make this pact, I would have basically a very wonderful life, whatever I wanted, material, anything that I wanted.
+And he appeared to be a man, a very, very good-looking man, as a matter of fact. And he-it was all sort of telepathic. He didn't speak, but he was offering me a pact with him that if I were to make this pact, I would have basically a very wonderful life, whatever I wanted, material -
+
+[02:48:36] Art Bell:  
+Yes.
+
+[02:48:37] Caller 18 (Kathy):  
+Um, anything that I wanted, material -
 
 [02:48:39] Art Bell:  
 And how old were you at this?

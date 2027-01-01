@@ -56,10 +56,10 @@ Oh, wrong. Send it. Send it again. Send it to. Are you ready?
 About as ready as I can get.
 
 [00:13:15] Art Bell:  
-Okay, Art Bell at `mindspring.com`. Oh,
+Okay, Art Bell at `mindspring.com`.
 
 [00:13:19] Caller 1 (Larry):  
-That's on the computer.
+Oh, that's on the computer.
 
 [00:13:21] Art Bell:  
 That's true.
@@ -379,10 +379,10 @@ Hey, thanks for taking my call. I just wanted to share a couple experiences with
 I'll be darned! I don't recall talking about a sea hag, but anything on your chest unexpectedly that's an entity is going to get your attention. How'd you get rid of it?
 
 [00:29:14] Caller 5 (John):  
-Yeah, I'm with you. I just when one of your previous shows, I heard some of your callers talking about the old sea hag, the old sea witch. That
+Yeah, I'm with you. I just when one of your previous shows, I heard some of your callers talking about the old sea hag, the old sea witch. That had-
 
 [00:29:22] Art Bell:  
-No, no. I'm asking how you got rid of the one on your chest.
+I see. No, no. I'm asking how you got rid of the one on your chest.
 
 [00:29:27] Caller 5 (John):  
 They just she just appeared and tried to get up and got slammed back down, and then just you know within a minute or two, that that that spirit that thing was gone. But it's very frightening. But it hasn't. I haven't had any experiences for a number of years. But it was a short duration, a couple of years that it was happening, and I'm glad that it's finally gone.
@@ -769,13 +769,13 @@ Oh, absolutely. I mean, I've got a whole chapter about negative intention becaus
 That's right.
 
 [01:16:30] Lynne McTaggart:  
-Well, that's a negative intention. It's trying to kill something, and that's what negative, you know, that's what that kind of visualization is all the time. You kill your cancer in order to live, and that yes, there's been lots of studies of qigong masters and things showing that they can turn on positive intention and negative intention, and that
+Well, that's a negative intention. It's trying to kill something, and that's what negative, you know, that's what that kind of visualization is all the time. You kill your cancer in order to live, and that yes, there's been lots of studies of qigong masters and things showing that they can turn on positive intention and negative intention, and that-
 
 [01:16:52] Art Bell:  
-Well, okay,
+Well, okay, but could-
 
 [01:16:53] Lynne McTaggart:  
-The negative intention is pretty powerful.
+The posi- the negative intention's pretty powerful.
 
 [01:16:55] Art Bell:  
 Oh, okay, but you sort of did a it's negative but it's positive kind of thing. Like I'm going to shrink and kill my cancer cells. Let's really get off into the negative territory. Let's talk about, for example, a witch. Now there are women who claim that they can actually physically cause damage to a person. So instead of eating up the cancer cells, which is a sort of a negative thing, suppose somebody claims they can not only create but cause cancer to spread in a person. Let's really get negative here.
@@ -1048,7 +1048,7 @@ Okay, there have been some questions about it, about them. I mean, remember they
 Well, I guess what I'm asking is, what were the published results? I it seems like I remember something about Washington D.C. or some city. Oh,
 
 [01:54:07] Lynne McTaggart:  
-Yeah. Well, there were studies. They showed that when you had they they looked at 48 cities around America, and they found as long as there was a certain percentage of the population meditating, that the crime rate would go down. They did other studies looking at the misery index, you know, that unemployment and things like that, and they found again with a certain percentage of meditators, the misery index went down. They also had advanced meditators actually send an intention to hotspots like Israel, and they found that at certain points when they were sending meditate, you know, sending intentions with their meditation, that conflict dropped as well. So there's been enormous numbers of studies done by the TM group about this. But as I say, in the main, they were looking at just what happens when a certain percentage of the population is meditating regularly. They these were people who were just meditating; they weren't sending a deliberate intention to change something. So my question is to take it one step further and say, okay, what what goes on if we really we really send a deliberate intention to something, and we're all thinking the same thought at the same time? Now, I mean, there have been some studies like that. They were they studies where they had random event generators going on all the time, like the Global Consciousness Project, where they were trying to measure when lots of people are thinking the same thought at the same time. Does it have an effect on these random machines? And they found they did a whole bunch of studies on this, showing that, like when the O.J. Simpson trial, when every American was on the edge of his or her seat waiting to find out was O.J. guilty or innocent in his murder trial, at just that point they found there was an enormous shift on the REG machines running. Or they had them running around the world. They had similar things when the Princess of Wales was killed. There was a big shift,
+Yeah. Well, there were studies. They showed that when you had they they looked at 48 cities around America, and they found as long as there was a certain percentage of the population meditating, that the crime rate would go down. They did other studies looking at the misery index, you know, that unemployment and things like that, and they found again with a certain percentage of meditators, the misery index went down. They also had advanced meditators actually send an intention to hotspots like Israel, and they found that at certain points when they were sending meditate, you know, sending intentions with their meditation, that conflict dropped as well. So there's been enormous numbers of studies done by the TM group about this. But as I say, in the main, they were looking at just what happens when a certain percentage of the population is meditating regularly. They these were people who were just meditating; they weren't sending a deliberate intention to change something. So my question is to take it one step further and say, okay, what what goes on if we really we really send a deliberate intention to something, and we're all thinking the same thought at the same time? Now, I mean, there have been some studies like that. They were they studies where they had random event generators going on all the time, like the Global Consciousness Project, where they were trying to measure when lots of people are thinking the same thought at the same time. Does it have an effect on these random machines? And they found they did a whole bunch of studies on this, showing that, like when the O.J. Simpson trial, when every American was on the edge of his or her seat waiting to find out was O.J. guilty or innocent in his murder trial, at just that point they found there was an enormous shift on the REG machines running. Or they had them running around the world. They had similar things when the Princess of Wales was killed. There was a big shift. And of course, the bigg-
 
 [01:56:16] Art Bell:  
 And of course, nine eleven.

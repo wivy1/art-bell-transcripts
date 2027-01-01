@@ -2267,10 +2267,10 @@ Oh, that's not good, you know.
 I hope I reassured you. Oh, but there's actually a game going on. I've watched it develop. They make these bills longer and longer and longer. The Clean Air Act amendments of 1990 that I wrote against literally stacked up about a foot and a half tall. And you know, call me a conspiracyist or what have you. I'm convinced that part of the reason they made it so thick was in order to make sure that lots of things would get hidden that nobody would ever find.
 
 [02:43:01] Caller 12:  
-Right.
+Right. And so what-
 
 [02:43:01] Michael Fumento:  
-And so I'm sorry, but that if that is true, it is business as usual.
+So I'm sorry, but that- if that is true, it is business as usual.
 
 [02:43:05] Caller 12:  
 Yeah, right. Here we go. And so, what do you think about chemtrails? Do you think those are poisoning our airfields? Do you think that's another?
@@ -2279,13 +2279,13 @@ Yeah, right. Here we go. And so, what do you think about chemtrails? Do you thin
 I wonder if he's even heard of them. Have you heard of chemtrails, Michael?
 
 [02:43:17] Michael Fumento:  
-This supposed to be ozone related.
+Is this supposed to be ozone related?
 
 [02:43:19] Caller 12:  
-No, no, no.
+No, no, no, they're planes.
 
 [02:43:20] Art Bell:  
-No planes. No, no, no, no. I'll explain it to him, ma'am. There is a theory that we are being sprayed. That what appear to be contrails from airplanes are not looking like the contrails of old, but to people who believe this, Michael, they're looking like well, chemical dispersion. To be honest with you, and there are various theories about what the so-called chemtrails might be, but that's hot stuff on the internet, and we've had shows on it here, and I think there's going to be another one coming up on Monday with George, so it's you know it's sort of out there in the underculture. You know anything about it?
+No, no. No, no, no, no. I'll explain it to him, ma'am. There is a theory that we are being sprayed. That what appear to be contrails from airplanes are not looking like the contrails of old, but to people who believe this, Michael, they're looking like well, chemical dispersion. To be honest with you, and there are various theories about what the so-called chemtrails might be, but that's hot stuff on the internet, and we've had shows on it here, and I think there's going to be another one coming up on Monday with George, so it's you know it's sort of out there in the underculture. You know anything about it?
 
 [02:44:00] Michael Fumento:  
 No, and you know I try to make it a rule to not speculate and stick with what I know.

@@ -1423,6 +1423,9 @@ I don't know. East of the Rockies, you're on the air with Boris Said. Hello,
 [02:09:21] Caller 4 (T.L.):  
 Boris.
 
+[02:09:22] Art Bell:  
+Yes.
+
 [02:09:22] Boris Said:  
 Yes.
 
@@ -1431,6 +1434,9 @@ Good morning. How you doing?
 
 [02:09:23] Art Bell:  
 Where are you, sir?
+
+[02:09:23] Boris Said:  
+Morning.
 
 [02:09:24] Caller 4 (T.L.):  
 I'm here in Georgia.
@@ -2339,7 +2345,7 @@ Hello.
 Hello.
 
 [02:49:18] Art Bell:  
-Where are you?
+Where are- where are you?
 
 [02:49:19] Caller 16:  
 I'm in Chula Vista, California.
@@ -2816,7 +2822,7 @@ Right.
 All right.
 
 [03:07:19] Caller 23:  
-And look through there and study that, and you can get a lot, a lot of information out of that.
+And look through there and study that, and you, you can get a lot, a lot of information out of that.
 
 [03:07:24] Boris Said:  
 Okay.

@@ -155,10 +155,28 @@ Yeah.
 in the press. So anyway, continue, please.
 
 [00:12:31] Jim Dilettoso:  
-Right. Well, what the actual press story says is that the names are by name. Says that she denied that they had launched flares, but she said that one of their helicopter pilots had said he had seen flares. That was as official as it ever was.
+Right. Well, what the actual press story says is that the names are by name. Says that she denied that they had launched flares, but she said that one of their helicopter pilots had said he had seen flares. That was as official as it ever was. Now-
 
 [00:12:54] Art Bell:  
-Now, in other words, she never said that there were flares. It was a quote from an Apache helicopter pilot, right? Who said that he had he thought he had seen flares.
+So, in other words, she never said there w-
+
+[00:12:56] Jim Dilettoso:  
+No.
+
+[00:12:56] Art Bell:  
+that there were flares.
+
+[00:12:57] Jim Dilettoso:  
+No.
+
+[00:12:57] Art Bell:  
+It was a quote from a helic- an Apache helicopter pilot
+
+[00:13:01] Jim Dilettoso:  
+Right.
+
+[00:13:01] Art Bell:  
+who said that he had- he thought he had seen flares.
 
 [00:13:04] Jim Dilettoso:  
 Correct. And that became a snowball that the National Guard had launched flares. And when this first came up, I spent a lot of time and attention optically studying flares, airplanes, Hale-Bopp, city lights, these lights, etc., etc., in excruciating detail.
@@ -179,10 +197,28 @@ I have an easy dialogue with these people because in my day-to-day work, I have 
 No, in fact, now of course in the latter reports, the military absolutely denies that there were any flares. The Air Force says, “Uh-uh, we had nothing up that night. We certainly had no flares out. It was not us.”
 
 [00:15:28] Jim Dilettoso:  
-And it could be partially my persistence in having a gentleman's dialogue with a number of these official places to say, would you do it? What kind of flares were they? And in fact, I had the president of well-known, well-respected covert operations manufacturing company that makes flares for these agencies, had him in the lab, looked at all the videos, and he gave me a written report that says only one of the videos is flares, and that is the video that was shot by Richard Motzer and supplied to a local television station showing flares. Now this man had been out of town; he didn't know anything about the case at all, and we showed him these isolated pieces of video with the different lights in them, and also some other control objects that we put in just so that there was more things in the batch to look at than just the videos in the area of interest. And he said none of these are flares. They aren't the right color. They don't come on and go off the right way. I can't figure how they would hang that motionless. They don't stay on that long. And I just got tired of the whole flares thing. There were much more important issues than dealing with this petty infighting in the UFO research clubs, as I've come to think of them sometimes. When a real investigation is trying to be conducted, and we don't do this for money or for any other reason than to find out, I'm empirical about it. I'm not emotional. I just need to have the data. They're not flares.
+And it could be partially my persistence in having a gentleman's dialogue with a number of these official places to say, would you do it? What kind of flares were they? And in fact, I had the president of well-known, well-respected covert operations manufacturing company that makes flares for these agencies,
+
+[00:15:52] Art Bell:  
+Mm-hmm.
+
+[00:15:53] Jim Dilettoso:  
+had him in the lab, looked at all the videos,
+
+[00:15:56] Art Bell:  
+Good.
+
+[00:15:57] Jim Dilettoso:  
+and he gave me a written report that says only one of the videos is flares, and that is the video that was shot by Richard Motzer and supplied to a local television station showing flares. Now this man had been out of town; he didn't know anything about the case at all, and we showed him these isolated pieces of video with the different lights in them, and also some other control objects that we put in just so that there was more things in the batch to look at than just the videos in the area of interest. And he said none of these are flares. They aren't the right color. They don't come on and go off the right way. I can't figure how they would hang that motionless. They don't stay on that long. And I just got tired of the whole flares thing. There were much more important issues than dealing with this petty infighting in the UFO research clubs, as I've come to think of them sometimes. When a real investigation is trying to be conducted, and we don't do this for money or for any other reason than to find out, I'm empirical about it. I'm not emotional. I just need to have the data. They're not flares.
 
 [00:17:21] Art Bell:  
-All right, they're not flares. With all of the investigation you have done, now the V formation. Yes. When did that appear? Was that the ten o'clock stuff or the eight o'clock stuff?
+All right, they're not flares. With all of the investigation you have done, now the V formation.
+
+[00:17:28] Jim Dilettoso:  
+Yes.
+
+[00:17:29] Art Bell:  
+When did that appear? Was that the ten o'clock stuff or the eight o'clock stuff?
 
 [00:17:34] Jim Dilettoso:  
 That was the eight o'clock stuff.

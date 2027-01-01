@@ -139,19 +139,19 @@ See, the doctors they may be able to try to explain away why a person is paralyz
 When did this sleep paralysis begin for you?
 
 [00:18:49] Albert Taylor:  
-Well, it started when I was about five years old, and see, my family is from the south, and in the south they have a lot of superstitions. I'm from Los Angeles myself.
+Well, it started when I was about five years old, and see, my family is from the south, and in the south they have a lot of superstitions. I'm from Los Angeles myself. But in-
 
 [00:18:58] Art Bell:  
-You mean the south of California, or south?
+You mean the south of California, or the-
 
 [00:19:01] Albert Taylor:  
 I'm sorry, I'm sorry, back in New Orleans.
 
 [00:19:03] Art Bell:  
-Oh, New Orleans,
+Oh, New Orleans, right.
 
 [00:19:03] Albert Taylor:  
-Yeah, way back in the south,
+Yeah, way back in the south.
 
 [00:19:05] Art Bell:  
 Right?
@@ -295,7 +295,13 @@ Sleep paralysis - it may be a bit more than you imagine. My guest is Albert Tayl
 Back now, to Al. Well, I don't know. Should we call you Albert or Al?
 
 [00:31:35] Albert Taylor:  
-Al, Al fine.
+Al.
+
+[00:31:36] Art Bell:  
+Al.
+
+[00:31:36] Albert Taylor:  
+Al's fine.
 
 [00:31:37] Art Bell:  
 Al, it shall be then. All right, Al. So many people have shared this experience with you, and I have felt Al the beginnings of it. But I'm a kind of a control freak, and it scared the hell out of me. And when I have felt it, I have always fought it like crazy. I mean, like I'm fighting for my life. And it goes away.
@@ -625,10 +631,10 @@ Yes.
 I would say 110%. That's how sure I am.
 
 [00:44:20] Art Bell:  
-How long-
+How- how long-
 
 [00:44:20] Albert Taylor:  
-I don't doubt it at all. Not just because of floating out of the body, but I have had so many interesting experiences. See, all of this caught me by surprise, and I and we've only scraped the surface of what really happens while you're OBE.
+I mean, I, I don't doubt it at all. Not just because of floating out of the body, but I have had so many interesting experiences. See, all of this caught me by surprise, and I and we've only scraped the surface of what really happens while you're OBE.
 
 [00:44:33] Art Bell:  
 Right.
@@ -1488,11 +1494,20 @@ So that's kind of how it works.
 [01:47:11] Art Bell:  
 All right. When we come back from the top of the hour, I'm going to open the phone lines, which have been blazing away since the instant we began, but I felt like we had to get a good grounding here to understand what we're talking about.
 
+[01:47:23] Albert Taylor:  
+Mm-hmm.
+
 [01:47:23] Art Bell:  
-Can you do this anytime now that you want to?
+Can- can you do this anytime now that you want to? Or-
 
 [01:47:27] Albert Taylor:  
-8 out of 10 times, 8 out of 10, pretty much successful. And even sometimes in one night, I've been able to have leave the body three times in one night.
+8 out of 10 times.
+
+[01:47:28] Art Bell:  
+8 out of 10.
+
+[01:47:28] Albert Taylor:  
+I'm pretty much successful. And even sometimes in one night, I've been able to have leave the body three times in one night.
 
 [01:47:37] Art Bell:  
 Wow!
@@ -2470,13 +2485,13 @@ Boy, that would be so neat.
 Well, maybe you'll get back there, ma'am. Al, how are you doing? You still awake?
 
 [02:50:24] Albert Taylor:  
-I'm still. I'm fine.
+I'm still- I'm fine.
 
 [02:50:25] Art Bell:  
-Yeah, you do. You you sound
+Yeah, you do. You- you sound-
 
-[02:50:27] Albert Taylor:  
-Favorite subject.
+[02:50:25] Albert Taylor:  
+I'm energized. This is my favorite subject, Art.
 
 [02:50:27] Art Bell:  
 I know you sound awfully awake.
@@ -2583,6 +2598,9 @@ It's just terrible. I wake up and I see the mountains, and it's you smell the fl
 [03:07:33] Art Bell:  
 Paradise, paradise, paradise. All right.
 
+[03:07:35] Caller 8:  
+There you go.
+
 [03:07:35] Albert Taylor:  
 Do you get tired of rubbing it in?
 
@@ -2590,7 +2608,13 @@ Do you get tired of rubbing it in?
 Never, never.
 
 [03:07:39] Art Bell:  
-All right. Anyway, you're on the air with Al.
+All right.
+
+[03:07:40] Caller 8:  
+Oh, good eve-
+
+[03:07:40] Art Bell:  
+Anyway, you're on the air with Al.
 
 [03:07:42] Caller 8:  
 Great. Good evening, gentlemen. I was so excited to turn on the show tonight and find out what the topic is. It's something that I've been experiencing since I was about 16 years old, and you can't really talk to your friends about it. You know, I've spoken to my husband several times, and sometimes he raises an eyebrow, and I've kind of cut that a little bit.
@@ -2665,7 +2689,7 @@ It sure does. It sure does. And now this, like I said, this was about six months
 Right.
 
 [03:10:50] Caller 8:  
-And I just slip right through.
+And I just, and I just slip right through.
 
 [03:10:52] Albert Taylor:  
 Right.
@@ -3418,16 +3442,16 @@ Yeah, like what you were talking about-that how you pick your parents and so on.
 No, no, no. Because they don't push you towards. Because it's all an agreement. You're not forced to do anything.
 
 [03:44:33] Caller 13 (Hal):  
-Oh, I call it collaboration. I understand what you're saying, but like the woman in my dream or whatever looks just like my wife, also. Maybe she was
+Oh, I call it collaboration. I understand what you're saying, but like the woman in my dream or whatever looks just like my wife, also. So, may-
 
 [03:44:43] Albert Taylor:  
-Helping you to guide you.
+And maybe she was help- helping you to gu- guide you to
 
 [03:44:45] Caller 13 (Hal):  
-That's what I was trying to say.
+That's what I was trying to convey.
 
 [03:44:46] Albert Taylor:  
-What you already wanted to do, what you agreed to do.
+what you already wanted to do, what you agreed to- to do.
 
 [03:44:49] Caller 13 (Hal):  
 Yeah, that's what I was trying to convey.

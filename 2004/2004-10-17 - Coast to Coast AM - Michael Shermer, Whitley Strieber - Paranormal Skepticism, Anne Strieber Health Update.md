@@ -23,10 +23,10 @@ It is. Turn your radio off, please.
 I got it off.
 
 [00:16:49] Art Bell:  
-Excellent. Okay, what-
+Excellent. Who- uh, wh- who- who-
 
 [00:16:50] Caller 1 (Jerry):  
-I was wondering.
+Okay, what I- what I wa- was wondering-
 
 [00:16:53] Art Bell:  
 Who and where are you?
@@ -230,10 +230,16 @@ Which is what you're doing, really.
 I am. I really, really, really, with all my heart, asking for that.
 
 [00:26:21] Art Bell:  
-You would like them to pray for a connection. Yes. Yes.
+You would like them to pray for a connection.
+
+[00:26:23] Caller 4 (Linda):  
+Yes.
+
+[00:26:24] Art Bell:  
+Yes. Well, I-
 
 [00:26:25] Caller 4 (Linda):  
-Well, this is the first time I've called, and I just really felt like this is what I needed to do.
+And this is the first time I've called, and I just really felt like this is what I needed to do.
 
 [00:26:30] Art Bell:  
 Well, I wish you luck.
@@ -242,7 +248,13 @@ Well, I wish you luck.
 Thank you, Art.
 
 [00:26:33] Art Bell:  
-Okay. Good night.
+All right.
+
+[00:26:33] Caller 4 (Linda):  
+Okay.
+
+[00:26:34] Art Bell:  
+Good night.
 
 [00:26:34] Caller 4 (Linda):  
 Good night.
@@ -1825,7 +1837,7 @@ I think it's pretty obvious that there were a lot of political, economic reasons
 Well, there's a political word for that. It's called they call it waffling. You see, and you can't waffle.
 
 [01:53:19] Michael Shermer:  
-Yeah,
+Yeah, flip-flop, right.
 
 [01:53:19] Art Bell:  
 You can't be wrong.
@@ -2233,13 +2245,31 @@ It's really an amazing thing to see. It is so unbelievable.
 Stealth bomber
 
 [02:16:06] Michael Shermer:  
-That if we didn't know about stealth technology, if it was you know out in the desert and it was kind of dusk and you weren't quite sure and you believe in UFOs and you saw that thing, you would definitely think it was some sort of UFO. I mean, it's really weird looking. It just looks like a black hole in the sky, triangular hole in the sky. It's pretty spooky, but we know what it is in that case. So, what are the chances that the other things we don't quite know what they are represent aliens from another planet, or just another form of type of stealth aircraft that we just don't know what's going on in our top secret government? You know, I mean, these things do happen.
+That if we didn't know about stealth technology,
+
+[02:16:09] Art Bell:  
+But we do.
+
+[02:16:09] Michael Shermer:  
+If it was, you know, out in the desert and it was kind of dusk and you weren't quite sure and you believe in UFOs and you saw that thing, you would definitely think it was some sort of UFO. I mean, it's really weird looking. It just looks like a black hole in the sky, triangular hole in the sky. It's pretty spooky, but we know what it is in that case. So, what are the chances that the other things we don't quite know what they are represent aliens from another planet, or just another form of type of stealth aircraft that we just don't know what's going on in our top secret government?
+
+[02:16:45] Art Bell:  
+Hmm.
+
+[02:16:45] Michael Shermer:  
+You know, I mean, these things do happen.
 
 [02:16:47] Art Bell:  
 Do you think SETI is a waste of money?
 
 [02:16:50] Michael Shermer:  
-No, I think it's. I think they have. It's a long shot that they'll succeed, a real long shot. However, it's so cheap to do compared to where else we spend our money. I think it's well worth the cost. In any case, it's not a government-funded thing anymore. It's all privately funded, so people can do whatever they want with their money. And you know, Paul Allen wants to, you know, fund that like he did the SpaceShipOne. I think it's terrific.
+No, I think it's-
+
+[02:16:51] Art Bell:  
+Hmm.
+
+[02:16:52] Michael Shermer:  
+I think they have. It's a long shot that they'll succeed, a real long shot. However, it's so cheap to do compared to where else we spend our money. I think it's well worth the cost. In any case, it's not a government-funded thing anymore. It's all privately funded, so people can do whatever they want with their money. And you know, Paul Allen wants to, you know, fund that like he did the SpaceShipOne. I think it's terrific.
 
 [02:17:14] Art Bell:  
 Would you be against government money being used as any part of that effort?

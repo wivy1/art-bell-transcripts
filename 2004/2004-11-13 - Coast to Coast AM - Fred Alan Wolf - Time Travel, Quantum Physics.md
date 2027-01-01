@@ -313,10 +313,10 @@ Yeah, and then the other thing that I think really bothers me is a couple of cal
 Well, we are. We are.
 
 [00:38:07] Caller 7 (Mike):  
-I don't really believe that we're warlike, but
+And I- I don't really believe that we're warlike, but I- I do believe that-
 
 [00:38:10] Art Bell:  
-I- Sir, listen, it's- I don't think that it's all that awful a thing to admit, but if you look back on the history of the United States, in fact, nearly every great power that's dominated the world at some point or another, they've all been kind of warlike.
+No, wait a minute, sir. Listen, it's- I don't think that it's all that awful a thing to admit, but if you look back on the history of the United States, in fact, nearly every great power that's dominated the world at some point or another, they've all been kind of warlike.
 
 [00:38:30] Caller 7 (Mike):  
 Yeah, well, that gets to my point, and it's sort of like the essence of the universe is violence, and whether or not it's like righteous violence or evil violence is kind of immaterial because it's based on the perspective of the people involved.
@@ -838,10 +838,16 @@ Disappear, yes, as in
 That's like in the time travel movies that you see. We would still be in this time, but it would travel back in time and disappear from our view, so to speak.
 
 [01:18:23] Art Bell:  
-And it would pop into let's use 10 years. It would just pop into the- in the midair?
+And it would pop into-
+
+[01:18:26] Fred Alan Wolf:  
+Past.
+
+[01:18:26] Art Bell:  
+Let's use 10 years. It would just pop into the- in the midair?
 
 [01:18:30] Fred Alan Wolf:  
-If it would do so, provided there was a portal by which it could emerge in the past. In other words, a time machine would have to have been built 10 years ago in order for this to happen, so we if we built the machine now, 10 years into the future from now, somebody could enter the machine and come out now. You follow what I'm saying?
+If it would do- it would do so, provided there was a portal by which it could emerge in the past. In other words, a time machine would have to have been built 10 years ago in order for this to happen, so we if we built the machine now, 10 years into the future from now, somebody could enter the machine and come out now. You follow what I'm saying?
 
 [01:18:55] Art Bell:  
 I'm not sure.
@@ -1018,7 +1024,7 @@ Okay. Well, the nail. There's a really good nail up there on the website. Either
 I'm not sure. I haven't seen your latest posting.
 
 [01:31:30] Art Bell:  
-Oh, you haven't seen this. All right. Well, I read it.
+Oh, you haven't seen this. All right. Well, I read it to you anyway.
 
 [01:31:33] Fred Alan Wolf:  
 I know the double slit experiment, so I can certainly explain it to anybody.
@@ -1171,7 +1177,13 @@ Well, I thought about that a couple of times, and I'm a kind of a strange duck w
 For example,
 
 [01:38:47] Fred Alan Wolf:  
-Well, I'm interested in for some bizarre reason to the just before the Nazis came into power in Germany. I'm very interested in culture that created the whole idea of the Social Democrats and Nazi the National Socialist Party, and I'm interested in that time period because it turns out that this was the time period of the greatest schism in physics that ever could possibly come into being,
+Well, I'm interested in for some bizarre reason to the just before the Nazis came into power in Germany.
+
+[01:38:56] Art Bell:  
+Real-
+
+[01:38:56] Fred Alan Wolf:  
+I'm very interested in culture that created the whole idea of the Social Democrats and Nazi- the Nationalist Socialist Party, and I'm interested in that time period because it turns out that this was the time period of the greatest schism in physics that ever could possibly come into being,
 
 [01:39:16] Art Bell:  
 Which was?
@@ -1531,16 +1543,22 @@ Yes.
 For me, I would want to go and see the birth, life, and crucifixion of Jesus. That would have been a moment of quite a bit of mixing it up, huh?
 
 [02:08:42] Fred Alan Wolf:  
-Well, I didn't say I wouldn't want to go there. I'm just saying, what I where would I want to go first? See, the point is, recent history interests me more from the point of view that as we go further back in time, we don't really the past is so fuzzy. You talk about the future being undetermined, believe me, the past is far more undetermined than the future is. We know more about what's going to happen in the future than we're ever going to know what happened back there.
+Well, I didn't say I wouldn't want to go there. I'm just saying, what I where would I want to go first? See, the point is, recent history interests me more from the point of view that as we go further back in time, we don't really the past is so fuzzy. You talk about the future being undetermined, believe me, the past is far more undetermined than the future is, right? We know more about what's going to happen in the future than we're ever going to know what- what happened back- back there.
 
 [02:09:09] Art Bell:  
-If you could confirm the life and
+But if you could- if you could confirm the life and
 
 [02:09:12] Fred Alan Wolf:  
 That would be interesting,
 
 [02:09:13] Art Bell:  
-Death and resurrection of Jesus, then you'd be answering the big question about the single consciousness.
+Death and resurrection of Jesus, then-
+
+[02:09:15] Fred Alan Wolf:  
+Yeah.
+
+[02:09:16] Art Bell:  
+Then you'd be answering the big question about the single consciousness.
 
 [02:09:19] Fred Alan Wolf:  
 I think I'd want to spend some time with the Buddha. By the way, I would spend time in India first.

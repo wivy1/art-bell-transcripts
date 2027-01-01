@@ -519,10 +519,10 @@ Oh my God!
 Yeah, and in fact, a week ago Thursday there was a big march in Russia, in Moscow and the banners that were being carried called for all-out war on NATO, and the scariest banner that was carried by the marchers said, "It's time to start bombing the military bases in the United States."
 
 [00:37:40] Art Bell:  
-I think the last time you were on this program, you said something that shocked a lot of people. You said, "Again, let's go over launch on warning means if our northern defense network of radar were to detect a massive launch coming from Russia, it would on warning turn the keys and we would launch our missiles, causing a full exchange." And I've got a little fax here reminding me, David in Salinas, California, that our president apparently has done away with launch on warning. In other words, and what that means is that before we would launch anything, a nuclear detonation would have to occur on the U.S. mainland.
+I think the last time you were on this program, you said something that shocked a lot of people. You said, "Again, let's go over launch on warning means if our northern defense network of radar were to detect a massive launch coming from Russia, it would on warning turn the keys and we would launch our missiles, causing a full exchange." And I've got a little fax here reminding me, David in Salinas, California, that our president apparently has done away with launch on warning. In other words, and what that means is that before we would launch anything, a nuclear detonation would have to occur on the U.S. mainland. Yes?
 
 [00:38:31] Jeffrey Nyquist:  
-Yes. Yes, that's right. We have ground sensors to detect the nuclear hits on our territory, and the rule now is, from a presidential directive decision, that we will not launch our rockets until our ground sensors have detected this. Now, to be fair to the president, I think that this was anticipating the Y2K problem because of the possible failure of early warning systems this year. We don't want to trigger an accidental nuclear war.
+Yes, uh, that's right. We have ground sensors to detect the nuclear hits on our territory, and the rule now is, from a presidential directive decision, that we will not launch our rockets until our ground sensors have detected this. Now, to be fair to the president, I think that this was anticipating the Y2K problem because of the possible failure of early warning systems this year. We don't want to trigger an accidental nuclear war.
 
 [00:39:02] Art Bell:  
 No, we don't.
@@ -936,7 +936,7 @@ Which one is that?
 Well, it's a- it's going to be kind of hard to explain. After Desert Storm, the Air Force decided to quickly mobilize its troops and equipment that it didn't need to send people and equipment from different bases all across the United States.
 
 [01:11:25] Art Bell:  
-Well, let me fill in. I know, for example, that we store equipment close, tanks and other heavy armor, now close, so that we can simply mobilize troops and their armor awaits them, so we can attack Iraq if we have to. Is that what you were talking about?
+Well, let me fill in. I know, for example, that we store equipment close, tanks and other heavy armor, now close, so that we can simply mobilize troops and their armor awaits them, so, so we can attack Iraq if we have to. Is that what you were talking about?
 
 [01:11:45] Caller 4 (Dale):  
 No, sir. This is completely different. Obviously, we have stuff stored over in the Middle East.

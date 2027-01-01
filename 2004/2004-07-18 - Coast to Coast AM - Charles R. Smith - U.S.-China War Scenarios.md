@@ -1757,10 +1757,10 @@ Okay, that's one complaint right there that we don't have that many feet on the 
 Yeah, one of the biggest problems with the human intelligence in the CIA is you know they're still fighting the old Cold War style that we can go up against Al Qaeda by hanging out at cocktail parties in Nigeria and Switzerland. Okay, it doesn't work that way.
 
 [02:38:12] Art Bell:  
-Okay, listen. A lot of people want to talk to you. I could pepper you with questions, but first-time caller line, your turn with Charles Smith. Hello.
+Okay, listen. A lot of people want to talk to you. I could pepper you with questions, but first-time caller line, your turn with Charles Smith. Hello. Hello?
 
-[02:38:20] Caller 15:  
-Hello. Yeah, I'd like to ask you, Mr. Smith, if you would, if you'd address Chinese diversion and acquisition networks that are operating in the United States.
+[02:38:21] Caller 15:  
+Yeah, I'd like to ask you, Mr. Smith, if you would, if you'd address Chinese diversion and acquisition networks that are operating in the United States.
 
 [02:38:33] Charles R. Smith:  
 The Chinese currently operate some 2,000 front companies here in the United States. These are actually Chinese army-owned companies. I want to put that caveat on there. I mean, we're not talking about guys that may be nebulously attached to the Chinese army. I'm talking about directly owned and operated. They acquire commercial as well as military intelligence. They have the second-largest commercial and military intelligence espionage operation in the U.S., followed only by France. I'm sure you're shocked and surprised to find that the French have the largest commercial espionage operation in the U.S.

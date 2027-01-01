@@ -61,7 +61,7 @@ So, so well, that's what she said. This feng shui lady said that. So she called 
 Uh huh.
 
 [00:19:41] Caller 1 (Anthony):  
-But whenever she came to the wall, the flame blew out. The energy hasn't left the wall, and she says it maybe it may be causing her to have body aches and is destroying her immune system.
+Uh huh. But whenever she came to the wall, the flame blew out. The energy hasn't left the wall, and she says it maybe it may be causing her to have body aches and is destroying her immune system.
 
 [00:19:57] Art Bell:  
 Oh my God!
@@ -84,10 +84,16 @@ Hey, Art. Wow, I'm overwhelmed to talk to you again. The last time was when you 
 That was many years ago, but thanks. Worst day when I woke up drug addicted in a cardboard box in the rain in 1977 in San Rafael, California, and that was the end of my drug addiction. I've been 30 years now without.
 
 [00:24:25] Art Bell:  
-How long had you been drug addicted?
+How- how long had you been drug addicted?
 
 [00:24:27] Caller 2 (Tommy):  
-God, I was a hippie street kid in Haight-Ashbury when I was 15 in 1967.
+Yeah. God, I was a- I was a hippie street kid in Haight-Ashbury when I was
+
+[00:24:33] Art Bell:  
+Mm-hmm.
+
+[00:24:33] Caller 2 (Tommy):  
+15 in 1967.
 
 [00:24:34] Art Bell:  
 And you woke up in a cardboard box at what age?
@@ -108,7 +114,13 @@ I guess there are worse ways to go, right?
 Yeah,
 
 [00:25:38] Art Bell:  
-I mean, than dying because he had a heart attack because you were so happy.
+I mean, than
+
+[00:25:39] Caller 2 (Tommy):  
+Yeah.
+
+[00:25:39] Art Bell:  
+dying because he had a heart attack because you were so happy.
 
 [00:25:42] Caller 2 (Tommy):  
 Yeah, and that's how they found him with the smile on his face in his chair.

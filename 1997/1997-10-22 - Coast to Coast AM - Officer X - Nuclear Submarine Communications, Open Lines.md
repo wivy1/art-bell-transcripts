@@ -72,7 +72,7 @@ Yes, that form of communication is called ELF, or E-L-F, extremely low frequency
 Sure.
 
 [00:10:11] Officer X:  
-And so this slows the transmission rate considerably as opposed to sending something in the clear. And the low frequency, you know, further limits the amount of signal that you can transfer. ELF essentially sends five-letter groups that are random. For instance, G might be a five-letter group. A group of five letters on ELF might take as long as 10 minutes to receive.
+And so this slows the transmission rate considerably as opposed to sending something in the clear. And the low frequency, you know, further limits the amount of signal that you can transfer. ELF essentially sends five-letter groups that are random. For instance, E-E-F-M-G might be a five-letter group. A group of five letters on ELF might take as long as 10 minutes to receive.
 
 [00:10:40] Art Bell:  
 Wow.
@@ -839,7 +839,13 @@ And I like that guy about the submarine. That's pretty scary.
 Did you believe him?
 
 [01:15:47] Caller 2:  
-Probably, yeah. I was in the military myself. Yeah, I believed him too. I was in crypto. We did some very bizarre things.
+Probably, yeah. I was in the military myself.
+
+[01:15:50] Art Bell:  
+Yeah, I believed him too.
+
+[01:15:51] Caller 2:  
+Yeah, I was in crypto. We did some very bizarre things.
 
 [01:15:56] Art Bell:  
 If you had to guess, would you say he probably got a call a few moments ago telling him enough?
@@ -953,7 +959,7 @@ If you ever called it a ship, it was just a boat. That was the first one, and bo
 Well, I think that he was referring to the Dallas with the Mark 48s.
 
 [01:19:48] Caller 3:  
-Oh, that's right. He said he was at a Dallas. On the Dallas.
+Well, that's right. He said he was at a Dal- on the Dallas.
 
 [01:19:50] Art Bell:  
 Yeah.
@@ -1155,7 +1161,13 @@ Yeah.
 It's quite obvious to me. I'm one of the fortunate people who was nuked in the 1950s.
 
 [01:39:04] Art Bell:  
-Well, my only hope is that Officer X, we'll call him, is not now in big trouble.
+Well, my only hope
+
+[01:39:05] Caller 5 (Leslie):  
+And I-
+
+[01:39:06] Art Bell:  
+is that Officer X, we'll call him, is not now in big trouble.
 
 [01:39:10] Caller 5 (Leslie):  
 What did I call him?
@@ -1363,7 +1375,7 @@ You asked essentially before what people were going to do during the upcoming ca
 Celebrating.
 
 [01:55:52] Caller 8 (Ed):  
-Celebrating. I'm right now. I'm working three jobs, just trying to make ends meet, and to see all those the crazy way that we're living stuff that will be a refresher for me. And I wanted to ask you, Art, when you had Merle Haggard on before?
+Celebrating. I- right now I'm working three jobs, just trying to make ends meet, and to see all those- the crazy way that we're living stop, that will be a refresher for me. And I wanted to ask you, Art, when you had Merle Haggard on before?
 
 [01:56:06] Art Bell:  
 Yes.
@@ -1686,7 +1698,7 @@ Okay. Well, what would happen if they had two clones of me, and I got killed in 
 You'd be dead.
 
 [02:09:11] Caller 11 (Jimmy):  
-Well, after my spirit in those clones.
+Well, what would happen to my spirit in those clones?
 
 [02:09:14] Art Bell:  
 Well, I don't think your consciousness would be imparted to those clones. Now there is one way down line where that might be different. Let us assume that you've got two clones, and you're killed in a car wreck, and they manage to, in fact, download your brain to one of the clones. Then your consciousness and you would, in fact, continue in a new body.
@@ -1749,7 +1761,13 @@ What do you think?
 I believe you probably are.
 
 [02:11:38] Art Bell:  
-No matter what answer I were to give you, would you believe it?
+No matter what answer I were to give you,
+
+[02:11:40] Caller 12:  
+Uh-huh.
+
+[02:11:41] Art Bell:  
+would you believe it?
 
 [02:11:42] Caller 12:  
 Yeah.

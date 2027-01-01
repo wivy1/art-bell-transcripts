@@ -3040,7 +3040,7 @@ No.
 They're a musical group out of London. They're probably they were nominated for best album of the year. They have songs about aliens, about the future. Their last album was called OK Computer. Their next album is called Kid A.
 
 [02:43:39] Art Bell:  
-Okay, send me a sample.
+Okay, send me a- send me a sample.
 
 [02:43:41] Caller 15 (Ryan):  
 I'd love to. And my question is: You guys seen the movie Fight Club?
@@ -3053,6 +3053,9 @@ Oh yeah.
 
 [02:43:47] Caller 15 (Ryan):  
 Have you ever played the video game James Bond on Nintendo?
+
+[02:43:50] Art Bell:  
+No.
 
 [02:43:51] Burt Kearns:  
 No.

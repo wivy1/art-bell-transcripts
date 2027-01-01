@@ -788,7 +788,13 @@ Well, Art, it's interesting that you use the term "cleaning a problem" because w
 Cleaners.
 
 [01:20:00] David Race Bannon:  
-Assassins were known as cleaners, and there was other work that we did as well. But that was primarily our team's function. Interpol itself has such a long and nefarious history-a shadowy history. Even the United States, where they were granted complete immunity from prosecution for any of their actions, from President Reagan, because of this history, they tend to organize subdirectorates that do not communicate with other subdirectorates about their functions. So, although I do know that Commissioner Defere began working against child sex slavery in 1979 when he founded the Archangel Subdirectorate, how he was then able to continue to acquire funding through the many years until 1991 when it was disbanded is something about which I am ignorant.
+Assassins were known as cleaners, and there was other work that we did as well. But that was primarily our team's function. Interpol itself has such a long and nefarious history-a shadowy history. Even the United States, where they were granted complete immunity from prosecution for any of their actions, from President Reagan, because of this history, they tend to organize subdirectorates that do not communicate with other subdirectorates about their functions. So, although I do know that Commissioner Jacques Defere began working against child sex slavery in 1979 when he founded the Archangel Subdirectorate,
+
+[01:20:45] Art Bell:  
+Mm-hmm.
+
+[01:20:45] David Race Bannon:  
+how he was then able to continue to acquire funding through the many years until 1991 when it was disbanded is something about which I am ignorant.
 
 [01:20:55] Art Bell:  
 Well, again, though, with regard to how recruiting is done, they do they recognize that you seem to have particularly harsh emotions when working in this area? And does someone come to you and say, "Look, we've got sort of an organization within an organization that takes care of these kinds of things." How's that done?
@@ -1220,13 +1226,19 @@ They exposed him and traded him for me.
 Wow. So you obviously had enough oomph to get something like that done. I'm aware that you know trades are done from time to time, but it's rarer than not, isn't it? I mean,
 
 [02:03:48] David Race Bannon:  
-It is, and I don't think I had any juice at all, Art. I think that it was that my longtime colleague and friend in the South Korean Secret Service had the juice, and Jacques Defere with Interpol had the juice.
+It is, and I don't think I had any juice at all, Art. I think that it was that my longtime colleague and friend in the South Korean Secret Service had the juice,
+
+[02:03:59] Art Bell:  
+Gotcha.
+
+[02:04:00] David Race Bannon:  
+and Jacques Defere with Interpol had the juice, and-
 
 [02:04:02] Art Bell:  
-Well, it's still who you know, right?
+Well, it's still who you know.
 
 [02:04:04] David Race Bannon:  
-It's all who you know, and gratefully, it is a type of work that's based entirely on personal loyalties, and they felt a sense of loyalty to me to the point where they assisted in getting me my freedom.
+Right. It's all who you know, and gratefully, it is a type of work that's based entirely on personal loyalties, and they felt a sense of loyalty to me to the point where they assisted in getting me my freedom.
 
 [02:04:18] Art Bell:  
 Apparently so, Doctor. We live in a time where they're driving airplanes into buildings and the Pentagon and killing as many of us as they can. Latest in Spain, and so. I think that the need for this sort of thing is greater in a way than it ever was before, and I'm speaking bluntly about tracking people down and killing them before they kill us. It just seems like the need today would perhaps even be greater than when you were doing the work you were doing.
@@ -1294,10 +1306,10 @@ Having said that, in our experience, we found that most of the networks were not
 What is your take on September 11th? What occurred September 11th is, in other words, you've had plenty. We all have had plenty of time to think of it since then. And if you were in charge of things now, Doctor, what would you be doing with respect to Al Qaeda?
 
 [02:15:44] David Race Bannon:  
-Well, I do believe that there's been a lot of aggressive movement by very competent intelligence professionals. I think that in this particular case, and I know how bloodthirsty this sounds, but we must continue in the track we've been taking, which is to aggressively infiltrate these networks as much as possible, and if not torture, find other means to prosecute these individuals, and if necessary, eliminate them. I recognize that's a bloodthirsty stance, and there may be many people who disagree. But in this case, we're talking about saving not just thousands, but tens of thousands of lives if we can stop these from infiltrating within the U.S. borders and taking lives.
+Well, I do believe that there's been a lot of aggressive movement by very competent intelligence professionals. I think that in this particular case, and I know how bloodthirsty this sounds, but we must continue in the track we've been taking, which is to aggressively infiltrate these networks as much as possible, and if not torture, find other means to prosecute these individuals, and if necessary, eliminate them. I recognize that's a bloodthirsty stance, and there may be many people who disagree. But in this case, we're talking about saving not just thousands, but tens of thousands of lives if we can stop these from- fanatics from infiltrating within the U.S. borders and taking lives.
 
 [02:16:36] Art Bell:  
-Here's something purportedly from a police instructor. I'm a police instructor. He says, "How can I obtain a CD or cassette copy of the interview tonight? I'd like to use it for training." Well, it really wouldn't happen, would it, Doctor?
+Mm-hmm. Here's something purportedly from a police instructor. I'm a police instructor. He says, "How can I obtain a CD or cassette copy of the interview tonight? I'd like to use it for training." Well, it really wouldn't happen, would it, Doctor?
 
 [02:16:52] David Race Bannon:  
 I would strongly encourage any legitimate law officer to strenuously avoid making the choices that I did.
@@ -1702,7 +1714,13 @@ Statute. Yes.
 Mm-hmm.
 
 [02:44:07] Caller 11 (Christina):  
-Yes. But everybody dropped out but me, and my motivation to the whole thing was that I wanted to be able to look at my son straight in the eye. Of course, brought it up and say I did the best I could to make these people accountable. I do believe that they were trafficking in pornography.
+Yes. But everybody dropped out but me, and my motivation to the whole thing was that I wanted to be able to look at my son straight in the eye,
+
+[02:44:19] Art Bell:  
+Of course.
+
+[02:44:19] Caller 11 (Christina):  
+if he ev- brought it up and say I did the best I could to make these people accountable. I do believe that they were trafficking in pornography becau-
 
 [02:44:30] Art Bell:  
 Okay, well, I think we've got it. Anyway, I you know, Doctor, if people suspect that something's going on, would it be the FBI that they would go to if they have information on a child suspect child trafficking or something as horrible as that is going on. Where do you go? Where would you recommend people go?
@@ -1759,7 +1777,7 @@ Okay. So even if he went through the court system, you still knew he was guilty.
 Archangel did. Yes. Archangel has been disbanded. I should stress, but yes, even if someone went through the legal system, if there was absolute proof this individual were guilty, and we're talking about eyewitness reports and unaltered video and photographic images, but because of this, the technical arm of Archangel Rosetta would assign a dossier to a cleaner, and the individual would be eliminated.
 
 [02:47:39] Caller 12 (Patrick):  
-Okay, one more question: Are you aware of CSIS, or "Seesis", or I think they're called here in Canada, or the RCMP being involved at all with Interpol?
+Okay, one more question: Are you aware of C-I-S-S, or "Seesis", or I think they're called here in Canada, or the RCMP being involved at all with Interpol?
 
 [02:47:49] David Race Bannon:  
 Not that I know of.

@@ -392,8 +392,8 @@ He needs to see a pediatric neurophys a neuro physician. We have one, Dr. Amnon 
 [00:58:46] Art Bell:  
 It is bad now. I feel so sorry for the parents.
 
-[00:58:49] William Louis McDonald:  
-No respite. We have no.
+[00:58:48] William Louis McDonald:  
+But my wife and I have no respite. We have no res-
 
 [00:58:51] Art Bell:  
 Yeah, no, no rest. I know the parents are just totally frazzled. Bill,
@@ -618,10 +618,10 @@ Exactly. It's all connecting.
 Okay. Well, I read a story in the first hour. More and more animals, more and more creatures. For example, the Komodo lizard are becoming suddenly able to have what we regard as virgin births.
 
 [01:32:43] William Louis McDonald:  
-Yeah. Now, Art, that's been known in fish and frogs forever. Most lizard herpetologists, those diapsid animals, which are your birds and your lizards, many of the herpetologists will tell you that that is not unknown in lizard.
+Yeah. Now, Art, that's been known in fish and frogs forever. Most lizard herpetologists, those diapsid animals, which are your birds and your lizards, many of the herpetologists will tell you that that is not unknown in lizards and birds as well.
 
 [01:33:00] Art Bell:  
-Oh, that's right. Well, no, but nature finds a way.
+Oh, that's right. No, but nature finds a way.
 
 [01:33:04] William Louis McDonald:  
 Absolutely, nature does. But what I'm going to suggest is that several things. First of all, we can't really compare the lizard situation to humanoid or the primateoid situation.
@@ -705,7 +705,7 @@ Right.
 You have an amygdala guy that's a regular guest at George's. The problem again is the statistics. These kids are popping up faster. I just got some incredible emails. I am answering my emails as I talk on the radio. I've got a PC on one side of me and a laptop on the other. And what's going on right now is I've got people that I haven't talked to in almost 10 years, very dear friends, and they know who they are, who are just now sharing with me that their child is suffering from you know delayed development and you know stuff related to autism spectrum disorder and pervasive you know developmental disability, and they're connecting it directly to DPT shots that their children received as infants. I have another person, an expert, a physician, who's telling me about all the pesticides that are being sprayed in the forests and farmlands of Oregon right now because of the lack of regulation in Oregon. And that they are, there is a movement in the state of Oregon trying to directly connect the explosion of autism with the amount of pesticides that are getting sprayed.
 
 [01:48:28] Art Bell:  
-And your theory is electromagnetic radiation. Well, look, it's one of these.
+And your theory is electromagnetic radiation. Well, look, it's- it's one of these things.
 
 [01:48:32] William Louis McDonald:  
 Well, the internet is everywhere, and television is everywhere where the spraying is. And so, there's really no way at this point to prove or disprove either theory. There's no way.
@@ -893,10 +893,16 @@ Sure,
 It's run by major religious folk who take their religion very seriously. And
 
 [02:05:20] Art Bell:  
-Your triangle, I take it. Would you like to estimate how large it was? How far?
+Your triangle, I take it. Would you like to estimate how large it was? How far it was from you?
 
 [02:05:24] William Louis McDonald:  
-At least a mile to a mile and a half wide. It was a perfect equilateral triangle, and it was dark, and it was silent, and it caused everything underneath it to blink and flash, and it created an effect of St. Elmo's fire in an atmosphere where there was, you know, where that would be almost impossible because there's just not enough moisture. On the night of the 15th of November of 1995, it was a Tuesday night, and I was working for the private security agency that provides outside security for the Salt River Project in the eastern part of Phoenix and the East Valley locations, and I was at one of their substations out by Superstition Mountain, which is actually in Pinal County, just to the northeast of Apache Junction. There is a substation out there that powers a small community called Goldfield, Arizona.
+At least a mile to a mile and a half wide.
+
+[02:05:27] Art Bell:  
+Oh my God.
+
+[02:05:27] William Louis McDonald:  
+It was a perfect equilateral triangle, and it was dark, and it was silent, and it caused everything underneath it to blink and flash, and it created an effect of St. Elmo's fire in an atmosphere where there was, you know, where that would be almost impossible because there's just not enough moisture. On the night of the 15th of November of 1995, it was a Tuesday night, and I was working for the private security agency that provides outside security for the Salt River Project in the eastern part of Phoenix and the East Valley locations, and I was at one of their substations out by Superstition Mountain, which is actually in Pinal County, just to the northeast of Apache Junction. There is a substation out there that powers a small community called Goldfield, Arizona.
 
 [02:06:30] Art Bell:  
 Mm-hmm.
@@ -1225,10 +1231,16 @@ Exactly, Art. You have to try it all.
 Yeah, west of the Rockies in BC, British Columbia. Jim, you're on with Bill.
 
 [02:37:06] Caller 15 (Jim):  
-Ah, greetings, gentlemen. A great show. I just wanted to, because we're biochemical and bioelectric creatures. I was got two theories. One is in China. You mentioned the incidents there because they only have a one-child policy and they're all looking for a boy. There's a lot of use of ultrasound, and I'm just wondering if there might be a parallel with the use of.
+Ah, greetings, gentlemen. A great show. I just wanted to, because we're biochemical and bioelectric creatures. I was got two theories. One is in China. You mentioned the incidents there because they only have a one-child policy and they're all looking for a boy. There's a lot of use of ultrasound, and I'm just wondering if there might be a parallel with
+
+[02:37:25] Art Bell:  
+Hmm.
+
+[02:37:25] Caller 15 (Jim):  
+the use of, of-
 
 [02:37:26] William Louis McDonald:  
-You're the second person to mention ultrasound. I just got an email right now from somebody who mentioned ultrasound. I have very little information on that, but you know that's the new path that I'm going to be taking starting tomorrow morning.
+You are the second person to mention ultrasound. I just got an email right now from somebody who mentioned ultrasound. I have very little information on that, but you know that's the new path that I'm going to be taking starting tomorrow morning.
 
 [02:37:40] Art Bell:  
 Wow.
@@ -1263,10 +1275,10 @@ Very quickly.
 Okay. First of all, Mark Williams, `thehostpros.com`. He's been with us every step of the way, carrying our website since day one. Also, anybody that's looking for Lemurian seed crystals, Aqua Aura, or any of the crystal skulls, all of my wife-
 
 [02:39:09] Art Bell:  
-That's got to do it. We're out of time. Thank you, buddy.
+Bill, that's got to- that's got to do it. We're out of time. Thank you, buddy.
 
 [02:39:11] William Louis McDonald:  
-Thank you very much.
+Well, thank you very much.
 
 [02:39:12] Art Bell:  
 Take care. You have a good night. And ladies and gentlemen, we're sort of halfway through the weekend here. I will see you once again tomorrow night. What an incredible program this has been from Manila. Good night.

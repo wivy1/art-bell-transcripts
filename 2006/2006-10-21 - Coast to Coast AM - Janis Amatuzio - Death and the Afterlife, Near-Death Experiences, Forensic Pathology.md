@@ -1324,7 +1324,7 @@ Okay. The title of your most recent book again is
 Beyond Knowing, and the subtitle is Mysteries and Messages of Death and Life from a Forensic Pathologist.
 
 [02:18:42] Art Bell:  
-And I bet that's available at `amazon.com`, bookstores?
+And I bet that's available at `amazon.com`, bookstores, all over the place?
 
 [02:18:46] Janis Amatuzio:  
 All the bookstores, Barnes & Noble. I'll send you one, Art.

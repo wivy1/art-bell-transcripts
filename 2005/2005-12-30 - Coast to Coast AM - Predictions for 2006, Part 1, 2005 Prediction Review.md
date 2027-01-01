@@ -898,7 +898,7 @@ My name is Bob. I'm here in Canyon Country, California.
 Okay, Bob.
 
 [00:47:51] Caller 17 (Bob):  
-I've been having visions. I think there's going to be a. My field is going to be several.
+I've been having visions. I think there's going to be a, um, I feel there's going to be several.
 
 [00:47:57] Art Bell:  
 We got a bad, bad, a lot of static here, bud.
@@ -1294,7 +1294,19 @@ Yes.
 Why do you believe this? I mean, is it something you saw? Something you dreamed?
 
 [01:03:20] Caller 24 (Dan):  
-No, just all the activity this past year, and then just on the news tonight, there were sightings in Malaysia of a over 10 feet tall human-like animal seen, and they're going to be setting up cameras. They're clearing land. They're going to be setting up cameras. I think it's just getting closer.
+No, just all the activity this past year, and then just on the news tonight, there were sightings in Malaysia of a over 10 feet tall human-like animal seen, and they're going to be setting up cameras. They're clearing land.
+
+[01:03:44] Art Bell:  
+Ah.
+
+[01:03:44] Caller 24 (Dan):  
+They're going to be setting up cameras.
+
+[01:03:46] Art Bell:  
+Uh-huh.
+
+[01:03:47] Caller 24 (Dan):  
+I think it's just getting closer.
 
 [01:03:49] Art Bell:  
 So,
@@ -3391,7 +3403,7 @@ My prediction is that the timeline is: it's a full moon, it's winter, and the ha
 What are you talking about?
 
 [02:17:46] Caller 60 (Peter):  
-I had a dream in June 2005. In my dream, I saw two moons. As I walked, they became hidden by a tree. I backed up to get a second look. As I looked, one moon was falling. It fell below the horizon, and I braced myself for the shock of impact. I didn't feel any impact, and it remanded at that point.
+I had a dream in June 2005. In my dream, I saw two moons. As I walked, they became hidden by a tree. I backed up to get a second look. As I looked, one moon was falling. It fell below the horizon, and I braced myself for the shock of impact. I didn't feel any impact, and the dream ended at that point.
 
 [02:18:04] Art Bell:  
 Okay, but how do we fit? What is the prediction?
