@@ -1698,7 +1698,7 @@ Yeah, and in the back of my book, I have an appendix where mathematicians have d
 Well, couldn't that be established by looking at another book or a series of books?
 
 [02:20:57] Michael Heiser:  
-Well, I would think so. I mean, somebody's going to have to
+Well, I would think so. I mean, somebody's going to have to take the time to reproduce it.
 
 [02:20:59] Art Bell:  
 Grant in support. All right, all right. Grant, in support of the Bible code, has that been tried?

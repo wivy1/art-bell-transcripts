@@ -3701,16 +3701,13 @@ But I don't believe Oswald had taken back his American citizenship when he went 
 Well, let me put it this way: Are gangbangers a part of the militia?
 
 [02:46:48] Caller 41:  
-What gangbangers are you talking about? The ones or the lady
+What gangbangers are you talking about? The ones that are attacking the lady?
 
-[02:46:52] Caller 38 (Charlie, Big C):  
-Gangbanger?
+[02:46:50] Caller 38 (Charlie, Big C):  
+When a gangbanger does a- when a gangbanger does a drive-by shooting, is he part of the militia?
 
 [02:46:52] Caller 41:  
-Does the paragliding?
-
-[02:46:53] Caller 38 (Charlie, Big C):  
-Are those part of the militia?
+Are those- are those still gangbangers?
 
 [02:46:54] Art Bell:  
 All right, hold it, hold it, yeah, hold it. You cannot both talk at the same time.
@@ -3951,10 +3948,10 @@ What are you going to do when somebody breaks into your house and tries to rape 
 Oh come on! What are you going to do?
 
 [02:52:08] Caller 41:  
-What are you going to do? Oh good!
+What are you going to do? You're gonna say, "Oh good! Please don't do that!"
 
-[02:52:11] Caller 38 (Charlie, Big C):  
-Please don't do this!
+[02:52:10] Caller 38 (Charlie, Big C):  
+What are you gonna do when your wife finds you with another lady and she-
 
 [02:52:11] Caller 41:  
 No, you're going to go ahead and grab your handgun and try and blow the sucker away.

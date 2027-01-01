@@ -2289,7 +2289,7 @@ And then they're maybe afraid of.
 And here you guys are batting each other around on the end of the limb, and I hear a cracking sound.
 
 [02:45:30] Simeon Hein:  
-I think the whole point is to get to the truth, and I think the public needs to make their own minds up about it. But let me just tell you a quick anecdote about that. After I made was involved in watching the Cherhill 2000 formation, a very well-known researcher in England came up to me at a crop circle conference, and she said to me, "What did you see out there, Simeon?" And I told her, and she said, "You know, I've known for five years they were all man-made." Once I made one with my husband, we knew that they were all man-made. And I said, "Well, why don't you tell people?"
+I think the whole point is to get to the truth, and I think the public needs to make their own minds up about it. But let me just tell you a quick anecdote about that. After I made was involved in watching the Cherhill 2000 formation, a very well-known researcher in England came up to me at a crop circle conference, and she said to me, "What did you see out there, Simeon?" And I told her, and she said, "You know, I've known for five years they were all man-made. Once I made one with my husband, we knew that they were all man-made." And I said, "Well, why don't you tell people?"
 
 [02:45:58] Art Bell:  
 Yes.

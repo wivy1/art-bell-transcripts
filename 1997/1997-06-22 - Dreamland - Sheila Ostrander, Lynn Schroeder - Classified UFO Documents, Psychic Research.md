@@ -469,8 +469,11 @@ Uh huh. Yeah.
 [00:31:22] Art Bell:  
 And so you were very important to have along, I guess.
 
+[00:31:26] Lynn Schroeder:  
+Yeah, I'm smart in my collaborators.
+
 [00:31:26] Sheila Ostrander:  
-Yeah, I'm smart. A lot of translating. Yes.
+Well, did a lot of translating, yes.
 
 [00:31:28] Lynn Schroeder:  
 I'm unilingual, so I just got the right person.

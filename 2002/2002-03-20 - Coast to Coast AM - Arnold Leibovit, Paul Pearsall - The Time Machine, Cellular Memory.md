@@ -2366,13 +2366,13 @@ Oh yes, of course. They have the first heart transplant machine there on display
 I do for sure. I as I said earlier in the show, I spent a lot of time among everybody who's getting transplants of all kinds.
 
 [02:37:46] Caller 3 (Susan):  
-Oh wow, this is fabulous! Listen, I've heard a couple of comments and then one quick question. I've heard the lungs described as the pump, and the heart then is the valve. One engine.
+Oh wow, this is fabulous! Listen, I've heard a couple of comments and then one quick question. I've heard the lungs described as the pump, and the heart then is the valve. When engin-
 
 [02:37:59] Paul Pearsall:  
 Oh, go ahead.
 
 [02:37:59] Caller 3 (Susan):  
-One engineer is presented with just a schematic drawing representing the heart, but not identified that way, and asked what it is. They say it's a valve, and it's interesting. Think about that. Whether you think the lungs might be the pump.
+When engineers are presented with just a schematic drawing representing the heart, but not identified that way, and asked what it is. They say it's a valve, and it's interesting. Think about that. Whether you think the lungs might be the pump.
 
 [02:38:10] Paul Pearsall:  
 Well, I don't know if you heard earlier in the show.
@@ -2396,7 +2396,7 @@ Okay.
 I'm not so sure either that our model of the heart as just a pump is accurate either.
 
 [02:38:24] Caller 3 (Susan):  
-No valve. Anyway, the other thing is, have you have you do you think that the Bach remedies out of England would be of any use for the people suffering from nightmares once they make their stories known and they're properly recorded as data and before their own system stabilizes, maybe they could be helped with those. And if that's not familiar, I can give you a couple quick references.
+No, valve. Anyway, the other thing is, have you have you do you think that the Bach remedies out of England would be of any use for the people suffering from nightmares once they make their stories known and they're properly recorded as data and before their own system stabilizes, maybe they could be helped with those. And if that's not familiar, I can give you a couple quick references.
 
 [02:38:45] Paul Pearsall:  
 I only know a little bit about it, but I think

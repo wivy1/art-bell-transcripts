@@ -1388,10 +1388,10 @@ KGA, Spokane.
 Yes, sir.
 
 [01:13:42] Caller 21:  
-I want to ask Douglas, conceptually, if if I was to shoot Mr. McVeigh in the courtroom, would that then make me a prisoner of war? I'm trying to get into your.
+I want to ask Douglas, conceptually, if if I was to shoot Mr. McVeigh in the courtroom, would that then make me a prisoner of war? I'm trying to get into your- the way you rationalize things.
 
 [01:13:53] Art Bell:  
-It's no. That's a really good question. What about it?
+It's a g- No, that's a really good question. What about it?
 
 [01:13:56] Caller 21:  
 And also-

@@ -884,10 +884,22 @@ That's right.
 What would stop you from going back in the daytime and taking shots with similar camera, similar cameras, if not the same cameras, and then taking those back into the lab? Yeah. And since you're able to determine what the horizon is, you say at night, compare the two, and you will have your answer.
 
 [01:00:30] Caller 1 (Richard Motzer):  
+Guess what?
+
+[01:00:30] Jim Dilettoso:  
 We in fact did that with the digital still camera.
 
+[01:00:31] Caller 1 (Richard Motzer):  
+I did that, and I have the prints.
+
 [01:00:33] Art Bell:  
-One at a time here. Richard, go ahead. Richard,
+One at a time here.
+
+[01:00:35] Jim Dilettoso:  
+Richard, go ahead.
+
+[01:00:35] Art Bell:  
+Richard?
 
 [01:00:36] Caller 1 (Richard Motzer):  
 Yes, I did that. We were only denied doing that with Dr. L, and so we knew the location, and we took a look at where we think the home was, and we did that. In fact, another thing was that we did that at I don't want to use Steve's last name over in Ahwatukee, but we did that, and that's where we knew you couldn't see the Estrellas or the South Mountain from his balcony.

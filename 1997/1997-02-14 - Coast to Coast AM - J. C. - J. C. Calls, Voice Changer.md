@@ -357,7 +357,7 @@ Of course- No, let me speak. Can I have a word edgewise here?
 Little Richard, Fats Domino, Elvis Presley, all the power to him in the world.
 
 [00:09:58] J. C.:  
-What you said? There's the power of the world that you're saying is in rock and roll. In fact, in rock and roll music, it powers the will of the listener into submission, subverting them with horrible lyrics such as-
+What you said? There's the power of the world that you're saying is in rock and roll. In fact, in rock and roll music, it pounds the will of the listener into submission, subverting them with horrible lyrics such as fornication-
 
 [00:10:10] Caller 2 (Charlie):  
 You are a sick puppy, J. C. You need to be taken out behind the barn like a sick animal and be put out of your misery, man.

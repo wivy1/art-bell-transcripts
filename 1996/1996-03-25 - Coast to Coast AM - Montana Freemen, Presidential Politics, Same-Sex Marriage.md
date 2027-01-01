@@ -1592,7 +1592,7 @@ So in other words, you want to use the government to interfere with religious be
 Yes, I do.
 
 [01:41:40] Caller 17 (Ansyn):  
-Then why the hell do you want to get in the way and have somebody's marriage?
+Then why the hell do you want to get in there and interrupt somebody's marriage?
 
 [01:41:43] Caller 18 (Alice):  
 Wait a minute. I can go down the street here, and there's all kinds of different churches on this street.

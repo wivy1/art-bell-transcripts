@@ -708,10 +708,16 @@ Or what's the point of what?
 If you're saying if the theory that that of the guy who created this is that God is sending this asteroid, why?
 
 [00:34:44] Caller 5 (Ronald):  
-Well, God, that would be if God is sending this asteroid. Have you ever heard of the term Ordo Abstal?
+Well, God, that would be if God is sending this asteroid. Have you ever heard of the term Ordo ab Chao?
 
 [00:34:49] Caller 7 (Michelle):  
-I know. I know you're saying if God is sending this asteroid, but the guy who created the theory is saying that God is sending this asteroid. So I'm asking you to respond to that.
+I know. I know you're saying-
+
+[00:34:51] Caller 5 (Ronald):  
+Order out of chaos.
+
+[00:34:51] Caller 7 (Michelle):  
+-if God is sending this asteroid, but the guy who created the theory is saying that God is sending this asteroid. So I'm asking you to respond to that.
 
 [00:34:59] Art Bell:  
 Ronald, Ronald, Ronald, give us evidence that I mean the twenty third. We'd already be able to see it, right?

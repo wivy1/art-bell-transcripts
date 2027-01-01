@@ -1457,13 +1457,25 @@ That's from United Press International, and that was an article ran in February 
 You have it right in front of you. Does it say they got the satellite back? Because they didn't get the satellite back.
 
 [01:55:43] David B. Sereda:  
-They never did.
+It says-
 
-[01:55:44] James Oberg:  
-They never got it back. Did you make that up or just misunderstand it?
+[01:55:43] James Oberg:  
+They never did. They never got it back. Did you make that up or just misunderstand it?
 
 [01:55:47] David B. Sereda:  
-From oh no, when they lost contact, it says first radio signals from the satellite caused engineers some surprise. The configuration of several systems had changed from when NASA lost contact with the satellite. For example, the spacecraft. Well, they made contact. They re-made contact with it.
+From oh no, when they lost contact, it says "First radio signals from the satellite caused engineers some surprise. The configuration of several systems had changed from when NASA lost contact-"
+
+[01:55:57] James Oberg:  
+Did they get the satellite back?
+
+[01:55:59] David B. Sereda:  
+"-with the satellite. For example, the spacecraft-"
+
+[01:56:00] James Oberg:  
+Did they get the satellite back?
+
+[01:56:01] David B. Sereda:  
+Well, they made contact. They re-made contact with it.
 
 [01:56:05] James Oberg:  
 Okay. Well, you were unclear about that.

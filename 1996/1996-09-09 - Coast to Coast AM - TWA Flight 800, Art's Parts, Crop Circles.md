@@ -3264,7 +3264,7 @@ Okay, one thing you're exaggerating-
 Than just giving it to the government for free interest. What? What? That's not taking care of me. That's screwing me. And that's what big government is like.
 
 [02:38:56] Caller 32 (Socialist from Kansas City):  
-Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what happens when the boats come to your state, you know, and where you're in a gamble? Oh my gosh, I'm hooked on gambling. Well, there goes your 401. Well, then when you reach 65 and you're laying out in the ditch,
+Society. Okay. Number one, it's a complex problem. You might be, you might say, okay, give me my money now, give me my money now. But but what happens when the boats come to your state, you know, and where you're in a gamble? "Oh my gosh, I'm hooked on gambling." Well, there goes your 401. Well, then when you reach 65 and you're laying out in the ditch,
 
 [02:39:18] Caller 33 (Ben):  
 Excuse me, I have-

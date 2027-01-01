@@ -2187,7 +2187,13 @@ Not inherently. They got the greatest-
 I guess I'm gonna have to go along with that one. We shouldn't defend ourselves.
 
 [01:28:24] Caller 17 (John):  
-No, no, no. No, no, no. You there's criminals in any nation. If you have one person in government who's a criminal and you don't address that one individual, if you have a person in the Pentagon, one guy, possession of biochemical warfare weapons over American populations populated cities, you don't stand up proud, strong, and true and say, we demand justice. We want this guy at the Pentagon to go into prison for life for attacking innocent American citizens. If you don't do that, you know you're not protecting freedom, you're not protecting justice, you're not protecting liberty.
+No, no, no. No, no, no. You there's criminals in any nation. If you have one person in government who's a criminal and you don't address that one individual, if you have a person in the Pentagon, one guy, positioning biochemical warfare weapons over American populations populated cities, you don't stand up proud, strong, and true and say, we demand justice. We want this guy at the Pentagon to go into prison for life for attacking innocent American citizens. If you don't do that, you know you're not protecting freedom-
+
+[01:28:52] Caller 16 (Bill):  
+So what does this have to do with us not defending ourselves?
+
+[01:28:53] Caller 17 (John):  
+You're not protecting justice, you're not protecting liberty.
 
 [01:28:55] Art Bell:  
 Hold on, hold on, one at a time.
@@ -2480,13 +2486,13 @@ Well, you guess you're going to go out there and go wipe out the whole Middle Ea
 Is that how you interpret my last statement?
 
 [01:43:17] Caller 20 (Dirk):  
-Aside of Hussein, who else was that in?
+Saddam Hussein, who else was that in?
 
 [01:43:22] Caller 21 (Lauren):  
 I'd still like to know, Dirk. I never got a satisfactory. I never got a. I never got.
 
 [01:43:26] Caller 20 (Dirk):  
-I don't believe they will use a nuclear weapon.
+I don't believe they will use a nuclear weapon on us.
 
 [01:43:29] Caller 21 (Lauren):  
 Oh, so it's just not- just not going to happen. We don't have to worry about it. That would be your answer.

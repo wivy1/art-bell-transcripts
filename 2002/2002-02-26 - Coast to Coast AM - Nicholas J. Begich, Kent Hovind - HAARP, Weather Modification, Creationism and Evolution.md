@@ -2945,13 +2945,7 @@ Oh, I do too. I mean, that's a lot of nostrils.
 Yes, there it is. I mean, and then you
 
 [02:26:59] Art Bell:  
-On one boat. Yeah.
-
-[02:27:00] Kent Hovind:  
-It is a problem.
-
-[02:27:01] Art Bell:  
-And Dr. Hovind has said that he doesn't have an answer for all of this, but that doesn't mean that.
+On one boat. Yeah. It is a problem. And Dr. Hovind has said that he doesn't have an answer for all of this, but that doesn't mean that.
 
 [02:27:05] Kent Hovind:  
 Well, but let me ask him a question though. Art, if you find it hard to believe, do you find do you believe in evolution?

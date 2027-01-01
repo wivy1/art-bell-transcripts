@@ -902,10 +902,19 @@ In the path.
 Right? It depends on where any of us want to go today. If Pete's out exploring some new protocol and he runs into a system running into or running it, then who cares who it is? If I'm, you know, trying to test a new exploit and the only computer I can find that's running it is this and this IP, hell, if I care what IP belongs to, yeah, I'll test and move on.
 
 [01:12:27] Art Bell:  
-Uh huh. Internet provider, yeah, IP, internet provider. Remember, you're talking to a lot of people who don't even know about computers. I'm sorry.
+Uh huh. Internet provider, yeah, IP, internet provider. Remember, you're talking to a lot of people who don't even know about computers necessarily.
 
-[01:12:34] Disorder:  
-Necessarily. Yeah, if I need to explain something in better detail, we'll call ISP for better ISP for better clarification in the future.
+[01:12:33] Disorder:  
+I'm sorry. Yell if I need to explain something in better detail.
+
+[01:12:37] Pete Shipley:  
+We'll call it ISP for better-
+
+[01:12:39] Disorder:  
+ISP.
+
+[01:12:39] Pete Shipley:  
+-for better clarification in the future.
 
 [01:12:41] Art Bell:  
 Internet service provider.

@@ -1777,7 +1777,13 @@ Oh, did he really say that?
 Yeah, that's what he was told me.
 
 [02:27:51] Art Bell:  
-Do you have? I don't suppose you have that on tape?
+Do you have-
+
+[02:27:52] Jay Weidner:  
+Fox told me.
+
+[02:27:53] Art Bell:  
+I don't suppose you have that on tape?
 
 [02:27:55] Jay Weidner:  
 No, but he'll say it. I bet. James Fox will say it. I mean, he said it just matter-of-factly to him.

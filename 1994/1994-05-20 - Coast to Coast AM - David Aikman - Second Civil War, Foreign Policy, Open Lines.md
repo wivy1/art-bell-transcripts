@@ -3515,7 +3515,7 @@ And this man, you know darn well, this Rostenkowski, you know that what he did i
 That doesn't mean he should be taken out of office. The people- Don't you believe the people are the boss?
 
 [03:10:32] Caller 48:  
-Thank you very much!
+Thank you very much! It means he should stay in?
 
 [03:10:34] Caller 47 (Nick the Radical):  
 Don't you believe-

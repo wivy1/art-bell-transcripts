@@ -794,7 +794,13 @@ Yeah, more. If I could cut in here for a second, more, more witnesses are now co
 I thought that people must be crazy because I could see it in front of my face, not 500 feet away. But I was a little bit of elevated because I was coming up the ramp. But there were cars passing right and left that they didn't see it.
 
 [01:23:04] Art Bell:  
-Or maybe they just didn't see it. Maybe they weren't looking up.
+Or maybe they weren't-
+
+[01:23:04] Denise:  
+They just didn't see it.
+
+[01:23:07] Art Bell:  
+Maybe they weren't looking up.
 
 [01:23:09] Denise:  
 And I was elevated a little bit, but this thing was low, and the energy coming out of the back of it, especially when it took off, was phenomenal. So I don't know why I saw it, and they saw it, and why there weren't wrecks on 75. To tell you the absolute truth.
@@ -1411,13 +1417,16 @@ Yeah, because Rob and his dad were back at camp, and right there near camp, I gu
 Oh!
 
 [02:12:47] Mark:  
-Yeah, not long after we called, a couple of hours after we called and talked to them.
+Yeah, not long after we called.
+
+[02:12:49] Chris:  
+Couple hours after we called and talked to them.
 
 [02:12:51] Peter Davenport:  
 Okay, so it takes the-
 
 [02:12:52] Mark:  
-It wasn't even that long.
+If it was even that long.
 
 [02:12:53] Peter Davenport:  
 The Air Force about two hours. And how did they know to get to your exact camp?
