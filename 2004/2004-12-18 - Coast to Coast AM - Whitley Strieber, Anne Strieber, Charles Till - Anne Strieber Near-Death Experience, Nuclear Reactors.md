@@ -701,7 +701,7 @@ The weapon part of it.
 The weapons aspect of it.
 
 [00:51:25] Art Bell:  
-So you but you all then weren't thinking too much about the waste aspect of it.
+So you but you all then weren't thinking too much about the waste aspect of it, or-
 
 [00:51:31] Charles Till:  
 No, no, that was in fact one of the as we will get on. I'm sure later in the program that was one of the principal weaknesses in the way civilian nuclear was developed, in that the it was assumed that if one could make the reactor itself economic, that was the big step, and that the rest that must come along, the processing of the spent fuel and the disposing of the waste, that would come in good time, plenty of time, no no no hurry with that. That turned out to be a bad misjudgment.

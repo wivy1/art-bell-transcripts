@@ -280,7 +280,7 @@ Right?
 When you agree to terms, you need to read the terms because one of the terms is the bank says we will use your camera and your telephone services, and you're giving us permission. We do not have to tell you when we're doing it from now on. Now I understand why, for the Bank of America. Let's assume you're doing online banking, and you empty your account, and then you say, "Oh, it wasn't me. Someone stole my phone." They can say, "Well, look. It looks like you here. We have a picture of you."
 
 [00:26:14] Art Bell:  
-They really can do that, and they are doing that.
+They really can do that, and they are doing that?
 
 [00:26:17] John McAfee:  
 They are doing it. So check it out. Download the app and check it out. On Android for every Android phone, the Bank of America app. It specifically, no one reads the terms and conditions. No one. But if you dig into it, it'll say, you give us the right to use your camera at any time we choose, and to use your phone services, meaning they can call in and out any time we choose, because they have to send the picture to themselves, right?

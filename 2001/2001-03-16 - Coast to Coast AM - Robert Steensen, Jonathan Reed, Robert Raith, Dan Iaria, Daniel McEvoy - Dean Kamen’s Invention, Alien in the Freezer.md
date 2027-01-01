@@ -2360,7 +2360,7 @@ Anything else you can think of, you want to add?
 Yes, I also have some other information up on the website regarding Susie's white residue that I was able to grab a couple frame grabs of from the video,
 
 [02:57:49] Art Bell:  
-You have frame grabs of what was left of Susie.
+You have frame grabs of what was left of Susie?
 
 [02:57:53] Dan Iaria:  
 Yes.

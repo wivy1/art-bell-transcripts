@@ -686,7 +686,7 @@ Hi, Victor.
 Okay, here's what happened to me. I'm an abductee. This was the second time I saw the aliens. It was, let me see, in 1994, April 2nd. I went to sleep at about 12 o'clock in the morning, and suddenly I became conscious. I couldn't move, and I had a very familiar vibration, sort of a feeling that's common to abductees, I believe. And I couldn't move, and all that, and the lights were off. I left them on before I went to sleep, and I saw these flashing lights. And my body started to float off to the side of my room, and I went. I physically floated through the door, down the hallway, and you know because I saw the aliens once before this, you know I and I've read a couple things.
 
 [00:41:37] Art Bell:  
-So, Victor, you knew you weren't dreaming.
+So, Victor, you knew you weren't dreaming?
 
 [00:41:39] Caller 5 (Victor):  
 Absolutely, absolutely. Well, the first time I saw them, I was totally conscious. I woke up in the middle of night, but you know I don't want to sidetrack here. But you know as I floated down the room, I was very calm, like you hear in a lot of books that you're like un-, you know-
