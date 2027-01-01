@@ -1054,7 +1054,7 @@ Well, again, it depends what the information was. If it was information that was
 Yes,
 
 [01:32:38] Nick Cook:  
-I would not consider that. I'm afraid to say a militarily operationally sensitive piece of news, and I would really have to be persuaded that that was going to endanger someone's life by my putting that information out there.
+I would not consider that, I'm afraid to say, a militarily operationally sensitive piece of news, and I would really have to be persuaded that that was going to endanger someone's life by my putting that information out there.
 
 [01:32:56] Art Bell:  
 Well, here's the way

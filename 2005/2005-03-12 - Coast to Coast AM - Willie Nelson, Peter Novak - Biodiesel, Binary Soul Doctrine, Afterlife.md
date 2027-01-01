@@ -2212,7 +2212,7 @@ And Mr. Bell, your show is a beacon of the night to me and millions of others. T
 Thank you.
 
 [02:40:51] Caller 18 (Charles):  
-My thanks. Just a question, sort of A and B. If we come back each time as a de novo in the now conscious mind, how do you explain past life memories and the ability to be regressed? And B, since each and every time we transit as a conscious single mind, how come we each and every time reincarnate as a binomial mind? Where do we pick up that second mind?
+My thanks. Just a question, sort of A and B. If we come back each time as a de novo in the now conscious mind, how do you explain past life memories and the ability to be regressed? And B, since each and every time we transit as a conscious single mind, how come we each and every time reincarnate as a binomial mind? Where do we pick up that second mind, the unconscious?
 
 [02:41:15] Peter Novak:  
 This is a wonderful, wonderful question.

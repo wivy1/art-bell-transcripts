@@ -1583,13 +1583,13 @@ Yes, correct. And by the way, maybe you can settle that for us. We once heard a 
 Okay. The the first of all, it's what's become a comic routine to talk about the 72 virgins.
 
 [02:03:50] Art Bell:  
-Yeah, it is.
+Yeah, it is. Is that correct?
 
 [02:03:51] Craig Winn:  
 It is, but no, no, no, no. It is not 72.
 
-[02:03:54] Art Bell:  
-It would seem so wasteful.
+[02:03:53] Art Bell:  
+It's not 72. It would seem so wasteful.
 
 [02:03:55] Craig Winn:  
 The fact is that the Quran itself is the place where the virgins are described. The in the Mecca surahs, Muhammad goes to great lengths to talk about how every martyr is going to get multiple virgins. He doesn't specify the number. Multiple virgins. They're perpetual virgins, by the way. They grow a new growth after they've been conquered, and that the rivers flow with wine. Now it's kind of interesting. Why would the reward in paradise be what Islam prohibits on earth? Alcoholic beverages, fornication.

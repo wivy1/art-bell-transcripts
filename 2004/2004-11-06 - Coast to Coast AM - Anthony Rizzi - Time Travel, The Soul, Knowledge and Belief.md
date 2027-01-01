@@ -1793,7 +1793,7 @@ Oh, okay.
 So square root of one minus v squared over c squared, that whole thing in the denominator.
 
 [02:21:30] Caller 12 (Mark):  
-Oh, I got you. Okay. The second question I had—that was part of the first question, but the second question I have is: I wonder what is the gravitational field anchored to? I know that if you spin an object, its gravitational field doesn't spin with it. Is it uniformly anchored throughout the universe, or are there parts of the universe where it's not that the gravitational field is not uniformly anchored?
+Oh, I got you. Okay. The second question I had—that was part of the first question, but the second question I have is: I wonder what is the gravitational field anchored to? I know that if you spin an object, its gravitational field doesn't spin with it. Is it uniformly anchored throughout the universe, or are there parts of the universe where it's not- that the gravitational field is not uniformly anchored?
 
 [02:21:54] Anthony Rizzi:  
 Oh, yeah, no. So gravitational fields are anchored from the particular mass you're talking about. So, the sun, for example, generates a gravitational field around it. But what can happen if the sun moves? Then a kink generates in the field, and that's what we were talking earlier about. That's related to what we call gravity waves-a wave in the gravity. And so it can look like the anchor point is some place where there's nothing there, but that's just because the object that's generating the field has moved.

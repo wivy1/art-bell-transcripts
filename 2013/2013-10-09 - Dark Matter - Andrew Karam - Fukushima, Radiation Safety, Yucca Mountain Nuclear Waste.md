@@ -1111,10 +1111,10 @@ No, I'm not. No, I ain't one that's going to get to. I was going. I was going to
 Okay.
 
 [01:37:39] Caller 1 (Billy):  
-I had a geologist. He worked out on the oil rig, and I was just looking at my Bible and reading through it. He said, "Let me show you something." He was talking about. He said, "You know what wormwood means in Russia?" And I said, "I have no idea." And he said, "
+I had a geologist. He worked out on the oil rig, and I was just looking at my Bible and reading through it. He said, "Let me show you something." He was talking about. He said, "You know what wormwood means in Russia?" And I said, "I have no idea." And he said-
 
 [01:38:02] Art Bell:  
-Well, I know what wormwood is, and we've had nothing yet that has dispensed away with a third of everything, you know, even
+Well, I know what wormwood is, and we've had nothing yet that has dispensed away with a third of everything, you know, even Chernobyl hasn't done that.
 
 [01:38:10] Caller 1 (Billy):  
 Correct, correct. But what I was saying is, he was saying that nuclear power plant has the power of a star.

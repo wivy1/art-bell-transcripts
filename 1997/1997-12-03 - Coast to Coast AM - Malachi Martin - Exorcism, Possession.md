@@ -2269,7 +2269,7 @@ Yeah. Yeah. Yeah.
 But if there is not that, and that we all begin roughly equally, it just doesn't seem fair.
 
 [01:50:30] Malachi Martin:  
-Well, you know, sometimes we don't all begin equally. Ah, that's difficulty. And see, there's one peculiarity God has, and it's this: that as the prophet Hosea said, "The father eats sour grapes, and the children's teeth are blunt." Take for instance Adam and Eve. I wasn't in the garden.
+Well, you know, sometimes we don't all begin equally. Ah, that's difficulty. And see, there's one peculiarity God has, and it's this: that as the prophet Hosea said, "The fathers eat sour grapes, and the children's teeth are blunt." Take for instance Adam and Eve. I wasn't in the garden.
 
 [01:50:55] Art Bell:  
 True.

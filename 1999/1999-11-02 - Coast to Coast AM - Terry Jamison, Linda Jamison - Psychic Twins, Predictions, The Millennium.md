@@ -380,7 +380,7 @@ That's all I can do. What we need is somebody who was outside.
 Yeah.
 
 [00:36:07] Art Bell:  
-All right. Thank you. That's somebody here in my valley. And by God, I remember that now. And it's just one of those things that you sort of you said to yourself, "What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air. Hi.
+All right. Thank you. That's somebody here in my Pahrump Valley. And by God, I remember that now. And it's just one of those things that you sort of you said to yourself, "What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air. Hi.
 
 [00:36:50] Caller 5:  
 Good morning, Art.

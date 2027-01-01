@@ -1177,7 +1177,7 @@ All right.
 With all the talk about it possibly having been a missile that took down a plane, who was on the plane? Could there have been someone on there that was, you know... I think we had a congressman on there or something, right? Wasn't there someone from the government that was on the plane?
 
 [02:07:39] William S. Donaldson:  
-I think there were reports of that at first, but I don't think it panned out. The FBI, I know, did detailed, at least they claim that they've done detailed interviews of every passenger, family members of passengers. None of that has surfaced that there was a... And I really think this is too horrendous an event to blame on one passenger as a target, unless you were talking about somebody like a head of state or something.
+I think there were reports of that at first, but I don't think it panned out. The FBI, I know, did detailed, at least they claim that they've done detailed interviews of every passenger family member, you know, family members of passengers. None of that has surfaced that there was a... And I really think this is too horrendous an event to blame on one passenger as a target, unless you were talking about somebody like a head of state or something.
 
 [02:08:09] Art Bell:  
 All right. I realize that this is going to call for conjecture, but we are imagining tonight that the FBI, the CIA, the NTSB, and all of this investigation has been, in effect, muzzled, covered up. It's a lie. That's what you said a little while ago. To what end-

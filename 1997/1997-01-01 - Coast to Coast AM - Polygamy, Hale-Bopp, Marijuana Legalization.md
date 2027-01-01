@@ -2734,7 +2734,7 @@ Yeah.
 Answered your own question there.
 
 [01:51:48] Caller 37:  
-What do you think's going to happen when we do?
+What do you think's going to happen when it reaches zero?
 
 [01:51:51] Art Bell:  
 I don't know.

@@ -225,7 +225,7 @@ Because of several reasons. One, we didn't want the Soviets to see anything that
 Right.
 
 [00:28:51] Jay Weidner:  
-There is a glass ceiling, and they've Ben Rich Skunk Works right before he died. He told everybody at this meeting that they were 50 to 70 years ahead of conventional technologies.
+There is a glass ceiling, and they've- Ben Rich of Skunk Works, right before he died, he told everybody at this meeting that they were 50 to 70 years ahead of conventional technologies.
 
 [00:29:03] Art Bell:  
 All right. All right. Hold tight. We're at a break point, Stanton. You get it when we come back. I guess you've heard what he's got to say, and I've got more questions. This is Midnight in the Desert. I'm Art Bell, rocking the night away.

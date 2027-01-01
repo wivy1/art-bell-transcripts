@@ -2033,7 +2033,7 @@ Yeah, and Reich was treated in ways that I think almost anyone, whatever you tho
 Right.
 
 [01:36:13] Alex Heard:  
-It's the kind of thing that a lot of people who are only interested in First Amendment issues and civil liberties were upset about that. And so there was a case where he had ideas that were forbidden, whether they were right or wrong. He was come down on pretty hard. And so you can't if someone if I run into a free energy inventor now and I did who said I can't talk about this invention in public because I'll be killed. I don't really believe that, but I see why somebody might feel that way.
+It's the kind of thing that a lot of people who are only interested in First Amendment issues and civil liberties were upset about that. And so there was a case where he had ideas that were forbidden, whether they were right or wrong. He was come down on pretty hard. And so you can't if someone if I run into a free energy inventor now and I did who said, "I can't talk about this invention in public because I'll be killed." I don't really believe that, but I see why somebody might feel that way.
 
 [01:36:52] Art Bell:  
 Yeah, me too. But you know, the inventors of these alleged machines also die like the rest of us.

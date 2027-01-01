@@ -641,7 +641,7 @@ Good evening, Doctor, and Art. Just an observation and a question. You know, the
 Right.
 
 [01:47:53] Caller 2:  
-And you brought out, of course, stress. And I'll throw fatigue in that. Does anybody ask questions why so many of the kids are on Ritalin? Do they have this attention span disorder? There's an aw-
+And you brought out, of course, stress. And I'll throw fatigue in that. Does anybody ask questions why so many of the kids are on Ritalin? Why do they have this attention span disorder? There's an aw-
 
 [01:48:04] Art Bell:  
 That's a good point.

@@ -1089,7 +1089,7 @@ You understand how else people could relate to it, people of, you know, Russia, 
 Yes.
 
 [01:58:16] Paul Stonehill:  
-And he saw again strange clouds. He and his fellow travelers, strange clouds and scenes of battles in the sky, and he was amazed. And local people were laughing and saying, "Don't be afraid." We see it all the time. And then you go into, let's say, 18th century, and a report of a spy, you know, some a Western spy who saw this over Saint Petersburg. Also, something that looked, you know, a huge cloud that came over the area. It was April 2, 1716, nine o'clock in the sky. The cloud was the sky was clear. All of a sudden, a strange, dense and dark cloud appears in the northeastern portion of the sky.
+And he saw again strange clouds. He and his fellow travelers, strange clouds and scenes of battles in the sky, and he was amazed. And local people were laughing and saying, "Don't be afraid. We see it all the time." And then you go into, let's say, 18th century, and a report of a spy, you know, some a Western spy who saw this over Saint Petersburg. Also, something that looked, you know, a huge cloud that came over the area. It was April 2, 1716, nine o'clock in the sky. The cloud was the sky was clear. All of a sudden, a strange, dense and dark cloud appears in the northeastern portion of the sky.
 
 [01:59:04] Art Bell:  
 Mm.

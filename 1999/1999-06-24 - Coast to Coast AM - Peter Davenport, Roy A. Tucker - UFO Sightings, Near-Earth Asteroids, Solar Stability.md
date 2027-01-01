@@ -123,7 +123,13 @@ No helicopter?
 No helicopter. There was no noise. It was perfectly still that night, and so we just sat here, you know, and we thought, okay. And about five minutes later, I reached my head in the door, and I told my brother-in-law, please don't let out the cat. And when I turned around, our house was engulfed in light, and there was light all the way around our house.
 
 [00:12:35] Art Bell:  
-The really bright intense light, you know, kind of like Close Encounters of the Third Kind?
+The really bright-
+
+[00:12:37] Janice Price:  
+It was so bright, it was like-
+
+[00:12:37] Art Bell:  
+intense light, you know, kind of like Close Encounters of the Third Kind?
 
 [00:12:40] Janice Price:  
 It was like an arc welder light.

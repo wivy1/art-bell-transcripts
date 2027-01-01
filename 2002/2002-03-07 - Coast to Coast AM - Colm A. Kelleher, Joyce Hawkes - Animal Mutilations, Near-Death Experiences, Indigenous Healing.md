@@ -92,7 +92,7 @@ And the rancher told us that they never saw that dog again. The dog just took of
 They never saw the dog again.
 
 [00:09:23] Colm A. Kelleher:  
-They never saw the dog again. Now this was not just a kind of a wild dog that hung around. This was a very treasured family.
+They never saw the dog again. Now this was not just a kind of a wild dog that hung around. This was a very treasured family- almost a pet.
 
 [00:09:33] Art Bell:  
 I've heard. It seems like I've heard the story before, but I had never heard that.
