@@ -1655,7 +1655,7 @@ Okay, doctor, I had one very brief, unexpected, uncalled-for OBE. It was spectac
 Tell me about it.
 
 [01:22:50] Art Bell:  
-Well, I was in Paris, France, with my wife. Very romantic, and it happened in the hotel room in Paris. And I, all of a sudden, in one undefinable amount of time, just instantly, was up above Paris, way up above Paris, and I had the most joyful, wonderful, indescribable experience, and then, bam! I was right back in my body. Only time it's ever happened, but it was incredible. But still, doctor, I can't sit here and say that that makes me understand that there is life after death. That what I had was not a gift given to me by I don't know luck, where I was, my state of being at the time, whatever. But a product of my complex human brain.
+Well, I was in Paris, France, with my wife. Very romantic, and it happened in the hotel room in Paris. And I, all of a sudden, in one undefinable amount of time, just instantly, was up above Paris, way up above Paris, and I had the most joyful, wonderful, indescribable experience, and then, bam! I was right back in my body. Only time it's ever happened, but it was incredible. But still, doctor, I can't sit here and say that that makes me understand that there is life after death, that what I had was not a gift given to me by, I don't know, luck, where I was, my state of being at the time, whatever, but a product of my complex human brain.
 
 [01:23:46] James V. Hardt:  
 Mm-hmm.
