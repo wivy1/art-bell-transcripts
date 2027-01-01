@@ -3217,7 +3217,7 @@ I, you know-
 My prediction is dire. I believe there will be a civil war in the United States at least by October, if not October by December, and it will be the haves against the have-nots. The elite has been arming themselves unbelievably, and with all this legislation and laws that are being passed to deprive people of their freedoms and their rights. People will finally get the message that it isn't just if you're not with me, you're against me. That it pertains to us also, and they will try to revolt. The trouble is, the have-nots and the will be split, and there will be the poor will have to depend on the gangs who are the only ones with guns.
 
 [02:50:45] Art Bell:  
-The poor will get together with the gangs.
+The poor will get together with the gangs?
 
 [02:50:48] Caller 44:  
 They will have to because they're the only ones with the guns. However, they will be robbed by them. They will be killed by them for food.

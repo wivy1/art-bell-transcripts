@@ -1256,7 +1256,7 @@ What about tracking of humans? How far has GPS come? And I ask that because I re
 We have that. We've had it since at least 1989, according again to a document, the Revolution in Military Affairs and Conflict Short of War and the in the Revolution Military Affairs, which was put together by the U.S. Army War College by Metz and I forget the other author, but they talked about a transponder technology for locating an individual. But the thing that's happened since then, now they can monitor heart rate, breathing, stress situations. You know the amount of sophistication of what you can pack into circuitry today, and then to get the body to accept it by the merger of essentially biological material and electronic substrates, perhaps even your own at some point.
 
 [01:43:47] Art Bell:  
-So there are people walking around so implanted today.
+So there are people walking around so implanted today?
 
 [01:43:51] Nicholas J. Begich:  
 Yeah, absolutely. In fact, there's a whole lot of pets implanted this way these days.

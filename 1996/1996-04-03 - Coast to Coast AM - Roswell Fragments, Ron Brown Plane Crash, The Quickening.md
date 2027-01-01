@@ -2241,7 +2241,7 @@ Thank you.
 Thanks. My husband is an alien, British, and he's been here since he was 10 years old. So he had a green card, and he got drafted into Vietnam, and he had three Purple Hearts. And he was thinking that maybe the answer to the alien situation might be to reinstate the draft.
 
 [02:31:17] Art Bell:  
-Put them all in the army.
+Put them all in the army?
 
 [02:31:19] Caller 27 (Marilyn):  
 Well, either you know, if you get drafted, then you can either leave the country and never come back, or go into the army.

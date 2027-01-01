@@ -76,7 +76,7 @@ What do you say to people who say they believe remote viewing is a bunch of hooe
 Well, everybody's entitled to their own opinion. What I base my judgment about remote viewing on is how solid the science is that supports it. There's been now 25 years of research that's been done in remote viewing, and most of that research has been replicated in many different labs, as well as different universities. And statistically, it's carried across from lab to lab, regardless of who's doing the research or how the research is being done.
 
 [00:10:50] Art Bell:  
-So scientifically, it is not really controversial. In other words, it is sufficiently established as real.
+So scientifically, it is not really controversial - in other words, it is sufficiently established as real?
 
 [00:10:57] Joseph McMoneagle:  
 Oh, I would think so. I think the people that balk at that idea are the ones who immediately raise the question of, well, you can't tell us how the information gets from one place to the other. So obviously, this isn't very good science, which is, of course, bunk. There's a lot of things in science that we don't know how it happens, but we do know it happens.
