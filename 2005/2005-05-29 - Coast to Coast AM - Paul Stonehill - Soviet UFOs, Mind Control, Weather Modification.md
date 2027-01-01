@@ -636,7 +636,7 @@ Yeah.
 But you should also know that Chernobyl, long ago, this incident, there were reports of malfunctions, and the Ukrainian current, you know, KGB, what it is today, they've published some reports about it. We have some in our book. It's horrible. They knew what was going to happen, and they did nothing.
 
 [01:13:18] Art Bell:  
-They knew what was going to happen.
+They knew what was going to happen?
 
 [01:13:21] Paul Stonehill:  
 Well, I mean, let's put it down this way: they knew a malfunction can cause a very bad incident, and nobody got burned for that, except people who received radiation. You haven't seen any court cases in the former Soviet Union.
@@ -729,10 +729,16 @@ Art, absolutely.
 Something else happened over Tunguska, not a meteorite.
 
 [01:20:01] Paul Stonehill:  
-We give hypotheses. We present all hypotheses. One of them was given by a Russian scientist who, unfortunately, was murdered in 1995, and he stated, and we give his reasons. Two objects actually collided over the Tunguska, and those huge objects were extraterrestrial spaceships, nuclear-powered spaceships, and the explosion was such as to cause the consequences. But there is also something else you need to know. 1908 June 30th, when it happened, was the day when it would be when it would take the shortest time to get to Earth if a spaceship started from Mars or Venus to get to Earth.
+We give hypotheses. We present all hypotheses. One of them was given by a Russian scientist who, unfortunately, was murdered in 1995, and he states - and we give his reasons - two objects actually collided over the Tunguska, and those huge objects were extraterrestrial spaceships, nuclear-powered spaceships, and the explosion was such as to cause the consequences. But there is also something else you need to know. 1908 June 30th, when it happened, was the day when it would be when it would take the shortest time to get to Earth if a spaceship started from Mars or Venus to get to Earth.
 
 [01:20:48] Art Bell:  
-Okay, now that's a pretty big stretch, Paul. When you say that you know that two extraterrestrial craft exploded over Tunguska or collided over Tunguska, I mean, how do you know that?
+Okay, now that's a pretty big stretch, Paul. When you say that you know that two extraterrestrial craft exploded over Tunguska -
+
+[01:20:58] Paul Stonehill:  
+I don't say I know.
+
+[01:20:58] Art Bell:  
+Or collided over Tunguska, I mean, how do you know that?
 
 [01:21:01] Paul Stonehill:  
 I don't know. No, I don't say I know. But I, we put down reports, scientific studies, and measurements of the objects that were flying from different directions. Who said it? When? I mean, I. We want to be very detailed because this is the most interesting UFO incident in the whole Russian history of the paranormal phenomena.

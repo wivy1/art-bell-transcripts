@@ -1505,7 +1505,7 @@ And so you don't see the shapes when you're animating these frames at ten frames
 Oh, you're right.
 
 [01:44:04] Scott Stevens:  
-Frames a second.
+Thirty frames a second.
 
 [01:44:05] Art Bell:  
 You're absolutely right. And almost every TV weather person and station does that. They put it into a loop so you can see the movement of the system, but you never see the still photographs, like you're seeing right here.

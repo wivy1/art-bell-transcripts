@@ -191,7 +191,7 @@ So that was that, right?
 [00:28:52] Caller 3 (Robert):  
 Yeah, so I break up with her, right? And then she's she always talked about you know in your 1999 when he goes in 2000 she wanted to get married on that special date, right?
 
-So I always thought about that in my mind. I'm watching TV, you know, and it's a year later, and I'm watching TV, and I see this wedding that this people just got horrible tragedy happened on TV where two people just got married and they're newlyweds. They're on the beach, and his wife walks away near to a mountain, and in a landslide, buries his new wife. And the first thing I thought, and the first thing that came into my mind, I'm thinking, oh my god, that's something that would happen to her, because she used to always tell me how she wanted to be buried. And it's the weirdest thing. She goes, I want to be cremated, okay? I go, Why are you talking about this? You're insane. I'm seven years older than you. Stop talking about this. It's creepy. And then, then at that point, I swear I'm not kidding. Since then, I was 99, and I stopped watching TV. I haven't watched TV since. I don't own a television. That's why I'm listening to your show all the time. And so, so time went by, and ah, God, ah, a few months go by, and I'm watching.
+So I always thought about that in my mind. I'm watching TV, you know, and it's a year later, and I'm watching TV, and I see this wedding that this people just got horrible tragedy happened on TV where two people just got married and they're newlyweds. They're on the beach, and his wife walks away near to a mountain, and in a landslide, buries his new wife. And the first thing I thought, and the first thing that came into my mind, I'm thinking, oh my god, that's something that would happen to her, because she used to always tell me how she wanted to be buried. And it's the weirdest thing. She goes, I want to be cremated, okay? I go, Why are you talking about this? You're insane. I'm seven years older than you. Stop talking about this. It's creepy. And then, then at that point, I swear I'm not kidding. Since then, that was '99, and I stopped watching TV. I haven't watched TV since. I don't own a television. That's why I'm listening to your show all the time. And so, so time went by, and ah, God, ah, a few months go by, and I'm walking down the street.
 
 [00:29:54] Art Bell:  
 No, wait a minute. It wasn't her, was it?
@@ -209,10 +209,10 @@ Yeah, hi, Art. I really enjoy your show.
 Thank you.
 
 [00:32:11] Caller 4 (Nick):  
-And the worst day in my life probably would be when I was doing security at military contractor in Canada, and fellow security officer invited me out to go drinking in Toronto one night, and I got loaded at a nightclub. He drove me to a red light district and flashed a badge. He said he worked for National Security Agency, told me to pick up a prostitute. So I was so drunk out of my mind.
+And the worst day in my life probably would be when I was doing security at military contractor in Canada, and fellow security officer invited me out to go drinking in Toronto one night, and I got loaded at a nightclub. He drove me to a red light district and flashed a badge. He said he worked for National Security Agency, told me to pick up a prostitute. So I was so drunk out of my mind, I didn't know what I was doing.
 
 [00:32:41] Art Bell:  
-But he told you to pick up. He told you to pick up a prostitute.
+Wait a minute. He told you to pick up a- he told you to pick up a prostitute?
 
 [00:32:46] Caller 4 (Nick):  
 Yeah, a certain prostitute. He pointed her out, and I had anyway. I had sex, and I a couple of days later, a week later, I thought I had symptoms similar to HIV/AIDS.

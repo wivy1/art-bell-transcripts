@@ -40,7 +40,7 @@ Yeah.
 You're damn right, that's not normal. And he said they were chasing something. And why would they chase a Russian booster?
 
 [00:12:45] Peter Davenport:  
-Yeah, that was at 8:30, and his report is consistent with at least an unofficial report from the Air National Guard unit at Portland that they were having night exercises on that particular night. Again-
+Yeah, that was at 8:30, and his report is consistent with at least an unofficial report from the Air National Guard unit at Portland that they were having night exercises on that particular night. Again, this is the first of September.
 
 [00:13:01] Art Bell:  
 Well, maybe so, Peter. But again, they would not use a force that they would know would shatter windows.

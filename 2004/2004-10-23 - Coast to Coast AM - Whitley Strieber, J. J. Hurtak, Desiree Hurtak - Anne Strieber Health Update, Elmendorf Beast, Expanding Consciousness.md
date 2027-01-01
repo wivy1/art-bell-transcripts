@@ -738,7 +738,7 @@ Well, you know what? I never heard about that.
 I'm not saying globally. I'm speaking of Greater London.
 
 [01:20:36] Art Bell:  
-Well, that's fine. Greater London is a lot, and all of BBC in Greater London was interrupted for five minutes, and this message was. But was heard by millions.
+Well, that's fine. Greater London is a lot, and all of BBC in Greater London was interrupted for five minutes, and this message was- but was heard by millions?
 
 [01:20:49] J. J. Hurtak:  
 It was heard by millions in the area of Greater London.

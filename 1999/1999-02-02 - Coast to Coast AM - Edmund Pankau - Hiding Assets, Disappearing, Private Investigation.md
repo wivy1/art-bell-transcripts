@@ -3652,7 +3652,7 @@ Yes.
 We're looking at 101 below at wind temperatures.
 
 [02:48:47] Art Bell:  
-Yep, that will turn your skin to stone in about.
+Yep, that will turn your skin to stone in about 30 seconds.
 
 [02:48:50] Caller 27:  
 It will crystallize your epidermis.

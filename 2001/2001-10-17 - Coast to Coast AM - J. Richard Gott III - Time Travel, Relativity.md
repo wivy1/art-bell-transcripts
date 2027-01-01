@@ -2082,13 +2082,13 @@ Well, well, all these would be like going forward in time, you know.
 Yes.
 
 [02:22:11] J. Richard Gott III:  
-So the idea was to use.
+So the idea was to use parallelism.
 
-[02:22:14] Art Bell:  
-But you might pluck the answer from.
+[02:22:16] Art Bell:  
+But you might pluck the answer from-
 
 [02:22:21] J. Richard Gott III:  
-I've had to do. I've had to build one.
+Of how to do- of how to build one?
 
 [02:22:24] Art Bell:  
 Yes, sir. Yes, sir. Right.

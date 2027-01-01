@@ -245,7 +245,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Oh, God bless Fast Blast, and I just got a few. In a moment, we'll present it to Whitley.
 
 [00:24:17] Art Bell:  
-Ah, so predictable. Actually, two Fast Blasts to read to you, Whitley, from Robert in Sturgis, South Dakota. The following prayers requested for Anne Strieber and Whitley. Now talks like this, rather inconsistent. And from Bob. And we'll get to that. And from Bob in Nipomo, Art, your anti-Christian messages finally, in capital letters, loosened upon us? Sorry, the rapture is not extreme. It's been around and mainstream for years and years now. Your idea that it might be dangerous because God needs believers to help for implementation is, in capital letters, very silly. Take him on, Whit.
+Ah, so predictable. Actually, two Fast Blasts to read to you, Whitley, from Robert in Sturgis, South Dakota. The following: "Prayers requested for Anne Strieber, and Whitley now talks like this? Rather inconsistent." And from Bob. And we'll get to that. And from Bob in Nipomo, Art, your anti-Christian messages finally, in capital letters, loosened upon us? Sorry, the rapture is not extreme. It's been around and mainstream for years and years now. Your idea that it might be dangerous because God needs believers to help for implementation is, in capital letters, very silly. Take him on, Whit.
 
 [00:25:01] Whitley Strieber:  
 Well, because God needs believers to help for implementation is a very sinister phrase.

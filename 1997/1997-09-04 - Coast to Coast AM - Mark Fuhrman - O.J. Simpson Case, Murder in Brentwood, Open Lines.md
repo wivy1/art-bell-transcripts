@@ -1379,7 +1379,7 @@ Did you have a reputation as a cowboy?
 Yeah, I think I was. You know, I'm not going to say I was pretty much by the book, but still, I was. I used a lot of imagination, you know, in surveillances and interrogation and different ways to catch people and you know, analyze crime trends and I went out there and if somebody was going to mix it up, I never backed away. So that isn't a macho thing. It's that's what we're supposed to do. And no, it's not even what we're supposed to do. We can't do anything else. You know, you just don't have policemen backing away from a situation where there's you know shooting or a fight.
 
 [02:27:37] Art Bell:  
-You spent a lot of time sitting there getting chewed out.
+Did you spend a lot of time sitting there getting chewed out?
 
 [02:27:40] Mark Fuhrman:  
 No, quite the opposite. I had 55 commendations. I had supervisors asked me to work for them. I had units that wanted me to work for them. But then again, these are people that wanted police work done, and they really didn't care about some silly program that some political administrator came up with that make him look good at a chamber of commerce luncheon. You know what I mean?
@@ -2531,7 +2531,7 @@ Now here's the other thing. It's weird. I started getting interested in UFOs whe
 Well, I take it you've seen one.
 
 [03:46:30] Caller 15 (Jerry):  
-Yes, there have been a lot of people entwined in.
+Yes. A lot of people in Des Moines did.
 
 [03:46:33] Art Bell:  
 Yeah.

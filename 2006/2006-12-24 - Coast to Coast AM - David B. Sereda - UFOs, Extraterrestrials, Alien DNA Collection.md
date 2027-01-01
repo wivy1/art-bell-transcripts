@@ -772,7 +772,7 @@ Oh my god!
 Pneumonia.
 
 [01:35:47] David B. Sereda:  
-73 is very young. Oh my god! Well, he's out there now. You know he he's getting he's getting access to what we all know.
+73 is very young. Oh my god! Well, he's out there now. You know he he's getting he's getting access to what we all want.
 
 [01:35:58] Art Bell:  
 We we have the human race has a beautiful side to it. There's no question about it. The individuality, the creative aspect of humanity, but there's a scale, David, and I'm afraid there's some awfully heavy weight over on the other side. We're doing things to this planet right now that make may make all of this academic.

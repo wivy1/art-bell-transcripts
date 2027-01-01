@@ -32,10 +32,10 @@ All right. I have a question for you. Haven't they already? It's you know, I vag
 Well, yes, they sure have, Art. Sedna is a planet, but that's beyond the orbit of Maldek.
 
 [00:06:55] Art Bell:  
-All right, so you're saying these are going to be two additional objects, right?
+All right, so you're saying these are going to be two additional objects?
 
 [00:06:59] Caller 1 (Donald):  
-Okay. One of them is 50 times bigger than Earth, and the other Maldek is 88 times the size of Earth.
+Right. And one of them is 50 times bigger than Earth, and the other Maldek is 88 times the size of Earth.
 
 [00:07:09] Art Bell:  
 Well, how would they have missed that until now?

@@ -99,13 +99,25 @@ Okay.
 My question is on the MSNBC news article. Is talking about a DoD official saying that they have a great hammer or something like that they can unleash, and they wouldn't give his name or you know anything else about it? I was wondering if you knew anything about it.
 
 [00:08:17] Art Bell:  
-No. No. No. That's why it's a secret weapon, sir, because they didn't tell Art Bell.
+No.
+
+[00:08:18] Caller 2:  
+Some kind of secret weapon.
+
+[00:08:20] Art Bell:  
+No. That's why it's a secret weapon, sir, because they didn't tell Art Bell.
 
 [00:08:25] Caller 2:  
 I think it's time that they use some of that.
 
 [00:08:28] Art Bell:  
-What might we have? God, you could just use your imagination for that. I'm sure we have a lot. I think they should start using that. Space-based weapons, things that would come from the sky like fire. Who knows?
+What might we have? God, you could just use your imagination for that.
+
+[00:08:32] Caller 2:  
+I'm sure we have a lot. I think they should start using that.
+
+[00:08:35] Art Bell:  
+Space-based weapons, things that would come from the sky like fire. Who knows?
 
 [00:08:41] Caller 2:  
 Yeah, I think they should start using that to our benefit. And my comment is, I think we should, you know, test the hydrogen bomb out and see what -

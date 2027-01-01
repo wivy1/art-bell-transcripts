@@ -383,7 +383,13 @@ No, that's the surprising thing is they are really strict up here.
 They are.
 
 [00:32:28] Caller 3 (Sharon):  
-Uh huh. And like some of our farmers are sort of like, well, you know, what gives? Because our rules are as- stricter than the States.
+Uh huh. And like some of our farmers-
+
+[00:32:30] Art Bell:  
+How in the hell is this getting loose then?
+
+[00:32:31] Caller 3 (Sharon):  
+Some of our farmers are sort of like, well, you know, what gives? Because our rules are as strict or stricter than the States.
 
 [00:32:36] Art Bell:  
 Yeah.
