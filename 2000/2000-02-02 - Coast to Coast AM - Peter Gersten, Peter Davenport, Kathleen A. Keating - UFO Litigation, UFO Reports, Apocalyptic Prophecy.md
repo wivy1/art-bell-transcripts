@@ -19,7 +19,7 @@ Oh, congratulations! Finally.
 Thank you, my friend. It's a certainty after 20-year absence, CAUS is finally back in federal court.
 
 [00:03:04] Art Bell:  
-So, in other words, the judge is, which you probably expected to just throw the whole thing out, summarily, instead has said, uh-uh, let's hear some arguments. So that means what? It means you get to go into court and present the affidavits that you have.
+So, in other words, the judge is, which you probably expected to just throw the whole thing out, summarily, instead has said, uh-uh, let's hear some arguments. So that means what? It means you get to go into court and present the affidavits that you have?
 
 [00:03:20] Peter Gersten:  
 Well, I go into court on Monday and argue that the Department of Defense's search was not reasonable, that a reasonable search would have found the documents that we're after, and as part of my arguments, I will once again put forth the affidavits that were submitted as part of my opposition to the motion. So, hopefully, in court will be many of those witnesses that have seen the triangular object, at least the Phoenix Lights in 1997.

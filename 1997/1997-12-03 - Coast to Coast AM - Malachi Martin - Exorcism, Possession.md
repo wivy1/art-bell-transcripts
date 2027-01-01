@@ -892,13 +892,13 @@ No, we don't. We don't. That's a distinct thing.
 But I guess my question is, hell is as real a place as heaven?
 
 [00:55:43] Malachi Martin:  
-Yes, as real, as real, and so is purgatory. In between, it's as real. Now, it is impossible to deny the fact, because so many people have had near death experiences in these.
+Yes, as real, as real, and so is purgatory. In between, it's as real. Now, it is impossible to deny the fact, because so many people have had near death experiences, NDEs,
 
 [00:56:09] Art Bell:  
 Right.
 
 [00:56:10] Malachi Martin:  
-Of both kinds, it is impossible. We can't explain it exactly. Is there. There's no it does take place. And the similarity between the NDEs is amazing. It does point to some unity caused by one thing, one particular experience that they all have had. And the demonic also.
+Of both kinds, it is impossible. We can't explain it exactly. But it is there. There's no- it does take place. And the similarity between the NDEs is amazing. It does point to some unity caused by one thing, one particular experience that they all have had. And the demonic also.
 
 [00:56:35] Art Bell:  
 The big difference, the big difference, Father, is that people who have had an experience like this lady, oh, don't talk about it. They don't talk about it. I mean, sure, if you go to a place of light and love and you realize that you would be in heaven if you really, really pass on, fine, you can talk about that. But if you've been to hell, you're not really likely to.

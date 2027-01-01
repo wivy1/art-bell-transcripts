@@ -2144,10 +2144,10 @@ That's part of this Dennis Lee.
 Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about 12 bucks, I think it was, and they apparently what they what they're saying they're going to do is to go ahead and they're going to produce a 30-kilowatt generator and they.
 
 [03:06:57] Eugene Mallove:  
-Yeah, but this is this is nonsense.
+Yeah, but this is this is nonsense. Dennis Lee is-
 
 [03:06:59] Caller 25 (Jack):  
-They honestly don't know what it is or not. But I'll tell you what. I finally it took me a little effort, but I actually talked to one of their representatives. Huh. I got to the company. What a nasty group of people.
+I don't know whether it is or not. But I'll tell you what. I finally it took me a little effort, but I actually talked to one of their representatives. Huh. I got to the company. What a nasty group of people.
 
 [03:07:09] Eugene Mallove:  
 Why?

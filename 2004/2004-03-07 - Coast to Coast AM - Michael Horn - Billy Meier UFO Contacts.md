@@ -2159,7 +2159,7 @@ Yeah, do a Google search, something.
 All right, all right, good enough. West of the Rockies, you're on the air with Michael Horn. Hello.
 
 [02:25:10] Caller 5 (Christopher):  
-Yes, very grateful for voicing this. I'm a devout listener for five or six years. Christopher from Pueblo, Colorado, KCSJ.
+Yes, very grateful for voicing this. I'm a devout listener for five or six years. Christopher from Pueblo, Colorado, KJCK.
 
 [02:25:19] Art Bell:  
 Yes, sir.

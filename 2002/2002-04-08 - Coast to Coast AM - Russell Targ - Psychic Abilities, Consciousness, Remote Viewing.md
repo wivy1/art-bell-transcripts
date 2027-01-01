@@ -1514,13 +1514,19 @@ In order to send somebody a signal through their psyche, a person has to be very
 Okay, and I certainly agree with you with regard to television, even radio. What we're doing here, we're injecting. But I guess I meant as a remote viewer might pluck information from a non-locality. Could information that might be received at some less than fully conscious level be injected?
 
 [02:23:03] Russell Targ:  
-Well, the data is much stronger for inflowing information. I'm sure it is for putting out information.
+Well, the data is much stronger for inflowing information-
+
+[02:23:07] Art Bell:  
+I'm sure it is.
+
+[02:23:07] Russell Targ:  
+Than for putting out information.
 
 [02:23:09] Art Bell:  
-But is it possible?
+But is it-
 
-[02:23:12] Russell Targ:  
-I mean, to the extent that I can visualize something here in front of me, and we've done this experiment. I can visualize something, and you will then tell me what it is. There is no doubt that I can put out a signal, and you can pick it up. Now, of course, you're able to do that because there's only one of us here, and there's no separation between us. So the model that I am broadcasting a psychic signal from here to your studio, that's not a good model because we know that the distance doesn't matter. But certainly, I can conjure up a picture, and you can describe that picture. That's like injecting it into the society, but you really have to be open and searching for that. It's not likely that I'm going to be able to cause you to do something that I would not otherwise have done.
+[02:23:11] Russell Targ:  
+Is poss- I mean, to the extent that I can visualize something here in front of me, and we've done this experiment. I can visualize something, and you will then tell me what it is. There is no doubt that I can put out a signal, and you can pick it up. Now, of course, you're able to do that because there's only one of us here, and there's no separation between us. So the model that I am broadcasting a psychic signal from here to your studio, that's not a good model because we know that the distance doesn't matter. But certainly, I can conjure up a picture, and you can describe that picture. That's like injecting it into the society, but you really have to be open and searching for that. It's not likely that I'm going to be able to cause you to do something that I would not otherwise have done.
 
 [02:24:07] Art Bell:  
 All right, hold it right there. We're at the bottom of the hour. I have a question about the number of minds, whether it really matters or not.

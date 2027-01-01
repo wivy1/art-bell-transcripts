@@ -2350,10 +2350,10 @@ Oh, they'll call. Well, not two, not-
 A hag? Did you say a hag?
 
 [02:03:31] Caller 18 (Brian):  
-A hag. That's what she described it as to me. And it almost sounded like going to sleep.
+A hag. That's what she described it as to me. And it almost sou- "Go to sleep!"
 
 [02:03:37] Art Bell:  
-Going to sleep. Well, then that's what you should have done. Headed for the sack. Wildcard line, you're on the air. Hello.
+Go to sleep. Well, then that's what you should have done. Headed for the sack. Wildcard line, you're on the air. Hello.
 
 [02:03:43] Caller 21 (Tim):  
 Me.

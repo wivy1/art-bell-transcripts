@@ -122,10 +122,10 @@ Yes.
 The evidence is overwhelming. Two, it is against all secrecy surrounding this, whether it's the government, the military, UFO researchers, or the ETs themselves. It believes that we have an absolute right, an unconditional right, to know about contact. Another life form coming in contact with our species, and four, it uses the judicial process to hopefully get at the truth, and by using the judicial process, I can hopefully one day go into court and prove beyond a reasonable doubt to a jury, to the public, to a national audience that we are in this contact. The evidence is overwhelming.
 
 [00:07:03] Art Bell:  
-All right, actually the quote here, and I've got your quote. It says, according to Gersten, quote, "CAUS has undeniable evidence of an ongoing clandestine invasion." End quote.
+All right, actually the quote here, and I've got your quote. It says, according to Gersten, quote, "CAUS has undeniable evidence of an ongoing clandestine invasion." End quote. Yes?
 
-[00:07:17] Peter Gersten:  
-Yes, I believe so. The same evidence that I've used in court for the 20 years I practiced criminal and civil law. I tried hundreds of cases, murder cases, major felonies, civil cases. I've gotten large awards for plaintiffs in cases. I've seen people I prosecuted and sent people away for life. The same type of evidence that can incarcerate an individual or win a large award, million dollar award in a civil suit. The same type of evidence I can use to prove we're in this contact. Why is it being denied? Why is it being ignored? And one aspect of this contact seems to be a threat to our safety, and there is evidence for that. Why is that being denied?
+[00:07:18] Peter Gersten:  
+I believe so. The same evidence that I've used in court for the 20 years I practiced criminal and civil law. I tried hundreds of cases, murder cases, major felonies, civil cases. I've gotten large awards for plaintiffs in cases. I've seen people I prosecuted and sent people away for life. The same type of evidence that can incarcerate an individual or win a large award, million dollar award in a civil suit. The same type of evidence I can use to prove we're in this contact. Why is it being denied? Why is it being ignored? And one aspect of this contact seems to be a threat to our safety, and there is evidence for that. Why is that being denied?
 
 [00:08:00] Art Bell:  
 Not only a threat to our safety, but a threat to our national security, and maybe a threat to the national security of every country in the world.

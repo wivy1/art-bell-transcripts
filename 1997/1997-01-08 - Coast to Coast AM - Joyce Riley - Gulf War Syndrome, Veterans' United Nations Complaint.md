@@ -1663,7 +1663,7 @@ Hello there. I wanted to- let me turn off the radio. Okay. Find out what you hav
 Let's see. What have I heard?
 
 [02:12:02] Caller 22:  
-A thing has been said on the on TV.
+Not a thing has been said on TV.
 
 [02:12:04] Art Bell:  
 Yeah. Yep. Yep. Yep.

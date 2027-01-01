@@ -40,10 +40,10 @@ Good evening.
 Where, pray tell, are you, sir?
 
 [00:18:13] Caller 2 (Samuel):  
-I'm Samuel, and I'm on the island of Hawaii.
+I'm Samuel, and I'm on the island of Kauai.
 
 [00:18:16] Art Bell:  
-The island of Hawaii, the beautiful island of Hawaii.
+The island of Kauai, the beautiful island of Kauai.
 
 [00:18:19] Caller 2 (Samuel):  
 Yes, sir. It is. Okay, I got one that should freak you out. I was about six years old, and laying in bed, and we had clock radio, and I know it was like about four, four oh seven, maybe four oh eight in the morning, and I just woke up for some reason. I have no idea why, and I had this really kind of creepy feeling, and I looked up, and there was, of course I didn't know it at the time, but I know today it was, it certainly looked like the Grim Reaper. It was a black hood, couldn't see the face, and I just freaked.

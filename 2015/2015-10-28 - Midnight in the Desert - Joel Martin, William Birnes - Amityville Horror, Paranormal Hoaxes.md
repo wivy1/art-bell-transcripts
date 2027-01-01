@@ -150,13 +150,13 @@ And we ran down to Ocean Avenue in Amityville, and there were people standing ac
 Right?
 
 [00:14:52] Joel Martin:  
-What's the matter with you, you idiot? How am I going to do? How am I supposed to do a show about a house?
+What's the matter with you, you idiot? How am I going to do? How am I supposed to do a show about a house that's not haunted?
 
-[00:14:58] Art Bell:  
-Unhaunted house?
+[00:14:57] Art Bell:  
+About an unhaunted house, yes.
 
-[00:14:58] Joel Martin:  
-Yes. Yeah, it makes no sense." He said. "No, this is different. This house purports to be haunted, but it isn't. It's a fake." I said, "How the heck do you know that so quickly?" He said, "I'll tell you if you let me come on the air." I said, "All right, come on the air." Shows over to everybody. What the heck?
+[00:14:59] Joel Martin:  
+Yeah, it makes no sense." He said. "No, this is different. This house purports to be haunted, but it isn't. It's a fake." I said, "How the heck do you know that so quickly?" He said, "I'll tell you if you let me come on the air." I said, "All right, come on the air." Shows over to everybody. What the heck?
 
 [00:15:14] Art Bell:  
 He didn't tell you what it was?
@@ -797,7 +797,7 @@ Yep. He told a story.
 What?
 
 [00:56:34] William Birnes:  
-He told a story that this person who shall go nameless on UFO hunters. We were shadowed, not shadowed, but our paths were intersected a lot by people who were working for the government, and they identified themselves. This was not some strange men in black thing. These were people who said, "Look, I'm with the NSA. I'm with the CIA. I just want to talk to you." This particular case happened out on Long Island, and so we were talking about Malachi Martin, and this person who wanted to do his own life story but really couldn't because he had to get it through the board of review, told the story of how his con- very briefly, his contact in NGO, a government- a non-government organization investigating UFOs, his- the person who came to retrieve a piece of UFO data technology actually was Malachi Martin.
+He told a story that this person who shall go nameless. On UFO Hunters, we were shadowed, not shadowed, but our paths were intersected a lot by people who were working for the government, and they identified themselves. This was not some strange men in black thing. These were people who said, "Look, I'm with the NSA. I'm with the CIA. I just want to talk to you." This particular case happened out on Long Island, and so we were talking about Malachi Martin, and this person who wanted to do his own life story but really couldn't because he had to get it through the board of review, told the story of how his con- very briefly, his contact in NGO, a government- a non-government organization investigating UFOs, his- the person who came to retrieve a piece of UFO data technology actually was Malachi Martin.
 
 [00:57:31] Art Bell:  
 What? I was interviewed recently, by the way, for a documentary on Malachi, British documentary coming out. I'm not sure when, pretty soon. And I was happy to do it. Malachi was an amazing man. But you're telling me he was a CIA agent?
@@ -854,7 +854,7 @@ That I can see. That I can,
 And in this one particular case, there was a story floating around that there was not a computer disk. That would be a mischaracterization, but there was a device on which there was stored for thousands and thousands of years, and this was in Egypt, alien technology, and supposedly this scholar, whom who was commissioned, found it, acquired it, and refused to turn it over to this group, to this government group, refused to turn it over. He said, "I'm going to sell it to the highest bidder. How much you're going to put up with, or how much you're going to put up to get this back?" And what this officer told me was that from time to time, various officers are given what are known as cowboy jobs or black bag jobs. Literally, off the books operations: go get something back, go find something, go terminate someone with extreme prejudice. They'll be handed these jobs. His job was to get a hold of this guy, to get his hands on this piece of technology, and to let them know he had it, and wait for it until they sent a representative to pick it up. And that's exactly what he did. He found this guy, he made him an offer that was better than what the French had offered. They were in Paris, and rather than simply hand him the money, he basically knocked him out, anesthetized him. A group came in, took the guy's body. He doesn't know whatever happened to it. He presumes the guy was killed, and then the person who showed up to get that piece of technology in this hotel room was Malachi Martin.
 
 [01:01:55] Art Bell:  
-My goodness, Bill, you didn't give me any idea this was coming tonight, which is fine. I love surprises, but holy dog poop! My God, so a device, an ancient device that somehow, even though it's ancient, stores information. Very, very important information. It's sort of put up for bid. We win. Malachi acting for the CIA collects it. About right.
+My goodness, Bill, you didn't give me any idea this was coming tonight, which is fine. I love surprises, but holy dog poop! My God, so a device, an ancient device that somehow, even though it's ancient, stores information. Very, very important information. It's sort of put up for bid. We win. Malachi acting for the CIA collects it. About right?
 
 [01:02:30] William Birnes:  
 That's correct. The person went rogue. He would not turn it over. He said, "I'm putting it up for the highest bidder." Supposedly the French won. He was meeting him in a hotel. He was meeting whatever bureau was handling this for the French in Paris. That's where this individual from the CIA crossed his path. Offered him more. The guy basically said, "Sure, highest bidder." They met in a hotel room, and this person dispatched him.

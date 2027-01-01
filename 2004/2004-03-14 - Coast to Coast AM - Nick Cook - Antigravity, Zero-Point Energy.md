@@ -158,7 +158,7 @@ Yeah, and that's why Jesus was sent for redemption.
 All right. Well, I appreciate it. Thank you. I don't know. I don't know. These are hard things to think about, and you know, some people believe that God is in control of every little detail. Others do not. If he is, that brings hard questions. If he isn't, that still brings hard questions. The whole thing is hard. East of the Rockies, you're on the air. Hi.
 
 [00:28:13] Caller 4 (Sean):  
-Hey, Art, Sean from Washington D.C. It's 630 WMAL. How you doing?
+Hey, Art, Sean from Washington D.C. It's 603 WMAL. How you doing?
 
 [00:28:18] Art Bell:  
 I am doing ever so well, Sean. Welcome.

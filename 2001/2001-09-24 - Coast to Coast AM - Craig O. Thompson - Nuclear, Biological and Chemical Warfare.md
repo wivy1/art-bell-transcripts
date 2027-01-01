@@ -815,7 +815,13 @@ And it's not even in a lot of the big cities.
 Oh. Well, let's just say that it was. Let's be optimistic and say it was. And we began hearing about an attack on Atlanta. If I lived 25 miles from Atlanta, should I be worried? 50 miles? 100 miles?
 
 [00:59:19] Craig O. Thompson:  
-Again, Art, it would depend on the amount of dispersal, whether it's 100 grams or 5,000 grams. Typically speaking, if it would also depend on the direction of the wind. If the wind typically went from west to east, you might be good shape. If the wind was coming over from the Sahara across the Atlantic Ocean into Florida, you have a different situation, and it would push it on land. It's very hard. It's very hard to gauge. I wish I could give you a specific answer, but it's very difficult to gauge. The thing is that if there is a warning, you don't want to panic and run out and get in the car and try to drive away necessarily because it would still be windborne. Evacuation in place is usually what they consider the safest for the most part, especially if you're in your home, and you can close it off. You know, duct tape is probably if you invest in duct tape, corporation, producing production corporation or manufacturer these days, we probably see a rise in sales because evacuation in place under these circumstances would require the use of a goodly amount of that for windows and doors and so forth.
+Again, Art, it would depend on the amount of dispersal, whether it's 100 grams or 5,000 grams. Typically speaking, if it would also depend on the direction of the wind. If the wind typically went from west to east, you might be good shape. If the wind was coming over from the Sahara across the Atlantic Ocean into Florida, you have a different situation, and it would push it on land. It's very hard. It's very hard to gauge. I wish I could give you a specific answer, but it's very difficult to gauge. The thing is that if there is a warning, you don't want to panic and run out and get in the car and try to drive away necessarily because it-
+
+[01:00:02] Art Bell:  
+Then you're right in the middle of it.
+
+[01:00:03] Craig O. Thompson:  
+It would still be windborne. Evacuation in place is usually what they consider the safest for the most part, especially if you're in your home, and you can close it off. You know, duct tape is probably if you invest in duct tape, corporation, producing production corporation or manufacturer these days, we probably see a rise in sales because evacuation in place under these circumstances would require the use of a goodly amount of that for windows and doors and so forth.
 
 [01:00:36] Art Bell:  
 Lots of duct tape. Okay, I think I've got it. Hold it right there. We'll be right back. Craig O. Thompson is my guest. I'm Art Bell.

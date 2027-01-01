@@ -1409,9 +1409,9 @@ Well, I called him in the United States.
 In the United States?
 
 [01:12:44] Kathleen A. Keating:  
-He's everywhere. He lives in Europe.
+He's everywhere. He lives in like-
 
-[01:12:44] Art Bell:  
+[01:12:45] Art Bell:  
 Is it like 1-800-FOR-EVIL or what?
 
 [01:12:47] Kathleen A. Keating:  

@@ -810,7 +810,7 @@ All right. So we have the BBC. We have the children in Africa. We have another i
 Well, first off, this happened September 16, 1994. It was in this little country to the north, formerly known as Rhodesia, Zimbabwe, and it was in a schoolyard where children, unsupervised, saw other life forms. Basically,
 
 [01:31:12] Art Bell:  
-About how many of them was it? About 60.
+About how many of them? Was it about 60?
 
 [01:31:14] J. J. Hurtak:  
 Approximately 62 children were there at the time.

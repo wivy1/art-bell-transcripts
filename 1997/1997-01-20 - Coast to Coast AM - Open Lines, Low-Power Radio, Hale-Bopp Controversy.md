@@ -4325,7 +4325,7 @@ And you know, by word of mouth, "Oh, you should see the pictures we took," and s
 Yes.
 
 [03:16:10] Caller 57:  
-They went frame by frame. They examined them. They thought they were very authentic. They wanted the films. My friend said, well, he would you know have a copy made, and that was the end. We never saw him again.
+They went frame by frame. They examined them. They thought they were very authentic. They wanted the films. My friend said, well, he would you know have a copy made, and that was the end. We never saw 'em again.
 
 [03:16:25] Art Bell:  
 You never saw who again?

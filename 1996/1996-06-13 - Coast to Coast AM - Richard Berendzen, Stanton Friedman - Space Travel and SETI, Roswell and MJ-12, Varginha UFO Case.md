@@ -1264,10 +1264,10 @@ Glad to be on. Incidentally, you got to have to answer a question for me when yo
 I know, I know, I know.
 
 [01:57:49] Stanton Friedman:  
-Hey, y'all up here where we have CBC.
+Hey, I'm up here where we have CBC.
 
 [01:57:51] Art Bell:  
-I know. I frequently will say the American CBC.
+I know. I frequently will say the American CBC Radio Network.
 
 [01:57:54] Stanton Friedman:  
 Okay, I'll buy that. I'm an American and a Canadian, so I can work both sides of the border.

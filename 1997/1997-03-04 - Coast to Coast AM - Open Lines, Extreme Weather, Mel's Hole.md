@@ -4058,7 +4058,7 @@ This is Whispers with Wind in Birmingham, WAPI 1070.
 Yes, sir.
 
 [02:39:14] Caller 55 (Whispers with Wind):  
-Glad we got you back on. It's been a year since.
+Glad we got you back on. What, been a year or so?
 
 [02:39:17] Art Bell:  
 Not only did you get us back on, but on a far more powerful station.

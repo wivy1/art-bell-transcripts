@@ -3296,7 +3296,7 @@ Right.
 Not at all. I didn't believe in UFOs, and then one day, I saw one, really, really close up, and that changes you.
 
 [02:42:58] Caller 9:  
-And you don't bother who knows or who believes you. You know what you saw, and you know the difference doesn't make to tell anyone.
+And you don't bother who knows or who believes you. You know what you saw, and, you know, what difference does it make to tell anyone?
 
 [02:43:04] Art Bell:  
 Well, if I was an airline pilot, it would make a big difference. But I'm a radio host, so I said, "Who cares?" And I just told everybody about it. What happened to me and my wife.

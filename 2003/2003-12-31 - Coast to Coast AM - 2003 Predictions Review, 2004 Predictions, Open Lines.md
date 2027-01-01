@@ -2557,10 +2557,10 @@ And what I first saw was Australia, which was kind of weird.
 Yeah.
 
 [01:44:51] Caller 34 (Hannah):  
-And what I was seeing was Ayers Rock, and then I saw the land in front of it. And my feeling is that there's going to be a major archaeological discovery of some sort.
+And what I was seeing was Ayers Rock, and then I saw the land in front of it. And my feeling is that there's going to be a major archaeological discovery of some sort, I'm hoping.
 
 [01:45:03] Art Bell:  
-In hoping in Australia.
+In Australia.
 
 [01:45:04] Caller 34 (Hannah):  
 In Australia, and I can't tell. Then I got overlays. I saw the land bridge, and I saw water, and I can't tell what it is beyond that. But it feels like a significant archaeological discovery or event in Australia.
@@ -3451,7 +3451,7 @@ Yo, Duke.
 My prediction is that a patent will be filed for the production of biosynthetic fuels, which will turn the petroleum markets upside down.
 
 [02:24:38] Art Bell:  
-Biosynthetic fuels?
+Synthetic fuels?
 
 [02:24:40] Caller 50 (Duke):  
 Yeah, using that's using bacteria to produce precursors for various fuels instead of extracting it from petroleum.
@@ -3781,10 +3781,10 @@ Yeah.
 Okay. Telomeres. It's like the trip at the end of a human cell.
 
 [02:35:53] Art Bell:  
-You mean cancer? Cancer?
+You mean that little...
 
-[02:35:55] Caller 59 (JC):  
-That little wave replicating itself.
+[02:35:54] Caller 59 (JC):  
+Cancer has a way of replicating itself?
 
 [02:35:56] Art Bell:  
 That little a ticking time bomb that says how long we're going to live. Actually, telomeres.

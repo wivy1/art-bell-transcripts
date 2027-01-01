@@ -128,7 +128,7 @@ And I've never seen the way they're promoting it now.
 Yeah. What did they say?
 
 [00:15:38] Caller 3:  
-I heard the words: "Are we headed for global catastrophe caused by catastrophic weather changes?"
+I believe I heard the words: "Are we headed for global catastrophe caused by catastrophic weather changes?"
 
 [00:15:45] Art Bell:  
 Yeah, well, I was. They'd be. I. Doesn't it make sense to you that Storm Stories on the Weather Channel would latch onto this like?
@@ -2615,7 +2615,7 @@ Subscribe to the After Dark newsletter and reserve your free CD of Art Bell and 
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:05] Art Bell:  
-A very strong advocate for the space program. That's what we have with Robert Zimmerman, as Yoda would say. Anyway, he's an awful lot of fun. He's got a lot of stories to tell and things to say that you may never have heard before. If you have a question for him, we're deep into the phones. Be right with you. You know, one has to imagine that a really good show would be to get Robert Zimmerman together with one of those advocates for we never went to the moon. Here's a couple of computer messages, real quickly. Corey from Minnesota says this guy's full of himself and NASA. Ask him how the moon missions ever got through the Van Allen radiation belt. That's one of them. You know where that comes from. Or Jeff in Sarnia, Ontario. I take offense to your guest comparing the belief of an Apollo Moon hoax to the belief that the Holocaust never happened. I hate the idea of a Moon hoax, but some of the evidence of it cannot be easily explained away, in my opinion. Robert,
+A very strong advocate for the space program. That's what we have with Robert Zimmerman, as Yoda would say. Anyway, he's an awful lot of fun. He's got a lot of stories to tell and things to say that you may never have heard before. If you have a question for him, we're deep into the phones. Be right with you. You know, one has to imagine that a really good show would be to get Robert Zimmerman together with one of those advocates for we never went to the moon. Here's a couple of computer messages, real quickly. Corey from Minnesota says this guy's full of himself and NASA. Ask him how the moon missions ever got through the Van Allen radiation belt. That's one of them. You know where that comes from. Or Jeff in Sarnia, Ontario: "I take offense to your guest comparing the belief of an Apollo Moon hoax to the belief that the Holocaust never happened. I hate the idea of a Moon hoax, but some of the evidence of it cannot be easily explained away, in my opinion." Robert,
 
 [02:33:24] Robert Zimmerman:  
 Well, I mean the first point. The details are very frustrating because it's just the Van Allen belts. They know the radiation levels there. When they went through the Van Allen belts on Apollo 8, they were checking them very carefully with about a half a dozen unmanned space probes in solar orbit as well as Earth orbit.

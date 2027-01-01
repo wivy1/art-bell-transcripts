@@ -1170,7 +1170,7 @@ Interestingly enough, there are people who are beginning to think about what the
 Oh, I know.
 
 [02:18:23] Stephan A. Schwartz:  
-But he has now begun proposing that we release sulfur dust in the upper atmosphere because that will help reflect back the sunlight, so that it will help ameliorate the global warming problem. So I mean, it sounds preposterous, but it was based on the eruption of Mount Pinatubo that blew up in '91,
+The hole. But he has now begun proposing that we release sulfur dust in the upper atmosphere because that will help reflect back the sunlight, so that it will help ameliorate the global warming problem. So I mean, it sounds preposterous, but it was based on the eruption of Mount Pinatubo that blew up in '91,
 
 [02:18:47] Art Bell:  
 Sure.
