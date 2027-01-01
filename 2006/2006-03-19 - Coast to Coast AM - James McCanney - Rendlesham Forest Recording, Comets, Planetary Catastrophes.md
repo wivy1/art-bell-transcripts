@@ -1701,10 +1701,10 @@ What do you think? How do you think the Earth's population would react to a inev
 It would be pretty bonkers, I believe. I think it would just go crazy. And see, this is why I think they keep promoting this iceball charade is so that when something appears up there in the form of a comet, they'll just go, oh, that's one of those little iceball things. Don't worry about that.
 
 [01:15:22] Art Bell:  
-So, in other words, do you think they would conclude, James, that the result of such an inevitable, absolute announcement would, I don't know, it would cause such disruption as to not be actually worth telling the people. So, an extinction level event would be kept secret as long as until it happened,
+So, in other words, do you think they would conclude, James, that the result of such an inevitable, absolute announcement would, I don't know, it would cause such disruption as to not be actually worth telling the people, so an extinction level event would be kept secret as long as until it happened?
 
 [01:15:46] James McCanney:  
-Right? The only thing we know is that the people there are a lot of people preparing for such events, and they have cave cities and well stocked. And somebody's been doing a lot of preparing, including NASA.
+Right. The only thing we know is that the people there are a lot of people preparing for such events, and they have cave cities and well stocked. And somebody's been doing a lot of preparing, including NASA.
 
 [01:16:12] Art Bell:  
 My guest is James McCanney, and he's just causing all kinds of trouble. So, you know, I didn't, I wasn't ready for that answer, James. You know, you say it as though with some conviction, like they know something's coming, or They're just being prudent, or what?

@@ -1703,7 +1703,7 @@ Mine was about four years ago, and I wouldn't say it was a lighter-than-air craf
 Well, my point would be is that if this was some sort of like a secret government, you know, piece of equipment that they were testing, right? And they were testing it in 1980, and then by the time you saw it, which is you know four years from today, and today we're talking almost 20 years later. Think of a car 20 years ago. I mean, it's you know, it's I can't see why they would keep something like that secret for 20 years if it was one of ours.
 
 [02:34:11] Art Bell:  
-Ramona and I- that's two of us. East of the Rockies, you're on the air with Jim Marrs. Hi.
+Nor can I. That's two of us. East of the Rockies, you're on the air with Jim Marrs. Hi.
 
 [02:34:15] Caller 24:  
 Yes. Good evening, Art, Mr. Marrs. I applaud your work. What do you say we jumpstart the new paradigm and take an aggressive approach to the alien agenda and initiate a mass communication process and make a mass call? Because as I understand, the prime directive is that they will not interfere, you know, with our free will. So if we were to take a, you know, international-I don't know-work it through the internet or some sort of major PR campaign and initiate some sort of mass communication process, so that

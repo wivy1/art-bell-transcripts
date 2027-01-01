@@ -341,7 +341,7 @@ Well, I- that that aired on Strange Universe.
 Correct.
 
 [00:21:55] Kevin Randle:  
-And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs, in fact, how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we can get some more information and some more evidence before we can make a positive call on that.
+And I think, again, I'm dubious of that sort of thing because once again, the provenance of it hasn't been effectively established. I think we need to take we we need to take a look at all aspects of the UFO phenomena. I think with a very skeptical eye that we're not going to allow our personal beliefs infect how we view these cases, and let the evidence carry us to where it goes. And I don't think on the interrogation of the alien, all the evidence is in yet. We have to. We have to wait until we can get some more information and some more evidence before we can make a positive call on that.
 
 [00:22:38] Art Bell:  
 All right.
