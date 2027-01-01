@@ -1913,7 +1913,7 @@ Yeah, I don't have that answer. I mean, that's speculation. I don't know.
 All right, then we'll see you.
 
 [01:07:28] Art Bell:  
-Okay, see you later. Art, a meteor or something big, glowing and low in the sky, just shot by my window. It was 1:05, and the wind kicked up. And just as I glanced out my bedroom window, I saw this big, glowing something go shooting low through the sky. It was like seeing something the size of a baseball, but it was not round. I couldn't see any sharp edges or shape, but it was amazing. That's from Lafayette, Colorado. Anybody else see it? West of the Rockies, you're on the air.
+Okay, see you later. "Art, a meteor or something big, glowing and low in the sky, just shot by my window. It was 1:05, and the wind kicked up. And just as I glanced out my bedroom window, I saw this big, glowing something go shooting low through the sky. It was like seeing something the size of a baseball, but it was not round. I couldn't see any sharp edges or shape, but it was amazing." That's from Lafayette, Colorado. Anybody else see it? West of the Rockies, you're on the air.
 
 [01:08:07] Caller 25:  
 Hello.

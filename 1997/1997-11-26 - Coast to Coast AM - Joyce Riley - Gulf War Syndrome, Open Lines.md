@@ -779,7 +779,7 @@ You remember the vamp? You're talking about the vampire line.
 Uh huh.
 
 [00:44:12] Art Bell:  
-And we got some people calling who were really I mean, these people really were vampires, and then we got a vampire hunter too, huh?
+And we got some people calling who were really chilling. I mean, these people really were vampires, and then we got a vampire hunter too, huh?
 
 [00:44:19] Caller 6:  
 Yep.

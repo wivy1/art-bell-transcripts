@@ -815,10 +815,10 @@ And so they can send in whoever they want to do monitoring for, you know, their 
 Well, I've worked near 50,000 watt AM transmitter towers, and I can tell you the maximum exposure any human can stand is about four or five minutes. After that, you better get out of there, or you're going to begin cooking. Now that's 50,000 watts. It's inconceivable to me. VHF range, 100 billion watts. I wouldn't want to be anywhere near that.
 
 [02:00:59] Nicholas J. Begich:  
-Yeah, and you know, this is the whole situation with the community that's in this region of Alaska. You know, this is a small community in terms of population. They're highly concerned about the about what's happening. I would be too,
+Yeah, and you know, this is the whole situation with the community that's in this region of Alaska. You know, this is a small community in terms of population. They're highly concerned about the about what's happening in their area.
 
-[02:01:12] Art Bell:  
-Sure.
+[02:01:11] Art Bell:  
+I would be too, sure.
 
 [02:01:12] Nicholas J. Begich:  
 More importantly, and not to discount that, but when you think about the ionosphere as a global system, not something regionally unique, but something important to all of us, and the fact that these systems are designed to grow consistently over the years, and when you look at the whole scheme of how weapons programs advance, you know before you know it, it's got a major initiative tied to it, and then it's you know then the game is over. It's too late to really start to look at it, and much has gone down the road. I think in this case, you have a system that needs that scrutiny. It's certain to get that scrutiny, and we're finally seeing political bodies that have the power to make a difference start to take a look at it.

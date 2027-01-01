@@ -305,7 +305,7 @@ Well, some of the stories that did go to the networks were locally produced or l
 I think you were the principal investigator in the Billy Meier case, weren't you?
 
 [00:25:15] Jim Dilettoso:  
-I was the coordinating scientist in the Billy Meier case, and carefully found laboratories that would empirically test the data, and then, much to my surprise, watched the UFO organizations. Viciously attacked the case, and we withdrew. I mean, the laboratories that we had gone to test the evidence, not one ever said that there was any indication of a hoax. We went into it wide-eyed and bushy-tailed. This was in the late '70s. Carefully tested all the evidence with no expectations, and then we watched two things happen. The Pleiadians became a household word.
+I was the coordinating scientist in the Billy Meier case, and carefully found laboratories that would empirically test the data, and then, much to my surprise, watched the UFO organizations viciously attack the case, and we withdrew. I mean, the laboratories that we had gone to test the evidence, not one ever said that there was any indication of a hoax. We went into it wide-eyed and bushy-tailed. This was in the late '70s. Carefully tested all the evidence with no expectations, and then we watched two things happen. The Pleiadians became a household word.
 
 [00:26:03] Art Bell:  
 Oh yes,

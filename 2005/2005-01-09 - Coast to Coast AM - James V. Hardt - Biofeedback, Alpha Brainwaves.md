@@ -2096,7 +2096,7 @@ Well, you measure the brainwaves and then you have to analyze it with a statisti
 Okay.
 
 [01:46:05] James V. Hardt:  
-They're coherent. They're in phase, same frequency and in phase.
+If they're coherent, they're in phase, same frequency and in phase.
 
 [01:46:07] Art Bell:  
 So there really is a way you can measure coherence.

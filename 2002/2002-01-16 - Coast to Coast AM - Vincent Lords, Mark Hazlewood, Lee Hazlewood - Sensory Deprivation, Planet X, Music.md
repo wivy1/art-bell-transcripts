@@ -1070,7 +1070,7 @@ The song was written for a Nancy TV special in '67, I think it was, and they had
 Huh.
 
 [00:59:04] Lee Hazlewood:  
-That's what he mailed, and I said that's end, E N D, end. I said, you know, I'm a Southerner. I say in and end the same way.
+That's what he nailed, and I said that's end, E N D, end. I said, you know, I'm a Southerner. I say in and end the same way.
 
 [00:59:12] Art Bell:  
 Right.

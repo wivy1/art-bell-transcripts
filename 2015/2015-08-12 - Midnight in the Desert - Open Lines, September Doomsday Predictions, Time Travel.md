@@ -1794,7 +1794,7 @@ Hey, Art.
 Hey there. Where are you, Pete?
 
 [01:17:38] Caller 14 (Pete):  
-I'm in Makati, Philippines. I called you your first time.
+I'm in Makati, Philippines. I called you your first night on.
 
 [01:17:41] Art Bell:  
 Oh yes, yes, yes, yes. My first and actually only caller so far from the Philippines. How you doing?

@@ -730,7 +730,7 @@ Well, but the fact is that this extraordinary thing that Bush was saying that se
 Yes,
 
 [00:58:36] Howard Bloom:  
-May have some truth to it, but if it does, we're horrified by it. They have seized on this to use it as a propaganda tool because humans at heart are just like bacteria or any other living things. We will crowd together, we bond together around battles with outsiders, with adversaries, and demagogues use that simple instinctual animal pattern within us, and they've used it very successfully because they've driven all of the pro-democracy demonstrations out of the headlines and the Islamic press over the course of the last six days. So this is a report from the front. You can see I watch this every night, and it's been changing.
+May have some truth to it, but if it does, we're horrified by it. They have seized on this to use it as a propaganda tool because humans at heart are just like bacteria or any other living things. We will crowd together, we bond together around battles with outsiders, with adversaries, and demagogues use that simple instinctual animal pattern within us, and they've used it very successfully because they've driven all of the pro-democracy demonstrations out of the headlines in the Islamic press over the course of the last six days. So this is a report from the front. You can see I watch this every night, and it's been changing.
 
 [00:59:11] Art Bell:  
 Apparently so, yes. And you believe this is going to turn into something really gigantic?

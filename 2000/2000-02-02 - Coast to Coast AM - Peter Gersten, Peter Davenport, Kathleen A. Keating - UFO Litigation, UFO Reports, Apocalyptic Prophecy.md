@@ -798,7 +798,7 @@ I fell away from the church. I think a lot of young people do, and I came back p
 All right. One of the things that Father Martin said publicly that Absolutely, just blew people away. Was that Satan had Satan was in was within the walls of the Vatican.
 
 [00:51:55] Kathleen A. Keating:  
-Absolutely, absolutely. Pope Paul VI said that I think in 1972, he had talked about the smoke as Satan had crept through a fissure in the Vatican, and I thought when I first found that out that he was talking metaphorically, but he was actually talking about flesh and blood, and it's what I've uncovered in those investigations regarding that topic is just phenomenal, just phenomenal. The Church is going under massive changes. I think from what I was told yesterday, we're going to see massive changes throughout the United States in regard to the mass, in regard to how we practice the Catholic faith, and it's becoming more Protestantized, more just. Actually, they're removing God from from the from the equation.
+Absolutely, absolutely. Pope Paul VI said that, I think in 1972. He had talked about the smoke of Satan had crept through a fissure in the Vatican, and I thought when I first found that out that he was talking metaphorically, but he was actually talking about flesh and blood, and it's what I've uncovered in those investigations regarding that topic is just phenomenal, just phenomenal. The Church is going under massive changes. I think from what I was told yesterday, we're going to see massive changes throughout the United States in regard to the mass, in regard to how we practice the Catholic faith, and it's becoming more Protestantized, more just. Actually, they're removing God from from the from the equation.
 
 [00:52:48] Art Bell:  
 How can they, how can they do that?
@@ -2687,7 +2687,13 @@ Right.
 And I totally respect him. I think there are people around him that are absolutely evil, and those are the people that are going to take over, and I think that's going to be a terrible thing because most Catholics are going to be just.
 
 [02:28:36] Art Bell:  
-And those are the people that Father Malachi Martin worried were going to kill him. No, no, those may be the people that Father Malachi Martin was talking about if he really said, "I was pushed."
+And those are the people that Father Malachi Martin worried were going to kill him.
+
+[02:28:41] Kathleen A. Keating:  
+Ditto, ditto.
+
+[02:28:41] Art Bell:  
+And those - those may be the people that Father Malachi Martin was talking about if he really said, "I was pushed."
 
 [02:28:50] Kathleen A. Keating:  
 That could be. That could be. I don't know. Again, I don't know if that's true, but it certainly makes sense because it wasn't the first time. But those people are very, very strong. Their group is so entrenched that they've got a lot of connections and a lot of things they can do to people.

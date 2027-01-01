@@ -574,7 +574,13 @@ I agree with that!
 And if I could get my hands on the first generation, then I can maybe prove that they did go even. But I don't have that proof now.
 
 [01:00:25] Art Bell:  
-I just, in my mind, I cannot picture anybody, you know, who's got their hands on the moon landing film, going, you know, we don't need this anymore. Yeah, toss this one and toss this one. We need to clean this place out and toss that one. Mankind's greatest achievement, and they throw it away.
+I just, in my mind, I cannot picture anybody, you know, who's got their hands on the moon landing film, going, you know, we don't need this anymore.
+
+[01:00:38] Stanton Friedman:  
+We need the tape.
+
+[01:00:39] Art Bell:  
+Yeah, toss this one and toss this one. We need to clean this place out and toss that one. Mankind's greatest achievement, and they throw it away.
 
 [01:00:48] Jay Weidner:  
 Yep.
@@ -1395,7 +1401,7 @@ Thank you. Yeah, the question to your panel is: Is the Van Allen radiation belt?
 I don't think Van Allen was killed in a car crash. Was he, Stanton? I don't think.
 
 [01:59:39] Stanton Friedman:  
-I don't think I. I don't know. But again, the radiation levels, as long as you don't stay in the wrong place for too long, unshielded, et cetera, et cetera, are not deadly. In other words, it's something you have to take into account. It's something, but you know, I've worked around radiation for a lot of years, and you can tolerate a good amount of it. You look, you sleep in the same bed with somebody for a year, you get a measurable dose of radiation from them.
+I don't think I. I don't know. But again, the radiation levels, as long as you don't stay in the wrong place for too long, unshielded, et cetera, et cetera, are not deadly. In other words, it's something you have to take into account. It's something, but you know, I've worked around radiation for a lot of years, and you can tolerate a good amount of it. You look, you sleep in the same bed with somebody for a year, you get a measurable dose of radiation from them. Not deadly.
 
 [02:00:09] Caller 5 (Johnny Webb):  
 Well, they used suits in Fukushima, for instance. Why are these space suits so good for the Van Allen, but not for Fukushima?

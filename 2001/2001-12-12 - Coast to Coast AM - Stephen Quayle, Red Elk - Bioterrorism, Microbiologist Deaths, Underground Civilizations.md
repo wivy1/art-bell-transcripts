@@ -203,7 +203,7 @@ You'd go to where there's Ebola, and yeah, or grab somebody and just keep taking
 Right, and this, Art, she disappeared today. You see what I'm saying? Today she disappears. Robert Schwartz is murdered, and then this other guy, Seth Van Nune in Australia, is murdered, and then you've got this cellular biologist on the 23rd of November at the same time that within a week of Don Wiley, the man who's disappeared, and he's basically is beat up and he's in a coma in Florida. Something's very weird here, and I think that the listeners have got to realize something that when Walker makes the statement, it's amazing how quickly the pundits try and move in and discredit him. But when you take all of the evidence in stock, you've got to say something really of major proportion is up.
 
 [00:17:26] Art Bell:  
-Well, Walker, it seems to me would be in a position where he's facing treason charges, along with others. But certainly treason, which is punishable by death, definitely right.
+Well, Walker, it seems to me would be in a position where - he is in a position where he's facing treason charges, along with others. But certainly treason, which is punishable by death, definitely right.
 
 [00:17:42] Stephen Quayle:  
 Right.

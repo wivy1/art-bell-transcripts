@@ -1766,7 +1766,7 @@ Seriously, you know, you can take it, you know, a course online or something and
 Well, when I talked to Father Martin, he gave me some incredibly disturbing figures about the amount of possession, and he could only comment on his area in New York, but he gave me some very disturbing figures about the incredible increase in just his area. And you're saying you're able to verify that nationwide or even worldwide?
 
 [01:33:57] Kathleen A. Keating:  
-I think he said something like 800.
+I think he said something like 800 percent.
 
 [01:34:00] Art Bell:  
 Yeah, that's right.

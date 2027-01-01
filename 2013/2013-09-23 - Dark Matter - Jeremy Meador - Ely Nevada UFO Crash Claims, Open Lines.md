@@ -467,7 +467,7 @@ Well, at the same time, at around the same exact time, there were civilian witne
 Wow!
 
 [00:49:36] Jeremy Meador:  
-And these two objects are coming towards each other, and the next thing you know, this object, the western eastern object, flies over Salt Lake City. Well, Hill Air Force Base, they actually had a tower there, and they reported that they had seen this object, and they actually got planes in the air to chase after this object. I guess is what the Project Blue Book reports say.
+And these two objects are coming towards each other, and the next thing you know, this, the wester- eastern object, flies over Salt Lake City. Well, Hill Air Force Base, they actually had a tower there, and they reported that they had seen this object, and they actually got planes in the air to chase after this object. I guess is what the Project Blue Book reports say.
 
 [00:50:00] Art Bell:  
 Wow! This is really full of surprises, Jeremy.
@@ -1235,7 +1235,7 @@ Yeah, that's. They were saying that the, I don't know what you call it, the desc
 Okay. All right, so they didn't quite get it right.
 
 [01:49:14] Jeremy Meador:  
-Yeah. Well, something else I'd like to mention is civilians and Project Blue Book both say that there was B-36 bombers flying low over the crash sites, like Simblack, right after they happened. I guess the ones in the north sooner than the ones in the south. But I guess there were these B-36s flying around, circling the area. That's something else I found was pretty interesting.
+Yeah. Well, something else I'd like to mention is civilians and Project Blue Book both say that there was B-36 bombers flying low over the crash sites, like sim- like right after they happened, I guess. The ones in the north sooner than the ones in the south. But I guess there were these B-36s flying around, circling the area. That's something else I found was pretty interesting.
 
 [01:49:42] Art Bell:  
 All right, is there anything further to be seen up there? If somebody goes into the Ely area now and finds the site that you talked about,

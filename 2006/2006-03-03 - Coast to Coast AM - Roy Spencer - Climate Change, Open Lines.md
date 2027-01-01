@@ -1303,7 +1303,7 @@ Art, I need to tell you who my latest victim's going to be.
 And who now?
 
 [01:37:25] Caller 7 (Oscar):  
-I've also told Mr. George Noory that I'm going to possess Elvis Presley. He's alive and witness protection in the Midwest, Art.
+I've also told Mr. George Noory that I'm going to possess Elvis Presley. He's alive in witness protection in the Midwest, Art.
 
 [01:37:33] Art Bell:  
 Huh? Have you been taking anything for this?
