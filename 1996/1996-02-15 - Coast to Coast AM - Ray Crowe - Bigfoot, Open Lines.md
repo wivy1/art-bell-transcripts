@@ -453,7 +453,7 @@ We just have to look at the stories. We have one that just came in recently, and
 Flooded out.
 
 [00:38:26] Ray Crowe:  
-Landslides closed the roads east of Estacada, and this is where a couple had gone into an old mining tunnel, and they were just poking around, and here was one of these things inside the front entrance of it. This is just east of the town of Estacada in Oregon, and that was let me glance at my note here. That was January the 2nd. We want to go up there and check that one out real close. They reported also that there was a or a bed inside, made of sticks and moss and ferns. We'd like to check that out.
+Landslides closed the roads east of Estacada, and this is where a couple had gone into an old mining tunnel, and they were just poking around, and here was one of these things inside the front entrance of it. This is just east of the town of Estacada in Oregon, and that was let me glance at my note here. That was January the 2nd. We want to go up there and check that one out real close. They reported also that there was a nest or a bed inside, made of sticks and moss and ferns. We'd like to check that out.
 
 [00:39:06] Art Bell:  
 What do we know about the habitat of Bigfoot? Is it a nesting kind of thing? Do you believe, or lives in caves, or generally in the open, or what's the best guess?

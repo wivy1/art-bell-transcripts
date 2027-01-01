@@ -1202,10 +1202,16 @@ So there you are, sir.
 That's great. So I can see how that would work perfect for me. But what about when I apply it for like nuclear war and stuff like that? Like I don't want it to happen.
 
 [01:38:32] Art Bell:  
-In other words, what can you do to prevent what seems to be...
+In other words,
+
+[01:38:33] Caller 6 (Russell):  
+Right.
+
+[01:38:33] Art Bell:  
+what can you do to prevent what seems to be...
 
 [01:38:35] Caller 6 (Russell):  
-Is it easy because, like...
+Is it gonna be because, like...
 
 [01:38:36] Art Bell:  
 What seems to be the inevitable?
@@ -1493,7 +1499,7 @@ Yes, how are you doing, Art?
 Fine, sir.
 
 [01:55:32] Caller 13:  
-Elizabeth, I had a question as far as in Hebrews it talks about it's the point that to man once to die and then the judgment. As far as your beliefs in reincarnation, how you take that scripture?
+Elizabeth, I had a question as far as in Hebrews it talks about it's appointed to man once to die and then the judgment. As far as your beliefs in reincarnation, how you take that scripture?
 
 [01:55:46] Elizabeth Clare Prophet:  
 I take that scripture to mean that we are given once to live and we are given many times to live. And when we are called home, we go through the resurrection. You see, this goes along with canceling out the Council of Nicaea. You come to the place here; it is given man once to die. Well, we know that it is not given to man once to die, because we know the law of reincarnation.
@@ -1751,7 +1757,13 @@ So you were one, one day there?
 Ah, yes. But I mean, what we saw and we went out, and
 
 [02:11:15] Art Bell:  
-That's a lot to conclude on the basis of one day and not even staying for dinner.
+That's a lot to conclude
+
+[02:11:17] Caller 17:  
+Well, there wasn't a smiling-
+
+[02:11:18] Art Bell:  
+on the basis of not- of one day and not even staying for dinner.
 
 [02:11:21] Caller 17:  
 There wasn't a smiling face in there. It was very depressing. These people just there wasn't one person who looked happy. I'll tell you that.
@@ -2084,7 +2096,13 @@ Ah, the A-10.
 Uh-huh. Have you noticed how you know even our local channels here in the Medford area are dropping little insidious little hints that this guy has just up and flown the coop with the plane?
 
 [02:40:18] Art Bell:  
-Sure, broken arrow kind of deal.
+Sure.
+
+[02:40:19] Caller 24 (Charlie):  
+Yeah.
+
+[02:40:19] Art Bell:  
+Broken arrow kind of deal.
 
 [02:40:20] Caller 24 (Charlie):  
 Oh yeah, they're just dropping these insidious little hints and they're slowly brainwashing the general public. Now, when they find the plane, if it winds up being a crash or down airplane for whatever reason, they're going to still be saying he was trying to fly it to Outer Mongolia somewhere and trying to make him out to be some sort of a crook. And well, what if something did go wrong? You know what the heck? This is the way our media is going anymore.

@@ -819,7 +819,7 @@ Well, I think you should be scared. I it's very difficult for we're increasing i
 Is it your view that these dead zones are nearly all produced by pollution?
 
 [01:23:54] Orrin Pilkey:  
-I can't tell you. I can't answer that. I know some of them are, and certainly, it's some kind of pollution. Be it nutrient pollution, you know, too much nitrogen and phosphorus from sewage of some kind, or is it industrial pollution? You know, there are all kinds of pollution, and so I guess yes, it has to be some kind of pollution, and which means then that it could be stopped, not cheaply and not with ease and not with political ease, but it could be stopped. Whether we have the willpower to do that is another thing, and another problem like in the Mediterranean. There's so many countries involved. Who's gonna tell Morocco and Spain and Italy and so forth, all these countries to suddenly behave themselves? They have to work together on this.
+I can't tell you. I can't answer that. I know some of them are, and almost certainly it's some kind of pollution. Be it nutrient pollution, you know, too much nitrogen and phosphorus from sewage of some kind, or is it industrial pollution? You know, there are all kinds of pollution, and so I guess yes, it has to be some kind of pollution, and which means then that it could be stopped, not cheaply and not with ease and not with political ease, but it could be stopped. Whether we have the willpower to do that is another thing, and another problem like in the Mediterranean. There's so many countries involved. Who's gonna tell Morocco and Spain and Italy and so forth, all these countries to suddenly behave themselves? They have to work together on this.
 
 [01:24:47] Art Bell:  
 If the fate of the world is dependent on nations working together, and I could just let it trail off there, you know, average person listening to the program right now is bombarded by story after story after story about mathematical models predicting this and that. Should they pretty much just disregard what they're hearing, just not pay attention to the news anymore, or what?
@@ -1010,10 +1010,16 @@ She helped in several of the chapters. Her main thing was Yucca Mountain. She re
 Oh, I do.
 
 [01:52:11] Orrin Pilkey:  
-Edit, write and -
+Edit and write and -
 
 [01:52:12] Art Bell:  
-Okay. So you ended up calling it Useless Arithmetic. Do you really think that's accurate, or should have should it have been called perhaps useless sampling or useless? In other words, the arithmetic really is probably okay. It's the information that it's based on that's all screwed up. Yeah, I'm hearing you.
+Okay. So you ended up calling it Useless Arithmetic. Do you really think that's accurate, or should have should it have been called perhaps useless sampling or useless? In other words, the arithmetic really is probably okay. It's the information that it's based on that's all screwed up. If -
+
+[01:52:37] Orrin Pilkey:  
+Yeah, the -
+
+[01:52:38] Art Bell:  
+I'm hearing you.
 
 [01:52:38] Orrin Pilkey:  
 I think I was, you know, to be more accurate, I should call it mathematics. And but if you use the word mathematics in the title of a book, you've or you talk about. I've written a book on mathematical models. I could see when I talked with people about that that their eyelids drooped a lot, and you know they said, "Oh dear." And one person actually said, "This is true." One person actually told me, "Oh, that's too bad." And I thought, "Oh my God, you know, we've got to come up with a title that'll get people to read this." And there's no mathematics in the book except in the appendix, and we only did that reluctantly. So yeah, it's over. The title is overdone because modeling. Some modeling is very good. You know, qualitative modeling is great, and so we overdid it to overcome the drooping eyelids of the general public when it comes to and that's part of the reason that mathematical models are so powerful is because eyelids droop when you mention the word models. You know,

@@ -286,10 +286,10 @@ And that whole, whole situation going on there, and I think the world has a righ
 I would I would say the world, you know, I don't know. Look, I don't know that Richard Hoagland is right. I don't know that there are structures on the moon. I know there's the face on Mars structures, but I'm not sure all of this is right. I think the world should have a right to make up its own mind.
 
 [00:33:51] Caller 5 (Brian):  
-Well, you're right. At the same time, I believe that there should be something in writing that allows the world to have the information at hand. Meaning, if I was to ask you, you were saying that the world might become unraveled with this kind of knowledge. I just think. Oh, I do.
+Well, you're right. At the same time, I believe that there should be something in writing that allows the world to have the information at hand. Meaning, if I was to ask you, you were saying that the world might become unraveled with this kind of knowledge. I just think-
 
 [00:34:13] Art Bell:  
-Yeah.
+Oh, I do. Yeah.
 
 [00:34:15] Caller 5 (Brian):  
 Like if my parents were holding back information that I had, like a deadly cancer, and I didn't know, I'd be kind of upset. And I believe that the world that we live on is slowly move into the stages where that you know it is cancerous, and if it means getting this knowledge out and letting us speed up our space technology, letting us expand our you know our horizon throughout the galaxy.
@@ -2028,7 +2028,7 @@ In other words, you tune your Select-A-Tenna to a special part on the dial, and 
 Well, I turned the Holy Spirit on on the Bible. Put the Holy Spirit on the Bible, and it explains the Bible.
 
 [01:59:24] Art Bell:  
-Well, try what you might do is you put the Select-A-Tenna then down next to the Bible, and tune up above 1600 on the dial. That's where the new frequencies are. Or no, now now maybe you'd want to thank you, Leonard. Tune down below 550. Now that I think about it, that would be the older frequencies. And I suppose that the if God were broadcasting, I wonder what frequency he'd be on. Yes, well, I'll tell you, Leonard has a talent. He really does. To go from the Select-A-Tenna and its ability to pick up, for example, all the way from New York-that's pretty good, incidentally-in the Dakotas. To get that to the Bible is quite a reach, and Leonard is fully capable. That was pretty good, Leonard. First-time caller line. In a minute, push the button. Now you're on the air. Good morning.
+Well, try what you might do is you put the Select-A-Tenna then down next to the Bible, and tune up above 1600 on the dial. That's where the new frequencies are. Or no, now now maybe you'd want to thank you, Leonard. Tune down below 550. Now that I think about it, that would be the older frequencies. And I suppose that the if God were broadcasting, I wonder what frequency he'd be on. Yes, well, I'll tell you, Leonard has a talent. He really does. To go from the Select-A-Tenna and its ability to pick up, for example, all the way from New York-that's pretty good, incidentally-in the Dakotas. To get that to the Bible is quite a reach, and Leonard is fully capable. That was pretty good, Leonard. First-time caller line. Wait a minute, push the button. Now you're on the air. Good morning.
 
 [02:00:26] Caller 32 (Tiara):  
 Good morning. This is Tiara in California.

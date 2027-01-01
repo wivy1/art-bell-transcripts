@@ -63,12 +63,16 @@ Now you see, but you see a shadow being. You wouldn't think would lean on anythi
 You wouldn't think so.
 
 [00:19:55] Art Bell:  
-You also wouldn't think that it would open up the window.
+You wouldn't think it would have substance.
 
+[00:19:56] Caller 1 (Seamus):  
+You also wouldn't think that it would open up the window. However -
+
+[00:19:59] Art Bell:  
 Absolutely not.
 
 [00:20:00] Caller 1 (Seamus):  
-However, it did open up the window and then disappeared.
+it did open up the window and then disappeared.
 
 [00:20:06] Art Bell:  
 Well, I don't know what to say about that. It doesn't seem like shadow being behavior to me.
@@ -398,7 +402,7 @@ Yeah. And I've been able to copy the things that I'm seeing through this state o
 Sounds a lot like channeling.
 
 [00:32:59] Caller 6:  
-Yeah, I'm not sure what it is. I'm just trying to get some.
+Yeah, I'm not sure what it is. I'm just trying to get someone to help -
 
 [00:33:01] Art Bell:  
 Well, that's pretty much what it's called. I mean, when you're in contact with an entity and you are relaying information vocally or on paper, it's a kind of a channeled thing, I think.
@@ -653,10 +657,22 @@ Yes,
 My guess is that it seems like they cracked the DNA code a lot sooner.
 
 [00:42:12] Art Bell:  
-They certainly did. One quick question, because we're at the end of the time here. Would you want to be immortal?
+They certainly did. One quick -
+
+[00:42:14] Caller 10:  
+Yeah.
+
+[00:42:14] Art Bell:  
+question, because we're at the end of the time here. Would you want to be immortal?
 
 [00:42:19] Caller 10:  
-I think we're wired for it. And I think what they've done is, I think they've broken the electrical code to the DNA.
+I think we're wired for it.
+
+[00:42:21] Art Bell:  
+Ha. All right, I -
+
+[00:42:21] Caller 10:  
+And I think what they've done is, I think they've broken the electrical code to the DNA.
 
 [00:42:25] Art Bell:  
 All right. Thanks, and have a good night. We're going to take a break and be back with Aaron Donahue. This is a warning. Might want to get out of the way of this one.
@@ -1334,13 +1350,19 @@ I don't know. I didn't ask him if.
 I don't know. I'm just sitting here listening intently, and I mean, I can see that if you were doing this, then you would have worried Ed. You would have worried me. That's this is pretty dark stuff, and you know full well the average Christian reaction to the what I've been hearing here is you're dealing, communicating with remote viewing demons, and you know they will do the worst. They're the trickiest. They will lead you down the wrong path. That's what their demons are.
 
 [01:43:26] Aaron C. Donahue:  
-Yeah, that's what they. I'd like to liberate the demons from that that false impression,
+Yeah, that's what they -
+
+[01:43:27] Art Bell:  
+In the Christian world.
+
+[01:43:28] Aaron C. Donahue:  
+I'd like to liberate the demons from that that false impression,
 
 [01:43:31] Art Bell:  
 You'd like to liberate them from it.
 
 [01:43:32] Aaron C. Donahue:  
-It's because the angels have programmed
+Yes, because the angels have programmed people.
 
 [01:43:34] Art Bell:  
 Bad rap on them, huh?
@@ -1531,8 +1553,8 @@ And so, how far along is their plan? How well executed is their plan, heading us
 [02:00:26] Aaron C. Donahue:  
 I guarantee you that I'm not the only one promoting the idea right now, and it's done in various ways. We must do this, or we risk early extinction. We will eventually become extinct, the human being. But we need to provide an optimum future to lengthen the time before we become extinct, so we have a chance of solving our problem, and we're not going to solve it with technology because we're not smart enough to do this.
 
-[02:00:53] Art Bell:  
-By the way, let's for a second let's drop back. You did drop this contact thing on us that we will we cannot do this ourselves. We will require contact with
+[02:00:51] Art Bell:  
+Mm-hmm. By the way, let's for a second let's drop back. You did drop this contact thing on us that we will we cannot do this ourselves. We will require contact with
 
 [02:01:05] Aaron C. Donahue:  
 Lucifer. Lucifer, there's only one alien that visits the planet. There's another bombshell for everybody, and it's all relative to Lucifer.
@@ -1805,10 +1827,10 @@ Hi.
 I guess your previous caller didn't hear last night's show, did she?
 
 [02:16:15] Art Bell:  
-No, maybe not. Okay.
+Well, no, maybe not.
 
-[02:16:19] Caller 12:  
-Well, Aaron, I you have talked about the extinction of humanity, and Ed Dames talked about being harvested, I would like to know what you see as the purpose of the soul, and what happens to it after death, and also who or what is God.
+[02:16:18] Caller 12:  
+Okay. Well, Aaron, I - you have talked about the extinction of humanity, and Ed Dames talked about souls being harvested. I would like to know what you see as the purpose of the soul, and what happens to it after death, and also who or what is God.
 
 [02:16:48] Art Bell:  
 That's a lot. Purpose of the soul.
@@ -2348,7 +2370,7 @@ You're telling me both produce numerically significant results.
 You bet they do.
 
 [02:42:32] Art Bell:  
-Books, huh?
+Both books, huh?
 
 [02:42:33] Aaron C. Donahue:  
 We're all systems of information, and the intelligence that gave Aleister Crowley that particular book also had a system, a code that you could use to decipher it. And these things work on your subconscious mind when you read them, and the Bible is designed to distort your reality and distort who you think you are, and to prevent you from being successful in the future. Like I say, it's a Christian world that we live in.

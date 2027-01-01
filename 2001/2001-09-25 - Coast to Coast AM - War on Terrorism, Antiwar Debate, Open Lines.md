@@ -143,13 +143,13 @@ Right,
 But that doesn't bear on this present situation. I'm asking you what you would do about this.
 
 [00:13:42] Caller 1:  
-It does bear. I think.
+It does bear. I think that we should
 
 [00:13:43] Art Bell:  
-No, no, no, no.
+No, no, no, no, it doesn't.
 
 [00:13:44] Caller 1:  
-It worries about our past indiscretions rather than creating future.
+worry about our past indiscretions rather than creating future ones.
 
 [00:13:49] Art Bell:  
 Oh well, then you are saying that. All right. So in other words, your answer to why we should do nothing about this is because of our history and what we have done to others. I'll just let that position sort of hang in the air. Now you see, folks. Now you see why I want to have this series of mini debates. There is a lot of sentiment, like the sentiment you just heard, beginning to build out there, and it's doing a little more than bubbling over right now, but that's exactly what I was talking about. First-time caller line, you're on the air. Hello.
@@ -1180,7 +1180,13 @@ I believe I'm not sure if it was you or the news earlier that said that vans and
 I said that I repeated something CNN had on earlier. Yes, they are randomly searching vans and cars and trucks.
 
 [00:53:29] Caller 9 (Ashley):  
-Okay, I'm wondering just how long it's going to be going from that to let me see your papers. And I have heard here, I'm a college student. I've heard on campus there are actually people who want Muslims to wear badges. I would like to remind them that the Jewish concentration camps started with that six-pointed star.
+Okay, I'm wondering just how long it's going to be going from that to let me see your papers. And I have heard here, I'm a college student. I've heard on campus there are actually people who want Muslims to wear badges. I would like to remind them that
+
+[00:53:43] Art Bell:  
+Why not scarlet letters?
+
+[00:53:43] Caller 9 (Ashley):  
+the Jewish concentration camps started with that six-pointed star.
 
 [00:53:46] Art Bell:  
 Sure, why not, Scarlet Letters? All right, thank you, hon.
@@ -1432,7 +1438,7 @@ Pardon me, sir.
 We can't fit the whole world in the U.S. of A. And immigration is bound to get more restrictive now that what's happened has happened.
 
 [01:02:54] Caller 11 (Tony):  
-Okay, well, okay. So, what is the war going to gain? What is it going to gain? All right, let me just.
+Okay, well, okay. So, what is the war going to gain? What is it going to gain? All right, let me just- Give me a second. Give me a second.
 
 [01:03:00] Caller 10 (Brian):  
 Tony, I don't see anything good coming of it, but I see a whole lot. You know, we're in a Catch-22 because we're damned if we do and damned if we don't.

@@ -197,7 +197,13 @@ You think so, huh?
 It seems logical. I mean,
 
 [00:27:16] Art Bell:  
-Then who's okay? Then who's doing it?
+Then who's-
+
+[00:27:16] Caller 4 (Jesse):  
+Only cropped up.
+
+[00:27:17] Art Bell:  
+Okay, then who's doing it?
 
 [00:27:19] Caller 4 (Jesse):  
 Who, I don't know. However, I'm absolutely sure.
@@ -1187,16 +1193,16 @@ No, no, no, no. I'm asking, what are they saying officially? I mean, such an act
 Well, they basically are on record as stating, due to the potential threat for terrorism in the United States. That article, by the way, again is on `newsmax.com`.
 
 [01:50:04] Art Bell:  
-So they're actually saying that.
+So they're actually saying that is-
 
 [01:50:05] Stephen Quayle:  
 Yes, they're actually declaring that.
 
 [01:50:07] Art Bell:  
-Yeah, yeah,
+Ay yi yi.
 
 [01:50:09] Stephen Quayle:  
-Yeah. And that's another link. I think that would be really important.
+And that's another link. I think that would be really important.
 
 [01:50:11] Art Bell:  
 All right. So anyway, listen. You live in an apartment. So, what do you do? You get duct tape. You get large plastic to cover things with. You prepare one room, probably right.
@@ -1346,10 +1352,19 @@ Hello, Deborah. You're on the air with Steve Quayle.
 Thank you. Good morning, gentlemen. Thank you so much for having Mr. Quayle on. And I wanted to ask if you had some additional provisions you'd like to list for us. I am going to get your book, but I can't get through right now to your answering service.
 
 [02:10:08] Art Bell:  
-Oh, it's busy. Probably jammed up.
+Oh, it's busy?
+
+[02:10:09] Stephen Quayle:  
+Probably jammed up.
 
 [02:10:10] Caller 9 (Deborah):  
-Terribly. I've been trying for 30 minutes.
+Oh, terribly.
+
+[02:10:11] Art Bell:  
+Oh, okay.
+
+[02:10:11] Caller 9 (Deborah):  
+I've been trying for 30 minutes.
 
 [02:10:12] Art Bell:  
 I see. All right.
@@ -1448,7 +1463,7 @@ Yeah, but Steve, how else do they react? I mean, to be fair, how else do they re
 Well, I don't mind the restriction of some freedoms, Art, but let's take the issue, okay, of all of the people that are in this country illegally, and I'm talking now pretty much.
 
 [02:16:14] Art Bell:  
-Yeah, I know. There's a lot. I know there's a lot of them. But again, yeah, let's talk about. I want to hit you with that question. I want an answer to it. In other words, if you were in charge right now and you were trying to protect the American people, Steve, what the hell else would you do? You'd begin ordering security at airports, you'd begin checking people's IDs. You would begin doing. You'd have to begin doing those kinds of things that we probably should have been doing for some time. And that's
+Yeah, I know. There's a lot. I know there's a lot of them. But again, yeah, let's talk about. I want to hit you with that question. I want an answer to it. In other words, if you were in charge right now and you were trying to protect the American people, Steve, what the hell else would you do? You'd begin ordering security at airports, you'd begin checking people's IDs. You would begin doing. You'd have to begin doing those kinds of things that we probably should have been doing for some time. And that's it.
 
 [02:16:40] Stephen Quayle:  
 That's a point that I'm trying to make. Okay, the point is under the Janet Reno attorney generalship, Art, all the things that- And by the way, I don't disagree with what the FBI is doing. I believe they're doing a great job in what they're doing. But what I'm saying is they have to be given the freedom to go beyond that. For instance, just the incident of 14 Syrian pilots in Dallas may not sound like a big deal to most people, but the people who have the flight schools notified the FBI and said something's up here.
@@ -1724,7 +1739,7 @@ All right.
 So what's interesting, and this is kind of well where we're going to get to. You know, I really think that when the president says we're going to go after all nations that are harboring, they're either on our side or not on our side. It'll be interesting to see how that's implemented, especially when it appears that most of the Middle East is turning against us,
 
 [02:34:33] Art Bell:  
-It's certainly the right tact. I mean, the president has said the right things.
+Mm-hmm. It's certainly the right tack. I mean, the president has said the right things.
 
 [02:34:37] Stephen Quayle:  
 Yes, he has.
@@ -1772,10 +1787,16 @@ Okay. My question is with the upcoming holidays for the United States and around
 Yeah.
 
 [02:37:20] Caller 17:  
-Such as, I mean,
+Such as,
+
+[02:37:20] Art Bell:  
+Yeah.
+
+[02:37:21] Caller 17:  
+I mean, especially-
 
 [02:37:21] Art Bell:  
-Ramadan is coming up around the corner, you know, and then of course our holidays are just around the corner. So.
+I mean, Ramadan is coming up around the corner, you know, and then of course our holidays are just around the corner. So.
 
 [02:37:28] Caller 17:  
 Well, we've well, we've got what is it? Halloween, and I think they even look at children as targets.
@@ -1982,7 +2003,13 @@ Well, you know, one of the things that scares the intelligence community out of 
 That's the subject for a whole-
 
 [02:45:07] Stephen Quayle:  
-Right, that's a whole- It's a whole other show. Not related, but what I can say is this: is that right now we've got more problems to worry about than that. That's down the road. This is now.
+Right, that's a whole-
+
+[02:45:08] Art Bell:  
+It's a whole other show.
+
+[02:45:08] Stephen Quayle:  
+That's kind of not related, but what I can say is this: is that right now we've got more problems to worry about than that. That's down the road. This is now.
 
 [02:45:17] Art Bell:  
 Yeah, this is now. All right. Breathe No Evil is the book. It's 20 bucks. You can only get it by calling 1-800-424-7870. That's 1-800-424-7870. Be persistent. You will eventually get through. Any final words for everybody?

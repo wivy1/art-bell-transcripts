@@ -775,7 +775,13 @@ All right. Well, how unambiguously can you show us that that really is true?
 Oh, I can show you the pictures of the submarines. I can give you a file of approximately 120 pages of information on the submarines.
 
 [01:01:45] Art Bell:  
-Okay, the submarines exist. That part I believe. The nuclear-tipped missiles, I'm not as sure.
+Okay, the submarines exist. That part I believe.
+
+[01:01:48] Howard Bloom:  
+Right.
+
+[01:01:48] Art Bell:  
+The nuclear-tipped missiles, I'm not as sure.
 
 [01:01:50] Howard Bloom:  
 Oh, that's easy. The nuclear tipped.
@@ -979,7 +985,7 @@ Well, Howard, I said this in the first hour. It looks very much as though the mi
 Absolutely, and that's what they're working for. The more chaos, the better, because who wins in chaos? People who have practiced violence. And what do you know from every document that's ever been dug out of the Afghani safe houses that we used to bomb, where we used to find manuals? In fact, what do you know from the manuals that are printed by Islamic militant groups on the web that the practice for war has been going on for at least eight to nine years, and those who practice war intend to make it very often. And when they make it, they make it far better than those who are not practiced. One thing that Julius Caesar knew is never go into battle with unseasoned troops. Do not go into battle with men who haven't actually been making war over the course of the last two years. Now, who is in a continuous low-level warfare with the West? It's the militants of Islam. They keep themselves fresh every day with new, to use the word that's used in the Islamic press, operations.
 
 [01:22:20] Art Bell:  
-Yes, no, it's true. But
+Yes, no, it's true. But we do it-
 
 [01:22:23] Howard Bloom:  
 They do it in Kashmir. They do it in Chechnya. They do it in the Philippines. They do it in Indonesia. They do it in Malaysia, and we don't chronicle these things. They even do it in southern Thailand.
@@ -1167,7 +1173,7 @@ Do you think we're working on that now? Do you think we're working on taming or 
 I don't think we're using. I don't think we're doing it to the extent we should be. Two years ago, the military published a position paper, which just simply means a think piece on taking the weather and taming it,
 
 [01:45:17] Art Bell:  
-Owning the weather.
+Owning the weather, actually.
 
 [01:45:18] Howard Bloom:  
 Yeah, owning the weather.
@@ -2094,10 +2100,16 @@ Okay.
 Hi, Chris.
 
 [02:49:40] Caller 24 (Chris):  
-Three points. I wanted to point out that you know years ago they developed methane gas converters. They have one down here in Sweetwater, Texas, where they take the defecation from animals and they compress it into gas conversion. And a friend of mine was at Johns Hopkins University and developed a methane gas converter for a family of four to sustain itself with gas. Although it would be a substantial little time bomb under every house, but it seems that a methane gas converter could greatly reduce use of gas. The other point was hydrogen being used as it is today in the submarines that we currently use desalinators to develop oxygen inside the submarines? They also excrete that the hydrogen out into the water. Why couldn't we get something smaller like that desalinator and install it in a car and utilize the greatest resource we have in this world, which is water? Put water in a tank and have the hydrogen and oxygen separated out and burn the car on hydrogen. Although you would still need oil to lubricate the engine and the-
+Three points. I wanted to point out that you know years ago they developed methane gas converters. They have one down here in Sweetwater, Texas, where they take the defecation from animals and they compress it into gas conversion. And a friend of mine was at Johns Hopkins University and developed a methane gas converter for a family of four to sustain itself with gas. Although it would be a substantial little time bomb under every house, but it seems that a methane gas converter could greatly reduce use of gas. The other point was hydrogen being used as it is today in the submarines that we currently use desalinators to develop oxygen inside the submarines? They also excrete that the hydrogen out into the water. Why couldn't we get something smaller like that desalinator and install it in a car and utilize the greatest resource we have in this world, which is water? Put water in a tank and have the hydrogen and oxygen separated out and burn the car on hydrogen. Although you would still need oil to lubricate the engine and the- excuse-
 
 [02:50:55] Howard Bloom:  
-And you'd still need a power source. What would you use as your power source for the separation of hydrogen and the oxygen?
+And you'd still need a power source. What would you use as your power source
+
+[02:50:58] Art Bell:  
+Yeah. That's right, but-
+
+[02:50:59] Howard Bloom:  
+for the separation of hydrogen and the oxygen?
 
 [02:51:01] Art Bell:  
 Let's go back to methane, though. Methane certainly is a powerful energy source, pretty much unexplored, isn't it?

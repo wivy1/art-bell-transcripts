@@ -608,7 +608,13 @@ Yeah.
 The more boogeyman, the better. The more people watch your newscasts and read your papers and whatnot.
 
 [01:11:53] Art Bell:  
-It's true. So your prediction then?
+It's true. So-
+
+[01:11:55] Caller 8:  
+But-
+
+[01:11:55] Art Bell:  
+Your- so, so your prediction then?
 
 [01:11:58] Caller 8:  
 Well, first, just accept my deepest thanks for a decade and a half keeping me entertained, Art.
@@ -1672,13 +1678,13 @@ Thank you very much for calling and take care. Yeah, there's a lot of controvers
 First-time callers, area code 775-727-1222.
 
 [02:16:53] Art Bell:  
-Yeah, that's okay. I bleeped that out.
+Yeah, that's okay. I bleeped that out. That's
 
 [02:16:55] Caller 26 (Karen):  
 Thank you.
 
 [02:16:56] Art Bell:  
-The only thing we don't allow,
+the only thing we don't allow,
 
 [02:16:57] Caller 26 (Karen):  
 I know.

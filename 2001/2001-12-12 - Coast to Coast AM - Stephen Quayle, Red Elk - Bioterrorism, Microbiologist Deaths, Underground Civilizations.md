@@ -1019,7 +1019,13 @@ Right?
 That lead into this world, roughly 26, 27 miles.
 
 [01:07:00] Art Bell:  
-That's an average 26, 27 miles, and as close as 3 miles. Oh, that's really interesting. And what is this world like?
+That's an average 26, 27 miles,
+
+[01:07:02] Red Elk:  
+Yes.
+
+[01:07:02] Art Bell:  
+And as close as 3 miles. Oh, that's really interesting. And what is this world like?
 
 [01:07:10] Red Elk:  
 Well, the world looked. It has caps, ice caps, as we do.
@@ -1112,10 +1118,10 @@ But they made an alliance, and the lizards and the smaller group that came with 
 You said lizards.
 
 [01:11:22] Red Elk:  
-Yeah, the yeah, the Draconian race.
+Yeah, the yeah, the Draconian race, yes.
 
 [01:11:26] Art Bell:  
-Yes. Alien race.
+Alien race?
 
 [01:11:27] Red Elk:  
 Yes.
@@ -1187,13 +1193,19 @@ Well, I well, I mean, they had great need. You're suggesting.
 Oh yes, yes, that would be a good way of putting it, and they still do.
 
 [01:14:43] Art Bell:  
-Great need. All right, so either slaves, food, or sex slaves.
+Great need. All right, so either slaves, uh, uh-
+
+[01:14:48] Red Elk:  
+Food.
+
+[01:14:49] Art Bell:  
+Foo- food, or sex slaves.
 
 [01:14:52] Red Elk:  
 Yes. But like I say, there were great needs, far greater needs than our so-called gods here, who were very good.
 
 [01:15:06] Art Bell:  
-Now you claim, don't you, that our military, understands the nature, at least some of the nature, of these lower worlds and of the lizards?
+Now you claim, don't you, that our military, our military understands the nature, at least some of the nature, of these lower worlds and of the lizards?
 
 [01:15:18] Red Elk:  
 Sir, our military, some units of it, work side by side with these people, not only below, but here, up here, not just two, three miles or a quarter mile.
@@ -1697,10 +1709,10 @@ Whoa, a time? Did you say time?
 Yeah, it's very, very tiny. Two people can get in it. Maybe three if there's no fat people there.
 
 [02:02:36] Art Bell:  
-And
+Well-
 
 [02:02:36] Red Elk:  
-Maybe it's so tiny, it's unbelievable.
+And, uh, maybe. It's, it's so tiny, it's unbelievable.
 
 [02:02:40] Art Bell:  
 Wait, wait, wait, wait, wait! This small cave. You said a time cave. What does that mean, please?
@@ -2048,13 +2060,13 @@ Another story entirely. Just enjoy it, but when you and believe me, you might ju
 Does it require an absolute belief that eventually you can do it?
 
 [02:12:22] Red Elk:  
-No,
-
-[02:12:22] Art Bell:  
 No.
 
+[02:12:22] Art Bell:  
+No?
+
 [02:12:23] Red Elk:  
-This it just requires an absolute belief in enjoying yourself as you're leaping into the air.
+It just, it just requires an absolute belief in enjoying yourself as you're leaping into the air.
 
 [02:12:29] Art Bell:  
 Well, I admit I've never tried it with that psychology. Never, never. It was always a very ardent attempt to fly. So I wanted it very badly.
@@ -2696,13 +2708,19 @@ Yes, and I tell you, this is a big problem. A lot of people come to me scared be
 You believe witchcraft is absolutely real?
 
 [02:36:39] Red Elk:  
-Oh sure, sure. Hey, remember, part of my training was eight and a half years in the dark. God, the Creator, pulled away from me, and He said, "You must learn the enemy." Do I believe it? You bet I believe it because you've seen it.
+Oh sure, sure. Hey, remember, part of my training was eight and a half years in the dark. God, the Creator, pulled away from me, and He said, "You must learn the enemy."
 
-[02:36:56] Art Bell:  
-You've seen it. You've done it.
+[02:36:51] Art Bell:  
+Mm-hmm.
+
+[02:36:52] Red Elk:  
+Do I believe it? You bet I believe it.
+
+[02:36:54] Art Bell:  
+Because you've seen it. You've seen it. You've done it.
 
 [02:36:57] Red Elk:  
-Part of it.
+I've been part of it.
 
 [02:36:59] Art Bell:  
 How does one become part of it and then get away from it? I always thought of it, you know.

@@ -623,7 +623,7 @@ And I have a question for you, sir. Seems like oh God, I don't know how long the
 All right. Well, yeah, that's one question, and again, the other is there. They are about equally divided when they've got common cause, and they're not coming together for that. So I think the answer to the question would be not in our lifetimes.
 
 [00:57:15] Andrew Killgore:  
-I think I agree with you, Art. As the caller said, they are a sort of a uniquely malevolent kind of star. It's a they're divided among all these countries out there. Neither kind, not a single one of those countries with any considerable Kurdish population is going to agree to an independent Kurdistan because that would mean they lose part of their country. No, it's and they are divided and rivalries of other rivalries get get for example Arab-Iranian rivalry is involved in this very situation that's happening in northern Iraq now. No, it's a sad show for them. And the Kurds are very attractive people, tough mountain people. I used to know a lot of them when I was in Baghdad. I like them, and of course, hundreds of thousands of Kurds live in Baghdad.
+I think I agree with you, Art. As the caller said, they are a sort of a uniquely malevolent kind of star. It's a they're divided among all these countries out there. Neither coun- not a single one of those countries with any considerable Kurdish population is going to agree to an independent Kurdistan because that would mean they lose part of their country. No, it's and they are divided and rivalries of other rivalries get get for example Arab-Iranian rivalry is involved in this very situation that's happening in northern Iraq now. No, it's a sad show for them. And the Kurds are very attractive people, tough mountain people. I used to know a lot of them when I was in Baghdad. I like them, and of course, hundreds of thousands of Kurds live in Baghdad.
 
 [00:58:10] Art Bell:  
 Well, I would say that the Syrians will have had the Golan Heights back for years and years, if not generations, before the Kurds get their homeland.
@@ -983,7 +983,13 @@ Yeah.
 We can't. So if we're going to proceed, it's going to be, I guess, with John Major and the British, and that's about it.
 
 [01:16:47] Caller 6:  
-And that's probably not going to be sufficient for that part of the world, because that part of the world is just going to become angrier and angrier, and he's going to start collecting allies, and pretty soon we're going to have our hands totally full. If we're not real careful.
+And that's probably not going to be sufficient for that part of the world, because that part of the world is just going to become angrier and angrier, and he's going to start collecting allies, and pretty soon we're going to have our hands totally full.
+
+[01:17:01] Art Bell:  
+Uh-huh.
+
+[01:17:01] Caller 6:  
+If we're not real careful.
 
 [01:17:03] Art Bell:  
 Uh-huh.
@@ -1073,13 +1079,19 @@ Well, very popular, very entertaining. You know, I tell you what, you kind of ca
 That's right. They come up there, and for that reason, when you asked the question, I thought it worthwhile to mention WTIX. These are not negotiations that are completed, but the moment they heard about it, they said, "Oh yeah, you know, we'll consider this." So, so that's where we are. And if you could make a call on our behalf to WTIX, we'd be very appreciative.
 
 [01:31:09] Caller 7:  
-Oh look, Art, I certainly will. I mean, it's not just for my benefit, but a whole lot of people. I mean, you're the best thing ever happened to nighttime radio. And the general manager at WTIX, Robert Namer, is an easy person to talk to. And cool, I'm certainly going to get on that right away in the morning.
+Oh look, Art, I certainly will. I mean, it's not just for my benefit, but a whole lot of people. I mean, you're the best thing ever happened to nighttime radio. And the general manager at WTIX, Robert Namer, is an easy person to talk to. And
+
+[01:31:23] Art Bell:  
+Cool.
+
+[01:31:24] Caller 7:  
+I'm certainly going to get on that right away in the morning.
 
 [01:31:26] Art Bell:  
 Cool. Well, they're a 5,000-watter on 690.
 
 [01:31:29] Caller 7:  
-Six at night and at 10,000 during the day. That's correct.
+Six ninety at night and at 10,000 during the day. That's correct.
 
 [01:31:32] Art Bell:  
 So that would do a wonderful job and cover the area we want to cover just fine. And if he's a nice guy, then give him a nice call and do what you can.
@@ -1373,13 +1385,25 @@ Un- un- unimpeded by our action.
 Well, we can ratchet the action up. In other words, we can show him that we're serious, and then we can slowly ratchet it up, and then eventually he'll get the message. In other words, if we did it all at one time, then there'd be people criticizing us for just you know butchering a lot of troops and innocent people. But this way, we can knock out his installations first. If that doesn't do it, we can ratchet the action up. We don't have to do it in a week. Okay,
 
 [01:49:07] Art Bell:  
-Let me put you then in that position. I you know it's an interesting scenario you're laying out. If you are the president, and you do what the president has done to date, the two attacks, and Saddam responds by actively going after every aircraft that he can that goes over, shooting at him with whatever he's got left. What is your next move?
+Let me put you then in that position. I you know it's an interesting scenario you're laying out. If you are the president, and you do what the president has done to date, the two attacks, and Saddam responds by actively going after every aircraft that he can that goes over, shooting at him with whatever he's got left.
+
+[01:49:29] Caller 12:  
+Mm-hmm.
+
+[01:49:29] Art Bell:  
+What is your next move?
 
 [01:49:30] Caller 12:  
-Well, first of all, we we could we saw in the last Persian Gulf War in the last Desert Storm that they weren't very effective at shooting our aircraft down, and I don't think we have to send aircraft over his gunneries in order to act like a bunch of ducks and decoys. I mean, we can simply sit offshore and we can bomb the hell out of him with B-52s and with Tomahawk missiles off the Navy ships until the year 2000 if we have to. I mean, we're in a perfect position to just start to wait him out, hurt him a little bit more each day or each week till he finally gets the message and gets tired of it and retracts his troops and stops the aggression.
+Well, first of all, we we could we saw in the last Persian Gulf War in the last Desert Storm that they weren't very effective at shooting our aircraft down, and I don't think we have to send aircraft over his gunneries in order to act like a bunch of ducks and decoys. I mean, we can simply sit offshore and we can bomb the hell out of him with B-52s and with Tomahawk missiles, missiles off the Navy ships until, until the year 2000 if we have to. I mean, we're in a perfect position to just sort of wait him out, hurt him a little bit more each day or each week till he finally gets the message and gets tired of it and retracts his troops and stops the aggression.
 
 [01:50:13] Art Bell:  
-Let me tell you what I would do if I were Saddam. Okay. Okay. I would. I would begin to commission a lot of terrorism. I would begin to put into the hands of those who would use them in a dastardly way, missiles that could shoot down airplanes. I'd begin to send human bombs all over the place. I might attack Israel with some scuds. I'd generally stir things up and escalate things until you, Mr. President, would have to end up sending another half million troops back into that same theater again, or I'd bring down airplanes. I'd do all kinds of awful things.
+Let me tell you what I would do if I were Saddam.
+
+[01:50:16] Caller 12:  
+Okay.
+
+[01:50:17] Art Bell:  
+Okay. I would. I would begin to commission a lot of terrorism. I would begin to put into the hands of those who would use them in a dastardly way, missiles that could shoot down airplanes. I'd begin to send human bombs all over the place. I might attack Israel with some scuds. I'd generally stir things up and escalate things until you, Mr. President, would have to end up sending another half million troops back into that same theater again, or I'd bring down airplanes. I'd do all kinds of awful things.
 
 [01:50:55] Caller 12:  
 Well, terrorism is something that we always risk any time we go after an aggressor.
