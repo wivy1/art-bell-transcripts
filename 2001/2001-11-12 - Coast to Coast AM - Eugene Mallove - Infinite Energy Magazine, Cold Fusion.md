@@ -1186,7 +1186,7 @@ Did he convince Einstein?
 [01:55:16] Eugene Mallove:  
 Well, Albert Einstein actually measured this temperature difference, very small temperature difference over between an air suspended thermometer, an accurate one, and one that was over what we call a Faraday cage or a steel box, and Einstein's assistant Leopold Infeld, as the story unfolds, this is absolutely did happen. This is not a myth. Leopold Infeld said, you know, we can explain this away, just like later on, almost 50 years later, the physicist explained away, quote unquote, cold fusion, that thermal anomaly. So we reported that in issue 37 of Infinite Energy. It's an amazing story. The Correas pointed out how they reproduced that experiment and found out indeed Wilhelm Reich, who was famous for orgone energy, so-called orgone energy.
 
-It's actually more complex than his original conception. How he was marginalized, or that is Wilhelm Reich, and he died in 1957 in federal penitentiary, abused by the federal government. In my opinion, he was doing research. He was not particularly violating anyone's laws. He was not selling cancer cures, but they made it out to that, and as a result, we've lost six decades, you might say, of research.
+It's actually more complex than his original conception. How he was marginalized, or that is Wilhelm Reich, and he died in 1957 in federal penitentiary, abused by the federal government, in my opinion. He was doing research. He was not particularly violating anyone's laws. He was not selling cancer cures, but they made it out to that, and as a result, we've lost six decades, you might say, of research.
 
 [01:56:45] George Noory:  
 In the waning moments that we have right now, tell me about the video, people, if they're interested in that.

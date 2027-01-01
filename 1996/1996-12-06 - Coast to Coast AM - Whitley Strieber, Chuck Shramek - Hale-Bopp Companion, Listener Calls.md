@@ -227,7 +227,7 @@ Yeah, quite cheerfully. "Oh, yes, we're aware of that, and we're looking into it
 Uh-huh.
 
 [00:09:11] Whitley Strieber:  
-I guess you could say, at a pinch, that the man was simply saying they were aware of the story. But I don't think so. The way the conversation ran, it was clear that they were aware of the object, no matter what they may say in retrospect. At the time I first talked to them, they were aware of the object. In my opinion, that's what I was being told.
+I guess you could say, at a pinch, that the man was simply saying they were aware of the story. But I don't think so. The way the conversation ran, it was clear that they were aware of the object, no matter what they may say in retrospect. At the time I first talked to them, they were aware of the object, in my opinion. That's what I was being told.
 
 [00:09:32] Chuck Shramek:  
 It's interesting to see the backtracking done, and of course I read your comments, Whitley, on the Japanese observatory.
