@@ -2693,7 +2693,7 @@ So I'm definitely aware of the specifics.
 Yes.
 
 [01:41:50] Caller 28:  
-You know, and I'm definitely aware that I probably opened up some energies that I shouldn't have. But you know, you had the priestess from the Church of Satan on earlier in the week, and she said something that really struck me. That was kind of related, and it was that you know that kind of thing will drive you to the brink of madness. And I can definitely say, in the last two years, despite the fact that I haven't really buckled down and said, "Okay, you can have my soul," and you know we're going to do this, it's definitely changed me as a person.
+You know, and I'm definitely aware that I probably opened up some energies that I shouldn't have. But you know, you had the priestess from the Church of Satan on earlier in the week, and she said something that really struck me. That was kind of related, and it was that you know that kind of thing will drive you to the brink of madness. And I can definitely say, in the last two years, despite the fact that I haven't really buckled down and said, "Okay, you can have my soul, and you know we're going to do this," it's definitely changed me as a person.
 
 [01:42:25] Art Bell:  
 Well, you're obviously teetering, right? Sounds like you're very close.

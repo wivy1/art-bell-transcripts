@@ -1274,7 +1274,7 @@ Oh, definitely. I mean, I have been able to be in the company of some of the gre
 Well, how did your belief in ufology get you next to these guys?
 
 [00:51:01] David B. Sereda:  
-Well, I kind of keep it secret. I mean, in fact, even today in the hallway, I bumped into a UCLA physicist, Jim Roseborough, who's a professor of physics at UCLA, and he said I don't believe in UFOs. In fact, technically, they're not even allowed to believe in UFOs because they just get laughed at.
+Well, I kind of keep it secret. I mean, in fact, even today in the hallway, I bumped into a UCLA physicist, Jim Roseborough, who's a professor of physics at UCLA, and he said, "I don't believe in UFOs." In fact, technically, they're not even allowed to believe in UFOs because they just get laughed at.
 
 [00:51:18] Art Bell:  
 Oh yes.
