@@ -791,7 +791,7 @@ All right, what-
 That we see in court.
 
 [00:57:38] Art Bell:  
-When you lay out your case that not only is there evidence of contact, but that that contact is threatening, how do you endeavor to establish that?
+When they- when you lay out your clai- your case that not only is there evidence of contact, but that that contact is threatening, how do you endeavor to establish that?
 
 [00:57:50] Peter Gersten:  
 Well, in two forms it takes the threatening aspect. The first, and it's interesting because in this type of lawsuit under Article IV, Section 4 of the Constitution, there's only been one interpretation, one prior case, and that was where Arizona sued the United States under Article IV, Section 4, and they wanted to be protected against the illegal aliens that were coming in from Mexico. Isn't that synchronistic? And the court, in looking over that section of the Constitution, said basically it applied only in cases of an armed hostility.
@@ -1883,7 +1883,7 @@ Yeah, it's interesting. One flaw I noticed in that report: it said the F-15s wer
 48,000 feet.
 
 [01:50:56] Peter Davenport:  
-48,000 feet. But then it went on to say that weather was obscuring their view of these objects.
+48,000 feet. But then it went on to say that weather was obscuring their view of these objects. Weather can-
 
 [01:51:04] Art Bell:  
 The weather should not have been that high.

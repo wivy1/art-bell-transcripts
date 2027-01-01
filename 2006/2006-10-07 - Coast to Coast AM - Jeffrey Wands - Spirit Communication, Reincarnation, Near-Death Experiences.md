@@ -278,7 +278,7 @@ Ah, yes, I have.
 Well, then I wouldn't kiss you either.
 
 [00:28:43] Caller 5 (Tim):  
-Well, that's okay. I'm not interested. But also the dinuguan, dinuguan. I sent you a fast blast earlier and an email about dinuguan. That's the pork blood soup.
+Well, that's okay. I'm not interested. But also the dinuguan, dinuguan. I sent you a fast blast earlier and an email about dinuguan. That's the pork blood soup. Now that is delicious.
 
 [00:28:54] Art Bell:  
 Yeah, I did try that. Now I had no idea what I was eating until just the other day when she said, "Oh, you didn't know you tried that."
@@ -290,10 +290,10 @@ But fantastic, isn't it?
 I do recall saying, you know, that's pretty good. And of course, I didn't know what I was eating, so -
 
 [00:29:12] Caller 5 (Tim):  
-Oh, and she can make you adobo and all that stuff.
+Oh, and then she can make you adobo and all that stuff, but I'll tell you what -
 
 [00:29:14] Art Bell:  
-But oh, a lot of the food over here. And you know, I want to be careful here. A lot of the food here is absolutely wonderful. A lot of Filipino food is simply wonderful.
+Oh, look, a lot of the food over here. And you know, I want to be careful here. A lot of the food here is absolutely wonderful. A lot of Filipino food is simply wonderful.
 
 [00:29:22] Caller 5 (Tim):  
 Absolutely, I've been around it nine years. Again, I'm divorced, but you know, I'm still very close to my ex and the kids and the family. And I can tell you, you're in a beautiful place in a beautiful part of the world. And you were missed while you were gone. I'm so glad to have you back, and I'm so glad I got a chance to say hello.
@@ -1122,7 +1122,7 @@ Indeed. A couple, a few weeks ago, I did a very, I thought, very important progr
 Well, in my experiences, I have one therapist that I work with. It's all kids' suicides. I would say to you that a good 94% of those suicides that I deal with are people that are actually you know do have mental illness that are taken into a place where they just lose it, and then you come across those 6% that are the ones that do it out of spite or they do it out of anger at that particular time. But you know, a lot of people ask me like, "Do you still get to heaven if you kill oneself?" Yes, you still get across. And I found it to be the ones that have gone through the I would say you know the mental trauma where it's a mental condition or it's you know schizophrenia or manic depression or you know it could be a medication that triggered it. They seem to come through much stronger than the other 6% that are kind of still caught up in that anger.
 
 [01:45:18] Art Bell:  
-Do you think that you need to be mentally abnormally normal to take your own life, or do you think that there can be rational decisions made to take your own life? And if so, what's the result of that?
+Do you think that you need to be mentally "Abby Normal" to take your own life, or do you think that there can be rational decisions made to take your own life? And if so, what's the result of that?
 
 [01:45:32] Jeffrey Wands:  
 Well, I'll give you a perfect example. I've had a couple of people that have come to me that have had family members that you know went from ALS.
@@ -1615,7 +1615,7 @@ You're in New York. That's right. I'm in Manila. In Manila, it's about what 4:41
 Okay. Just a little ditty before I ask the question. When I was 15, I'm 37 years old right now. When I was 15, I went to visit my father in New York, and he took me to the World Trade Centers, and we did go to the observation deck. But when I was standing in front of it, looking up at it, and going, "Wow, this thing is really, really tall," he was telling me about some sway factor of buildings that it has because of wind and earthquakes and whatnot, and I thought to myself at that moment, "Wow, imagine if this thing tipped over and it crashed in on New York." And it's for me, it's just a coincidence that I would think something like that at the time, but I did think it, and I'll always remember thinking it. And it was a beautiful sight looking from the observation deck and just looking out across New York. My question for you, Jeff, is: Do you think that thought itself is manifested as a perceivable frequency or vibration, like throwing a stone in a lake, which can be used by everyone to predict the future, depending on their level of knowingness? And my second question is for you both.
 
 [02:23:23] Art Bell:  
-Oh, that's a big one.
+Oh, that's a big one. Jeff?
 
 [02:23:24] Caller 18:  
 Oh, sorry, sorry, I didn't know that would be too much for you. Go ahead.

@@ -805,7 +805,7 @@ Yeah, let's give that out by the way, since we're in such a highly active period
 It's area code 702-798-1700, and we also have a website, `www.nidsci.org`. And we take calls in from all over the country, and we've logged and investigated probably close to 1,000 cases in the last fourteen months. Fifteen months. So-
 
 [00:56:08] Art Bell:  
-1,000 cases?
+Thousand- 1,000 cases?
 
 [00:56:09] Colm A. Kelleher:  
 Close to 1,000, and we've got a lot more calls than that. But somewhere between 750 and 1,000 cases, yeah, we've actually gone after, beat the bushes for eyewitnesses, and then we've cataloged the cases and we've put them onto a gigantic map of the United States to see if there's any patterns.
@@ -1614,7 +1614,13 @@ All right.
 Thank you, sir.
 
 [02:23:58] Art Bell:  
-Yes, sir. Take care. East of the Rockies. You're on the air. Good morning. Hello. Going once. Yes, hello.
+Yes, sir. Take care. East of the Rockies. You're on the air. Good morning. Hello. Going once.
+
+[02:24:05] Caller 4 (Chris):  
+Hello?
+
+[02:24:06] Art Bell:  
+Yes, hello.
 
 [02:24:07] Caller 4 (Chris):  
 Hello.

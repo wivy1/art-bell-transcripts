@@ -1083,13 +1083,13 @@ He had a tattoo of the four horsemen of the Book of Revelations under his jacket
 Huh.
 
 [01:10:53] Benjamin Baruch:  
-Those are the four judgments ready to come forth. Suddenly, fear came on that crowd, Art. All those snarky faces.
+Those are the four judgments ready to come forth. Suddenly, fear came on that crowd, Art. All those smirky faces...
 
 [01:11:00] Art Bell:  
-Yeah, I got serious.
+Yeah, got serious, I'm sure.
 
 [01:11:01] Benjamin Baruch:  
-Rather long, and from the back of the auditorium, some young man stood up, started waving his hand, and said, "I'm a Navy SEAL. I've been in the military eight years." He broke down, weeping, as he shouted, "And everything this man said is true."
+Got rather long, and from the back of the auditorium, some young man stood up, started waving his hand, and said, "I'm a Navy SEAL. I've been in the military eight years." He broke down, weeping, as he shouted, "And everything this man said is true."
 
 [01:11:14] Art Bell:  
 Yeah.
@@ -2036,7 +2036,7 @@ Fire away.
 [01:58:48] Benjamin Baruch:  
 In the mid-1990s, we began to change the way we calculated our economic data for what was called quality adjustments. They use a fancy term; it's called hedonic deflation. It means essentially quality adjustments. And here's an example of this sleight of hand in p- im- its impact on the economic data that's released in this country. Take computer production as an example.
 
-From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of $128 billion, or roughly 49.50% increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that $128 billion, the true increase in real dollars was only $16 billion. The imaginary increase was $112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold $12 billion more in computers, because the computers are faster, we're going to count it as $128 billion. Well, that so-called gimmickry is going into all of our economic data.
+From 2002, the first quarter, until third quarter of 2003, the official data for computer production in this country showed an increase of $128 billion, or roughly 49, 50% increase. This number went into our GDP and our national productivity and our national income data. The vast majority of that $128 billion, the true increase in real dollars was only $16 billion. The imaginary increase was $112 billion, and that's because, Art, the computers were faster. Therefore, even though we only sold $12 billion more in computers, because the computers are faster, we're going to count it as $128 billion. Well, that so-called gimmickry is going into all of our economic data.
 
 [02:00:10] Art Bell:  
 I think most people believe that our government feeds us a bunch of absolute trash when it comes to statistics, like unemployment doesn't include those who have just you know been unemployed so long that they gave up. They gave up and there are no jobs.
@@ -2075,7 +2075,13 @@ Prices are going up, but we have no inflation.
 We have noticed. Yes, we have noticed.
 
 [02:00:46] Benjamin Baruch:  
-Yeah, so this statistical chicanery is occurring in all facets. Take the other measure of inflation, the producer price index. The government refused to release the number the last two months, Art, because they haven't figured out how to cook the books. So they literally will not release the PPI number. Now that's hilarious. They've got to go back and work on the memo.
+Yeah, so this statistical chicanery is occurring in all facets. Take the other measure of inflation, the producer price index. The government refused to release the number the last two months, Art, because they haven't figured out how to cook the books. So they literally will not release the PPI number. Now that's hilarious.
+
+[02:01:11] Art Bell:  
+Did they - did they -
+
+[02:01:11] Benjamin Baruch:  
+They said they've got to go back and work on the math.
 
 [02:01:13] Art Bell:  
 Did they put that in a memo somewhere?

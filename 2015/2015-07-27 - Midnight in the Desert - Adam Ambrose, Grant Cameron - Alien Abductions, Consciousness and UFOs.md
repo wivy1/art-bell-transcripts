@@ -144,7 +144,7 @@ Right. So that's what I was trying to say. That yeah, as it got close and just b
 Really?
 
 [00:14:12] Adam Ambrose:  
-I saw it land about 30 feet away from me, and it hovered, and then it didn't touch the grass. I saw these three.
+I saw it land about 30 feet away from me, and it hovered, and then it didn't touch the grass. I saw these three legs come out.
 
 [00:14:23] Art Bell:  
 Okay, excuse me. You're using two terms. You say it hovered and it landed. Landing implies to most people it touched the ground.

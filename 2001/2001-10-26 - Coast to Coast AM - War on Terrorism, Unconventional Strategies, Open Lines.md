@@ -1183,7 +1183,7 @@ Yeah, no, I think I've got it. You clear everybody out-the opposition, the men, 
 Correct. Just wipe the rest of it all out, and then have that summit meeting with the religious leaders. I like that idea.
 
 [00:58:09] Art Bell:  
-All right. Thank you very much. Take care. Leaving only the men. Well, that's the protocol generally on a sinking ship, right? So, don't you think that the men in the rest of Afghanistan would know that their ship is about metaphorically sink. First-time caller line, you are on the air. Hello.
+All right. Thank you very much. Take care. Leaving only the men. Well, that's the protocol generally on a sinking ship, right? So, don't you think that the men in the rest of Afghanistan would know that their ship is about to metaphorically sink? First-time caller line, you are on the air. Hello.
 
 [00:58:36] Caller 17:  
 Yes, Art.
@@ -3166,7 +3166,7 @@ Oh, well darn. Okay.
 I'm sorry about that. We were, in a way, it was really, really, really fortunate for us, and not for you certainly, but we were so backed up with mail. You know, we get bins and bin and bins and bins of mail, and we were so backed up that when we finally decided that we're not going to open mail, we've got oh God, we've got a lot of mail sitting there. So it's horrible. I'm sorry. It's just I don't know what to do.
 
 [02:19:47] Caller 41 (Glenn):  
-Okay, here we go. Let me see. The one thing the area has is the far east in that region of Pakistan, Afghanistan, Tajikistan, and the other stands that I can't remember. Right. Has in abundance is gypsum, limestone, shale, and I think what we ought to do is pull an Emperor Hadrian on them,
+Okay, here we go. Let me see. The one thing the area has is the far east in that region of Pakistan, Afghanistan, Tajikistan, and the other 'stans that I can't remember. Right. Has in abundance is gypsum, limestone, shale, and I think what we ought to do is pull an Emperor Hadrian on them,
 
 [02:20:16] Art Bell:  
 And that would be,
@@ -4120,7 +4120,7 @@ You don't?
 No, a lot of it seems, frankly and honestly, religiously motivated more than it does anything else.
 
 [02:54:28] Caller 55:  
-Well, I don't think the religion is very widespread or very extreme until certain you know moneyed interests get in there and start whipping them up and putting you know putting people in our prisons in there to get the.
+Well, I don't think the religion is very widespread or very extreme until certain you know moneyed interests get in there and start whipping them up and putting you know putting people and operatives in there to get the-
 
 [02:54:40] Art Bell:  
 All right. Well, listen. I asked out of the box, and you gave it to me. Thank you. We are out of time. Want to thank all of you who participated. You definitely got out of the box very well tonight. This was fun, and it does not come easy, and it was very profitable. And I'm sure there are a few ideas that were given out tonight that.

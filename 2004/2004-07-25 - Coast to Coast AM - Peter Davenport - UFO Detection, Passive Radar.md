@@ -128,10 +128,10 @@ For years now, yeah, on your program, you know, he says that he acquires this in
 That's correct.
 
 [00:26:11] Caller 2 (John):  
-Now, now, given the fact, you know, that I have not heard anybody else. None of the other remote viewers out there corroborate his information. I've spent a lot of time on different remote viewing sites for years, and nobody has corroborated this information.
+Now, now, given the fact, you know, that I have not heard anybody else. None of the other remote viewers out there corroborate his information. I've spent a lot of time on different remote viewing sites for years, and nobody has corroborated this information. I'd like to suggest-
 
 [00:26:27] Art Bell:  
-Well, but wait a minute now. I've interviewed most of the major, you know, known remote viewers in the country, the big names, and they don't look or even try to look at the stuff that Ed Dames looks at.
+Well, but they- Wait a minute now. I've interviewed most of the major, you know, known remote viewers in the country, the big names, and they don't look or even try to look at the stuff that Ed Dames looks at.
 
 [00:26:42] Caller 2 (John):  
 Well, even Aaron Donahue, when you had him on, a lot of the stuff he says is highly questionable. But he did say Ed Dames is the best remote viewing teacher out there. But then he went on to say that he was all wet on Planet X, and I believe he said that he looked high and low for this, you know, his claims on Planet X, and he said it's just not out there.
@@ -338,7 +338,7 @@ Oh, I want to talk about those radioactive materials they found in Iraq. 2,000 p
 I've seen some things on the internet about that. I don't know the specifics, but they have found something.
 
 [00:38:15] Caller 7:  
-Well, on New York Times on July 7th, on page 86, they had a they written about what they found. And they, when the war started, they found it right away. But they gave it a test, and they found out the radioactive material was so hot they had to seal it up right away. The needle went off almost went off the Geiger counter.
+Well, on New York Times on July 7th, on page A6, they had a they written about what they found. And they, when the war started, they found it right away. But they gave it a test, and they found out the radioactive material was so hot they had to seal it up right away. The needle went off almost went off the Geiger counter.
 
 [00:38:46] Art Bell:  
 Yeah, I'm gonna have to get caught up on that before I can converse intelligently on it. But there are and have been, of course, for some time now, rumors of what has been found, this or that in Iraq. But generally they've, in the end, turned out to be nothing. First-time caller line, you're on the air. Hello.
@@ -686,10 +686,10 @@ And you would propose that you could see or identify these by what?
 Well, you first have to detect these objects, and we'll talk about that. Detect it through a process known as the use of passive radar. Now, I'd like to pause on that for just a moment. That subject of passive radar, because I'm going to try my level best. It's really a very simple concept, but I'm going to try my level best to try to share with our audience some of the non-technical folks for whom radar is just a nothing but a big mystery. But the type of radar that we have been accustomed to on this planet for the last 60 years is precisely that radar that we've all seen in those black and white 1950s vintage movies where a radar dish rotates on top of a tower and everybody's gathered around the scope in the control room, looking for the blips that are recorded by this radar unit as it rotates and illuminates targets within range of the radar.
 
 [01:16:49] Art Bell:  
-Which is not too magical. What you do is transmit a high-powered signal or pulse, sometimes from a dish, and it strikes an object, metallic or otherwise, and according to how much reflectivity it has, it bounces right back to you. And when it bounces back to you see a blip. So that's active radar.
+Which is not too magical. What you do is transmit a high-powered signal or pulse, sometimes from a dish, and it strikes an object, metallic or otherwise, and according to how much reflectivity it has, it bounces right back to you. And when it bounces back to you, you see a blip. So that's active radar.
 
 [01:17:12] Peter Davenport:  
-Is active radar? It's just like an analogy would be mounting a flashlight on your record player and turning the record player on, and this beam of light, which after all is magnetic, electromagnetic energy, it's in the visible spectrum or in the visible range of the electromagnetic spectrum, that is active radar. However, there's been a revolution in radar that has been allowed principally by the advent of computers, because passive radar, even though it does not require the radiation of a beam out to illuminate a target, it does require a great deal of computer capability to crunch a lot of data that is reflected from the atmosphere.
+That is active radar. It's just like an analogy would be mounting a flashlight on your record player and turning the record player on, and this beam of light, which after all is magnetic, electromagnetic energy, it's in the visible spectrum or in the visible range of the electromagnetic spectrum, that is active radar. However, there's been a revolution in radar that has been allowed principally by the advent of computers, because passive radar, even though it does not require the radiation of a beam out to illuminate a target, it does require a great deal of computer capability to crunch a lot of data that is reflected from the atmosphere.
 
 [01:18:02] Art Bell:  
 So let's talk about this passive radar. Then would be something that does not transmit a high energy anything. It doesn't transmit anything at all. That it's the dish receiving only. But the question is, what's it receiving?
@@ -818,7 +818,7 @@ Absolutely, and the reason that I believe the U.S. government knows about the UF
 In essence, that's active radar.
 
 [01:35:22] Peter Davenport:  
-It is the distinction between active and passive is sort of blurry, as you suggest, Art.
+It is. The distinction between active and passive is sort of blurry, as you suggest, Art.
 
 [01:35:30] Art Bell:  
 Yeah.
@@ -914,10 +914,10 @@ Yeah, it's a very good question, and I will take a stab at it. But I will point 
 Well, I know some. Look, Peter, I'm no genius in the area. I know some. You know, I worked in microwave. I'm a ham operator, so I have some background, but not a genius in the area, and I have no idea what kind of resolution?
 
 [01:44:18] Peter Davenport:  
-Well, I think we can get a grasp on this. We can put a handle on it when we stop for to consider for a moment that the U.S. Navy is able to reputedly is able to detect something the size of a grapefruit at a distance of about 16 or 17 thousand statute miles. But-
+Well, I think we can get a grasp on this. We can put a handle on it when we stop for to consider for a moment that the U.S. Navy is able to reputedly is able to detect something the size of a grapefruit at a distance of about 16 or 17 thousand statute miles.
 
 [01:44:40] Art Bell:  
-They're dealing with their own active system in that case. We're proposing using existing very strong signals and computer power to begin to resolve. I wonder how much. I mean that's the big question.
+But they're dealing with their own active system in that case. We're proposing using existing very strong signals and computer power to begin to resolve. I wonder how much. I mean that's the big question.
 
 [01:44:59] Peter Davenport:  
 That's the big question, and there are many variables here. The variables being the frequency of the signal you're using, the power of the signal, the amount of noise, the bandwidth. All of those.
@@ -1391,7 +1391,7 @@ I don't anticipate that that's going to be a problem, but it's very difficult to
 Yes.
 
 [02:33:21] Peter Davenport:  
-The government's going to have to bend over backwards to try to convince a jury, or convince the American people, or a Congress that this is inappropriate. I think our time has come. I'm very excited about this project. I've been excited about it for over nine years.
+The government's going to have to bend over backwards to try to convince a jury, or convince the American people, or a Congress that this is inappropriate. I think our time has come. I'm very excited about this project. I've been excited about it for over nine years. We've had-
 
 [02:33:40] Art Bell:  
 Why have you waited until now?

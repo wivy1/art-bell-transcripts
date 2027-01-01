@@ -655,7 +655,7 @@ Well, no, not really. It's just an AC drive. Tom Hanks is invested in the compan
 Huh?
 
 [00:37:12] Caller 12:  
-They're going to put a scaled-down version of these in the Scion cars.
+They're going to put these- a scaled-down version of these in the Scion cars.
 
 [00:37:19] Art Bell:  
 I guess my only question about electric cars would be, it's interesting, but you still have to get the electricity from the grid to run the car.
@@ -760,10 +760,10 @@ Well, can you make out anything else?
 Yeah. Oh, sure. You're coming in and out, in and out.
 
 [00:41:29] Caller 15:  
-Oh well, then I'll speak to the phone company. Anyway, in the last book of the Bible, in Revelation, the plant is the morning star, which is the plant, and he also says Peter.
+Oh well, then I'll speak to the phone company. Anyway, in the last book of the Bible, in Revelation, the plant is the morning star, which is the plant, and he also says Peter was the Rock-
 
 [00:41:40] Art Bell:  
-You know, I think somebody does not want you saying this because it's not coming through. You keep saying the last part of the Bible, and from there it goes downhill.
+You know, I think somebody does not want you saying this because it's not coming through. You get- you keep saying the last part of the Bible, and from there it goes downhill.
 
 [00:41:49] Caller 15:  
 It's obviously being interrupted by something because.
@@ -976,7 +976,7 @@ Proven science that remote viewing works,
 Or any other area that's sort of over the edge of, for example, human intent and influence on something physical or even non-physical, another human being, anything that shows us that working through that field actually does happen.
 
 [01:13:24] Lynne McTaggart:  
-Okay. Well, I have a really interesting thing to answer that with, Art. I was just chatting with scientist Rupert Sheldrake, over the weekend, and he was telling me about a really interesting thing he had done recently. Because he was tired of skeptics saying there's no evidence for psychic ability, and he looked at he has studied the medical literature, scientific literature to see how many studies are truly scientific, which means they're blinded, they're double-blind, so that the experimenter and the people being experimented on don't know who is having the experiment and who isn't.
+Okay. Well, I have a really interesting thing to answer that with, Art. I was just chatting with Rupert Shel- scientist Rupert Sheldrake, over the weekend, and he was telling me about a really interesting thing he had done recently. Because he was tired of skeptics saying there's no evidence for psychic ability, and he looked at he has studied the medical literature, scientific literature to see how many studies are truly scientific, which means they're blinded, they're double-blind, so that the experimenter and the people being experimented on don't know who is having the experiment and who isn't.
 
 [01:14:01] Art Bell:  
 Right.
@@ -1036,7 +1036,7 @@ Yeah, but I think it's I think there's an understanding that there is whether yo
 It absolutely is. Do you have any idea where it goes next? We know what research is going on right now. Where is it going?
 
 [01:24:20] Lynne McTaggart:  
-Well, as I say, I'm working on some intention experiments and just trying to push the boat out to see to try to quantify what we can do with this. And then there's a lot of study now looking at trying to work out how do this incredible energy field with you know I always say that you know if you were sitting a few yards away from me there'd be enough energy between the two of us to boil all the oceans of the world. I mean, it's that kind of energy density, and there's a lot of scientists around the world working on trying to get energy out of the zero-point field. And there are scientists all over the world trying to work out a bit more about what happens during states of meditation. You know, how is it changing your brain, and what are we doing? And other studies showing that when people do healing or send out an intention, that it not only changes the fabric of what they're healing, as I say, changing the oxygen hydrogen bonds, but they can measure energy coming out of people. That voltages of coming out of healers just zooms up enormously, and they're trying to figure out where and how this you know this energy is coming out.
+Well, as I say, I'm working on some intention experiments and just trying to push the boat out to see to try to quantify what we can do with this. And then there's a lot of study now looking at trying to work out how do you- this incredible energy field with you know I always say that you know if you were sitting a few yards away from me there'd be enough energy between the two of us to boil all the oceans of the world. I mean, it's that kind of energy density, and there's a lot of scientists around the world working on trying to get energy out of the zero-point field. And there are scientists all over the world trying to work out a bit more about what happens during states of meditation. You know, how is it changing your brain, and what are we doing? And other studies showing that when people do healing or send out an intention, that it not only changes the fabric of what they're healing, as I say, changing the oxygen hydrogen bonds, but they can measure energy coming out of people. That voltages of coming out of healers just zooms up enormously, and they're trying to figure out where and how this you know this energy is coming out.
 
 [01:25:34] Art Bell:  
 Yes, yeah. So they have actually measured an increase in what the brain activity.
@@ -1186,7 +1186,7 @@ Okay, then, you know, Lynne, it seems like in our modern world we're going in ex
 Well, that's it. I mean, I think it's really time to actually study what these cultures have done. Not thinking, oh, these are quaint and cute practices. They actually were much more intuitively closer to what's real than we are now. And our big problem is the place that science is taking us because
 
 [01:55:31] Art Bell:  
-Well, it's taking us away.
+Well, it's taking us away. It's taking us-
 
 [01:55:32] Lynne McTaggart:  
 It's taking us completely away. The current view of biology is moving more and more with the neo-Darwinists to the idea that we are some sort of genetic mistake, and that we're just you know this body is just a husk for these genes, and these genes just sort of march along like you know like thugs, just using us and discarding us when they're through. And the same thing, you know, they're looking into smaller and smaller elements and isolating more and more the genome code, and thinking this is the way to heal, rather than looking at things much more holistically. Science is pushing us to a place of greater separation. And but the native cultures, they have a whole different sense of time. They think of time as a circle, not an arrow, and they think of you know connections with their ancestors. That their ancestors are somehow walking here and are in our constant presence, and the same thing with just about all of their views are a sense of connectedness that you know we must study and understand.

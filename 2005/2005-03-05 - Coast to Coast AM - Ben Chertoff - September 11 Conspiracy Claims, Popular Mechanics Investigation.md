@@ -429,7 +429,7 @@ Sure was. I heard there was a great deal of confusion.
 Absolutely, because I mean, you're sitting there at your radar screen, and you think the plane's crashed, and then you see that it's not crashed, and you don't know what's going on.
 
 [01:16:14] Art Bell:  
-I think the hijacker actually they turned off the transponders, right? So that
+I believe the - I think the hijacker actually they turned off the transponders, right? So that
 
 [01:16:18] Ben Chertoff:  
 Exactly.
@@ -606,7 +606,7 @@ He said he'd never seen melted steel in a building fire, at least right when the
 Of course, yes.
 
 [01:30:57] Ben Chertoff:  
-Of course, the World Trade Center had spray-on fireproofing, and when steel gets hot, and what happened when the planes hit it was that, first of all, it knocked out a lot of the exterior facade, which was structural to that building, which was very unique to its construction, especially to that for the time it was built. And it took out some of the interior columns. What happens when the steel gets hot? That fireproofing is knocked off. You only need fireproofing knocked off in a small place for the heat to start to transfer to the entire beam. That as steel gets hot, it doesn't melt. But what happens is, look, you get hot enough, it'll melt. But what happens in a fire is it expands on both ends, and it also softens. But the most important thing, and what was sort of
+Of course, the World Trade Center had spray-on fireproofing, and when steel gets hot, and what happened when the planes hit it was that, first of all, it knocked out a lot of the exterior facade, which was structural to that building, which was very unique to its construction, especially to that for the time it was built. And it took out some of the interior columns. What happens when the steel gets hot? That fireproofing is knocked off. You only need fireproofing knocked off in a small place for the heat to start to transfer to the entire beam. That as steel gets hot, it doesn't melt. But what happens is, look, you get hot enough, it'll melt. But what happens in a fire is it expands on both ends, and it also softens. But the most important thing, and what was sort of counter-
 
 [01:31:43] Art Bell:  
 So it bends,
@@ -804,7 +804,7 @@ Well, there aren't many photos of the south facade, which is the problem, becaus
 So that just fed the fire -
 
 [01:45:01] Ben Chertoff:  
-Exactly.
+Exactly. So for -
 
 [01:45:02] Art Bell:  
 Hour after hour.
@@ -1011,7 +1011,7 @@ Sir, Is that what you believe happened?
 No, I don't.
 
 [02:04:55] Art Bell:  
-You don't. So
+You don't. So you think -
 
 [02:04:56] Caller 2:  
 I just want him to debunk that theory by saying,
@@ -1020,7 +1020,7 @@ I just want him to debunk that theory by saying,
 I see. I see. All right, Ben.
 
 [02:05:00] Ben Chertoff:  
-Well, hey, we didn't look into that. It's. I actually haven't really heard that one specifically, but I imagine it would be would take a lot of people to do that, and b you'd have to get you'd have to somehow get the recordings beforehand, so that you have some sort of baseline comparison, and then, you know, to get that done that day, transmitted as it's going on, because of course these calls happen real time, would take a pretty Herculean effort, and it's almost impossible.
+Well, I'll tell you, we didn't look into that. It's. I actually haven't really heard that one specifically, but I imagine it would be would take a lot of people to do that, and b you'd have to get you'd have to somehow get the recordings beforehand, so that you have some sort of baseline comparison, and then, you know, to get that done that day, transmitted as it's going on, because of course these calls happen real time, would take a pretty Herculean effort, and it's almost impossible.
 
 [02:05:37] Art Bell:  
 Yeah,
@@ -1449,7 +1449,7 @@ Well, supposedly normally when that happens, and that's never happened, but norm
 Okay, Ben.
 
 [02:38:17] Caller 8:  
-So that's why they didn't find it.
+So that's why they didn't find anything.
 
 [02:38:18] Art Bell:  
 Well, hold on now, Ben.
@@ -1533,7 +1533,7 @@ Well, I know, but I you know I have some other questions that
 Well go ahead.
 
 [02:42:45] Caller 10 (Travis):  
-Aren't answered by either side of that.
+Aren't answered by either side of that issue.
 
 [02:42:47] Art Bell:  
 That's fine. That's fine. Go ahead.

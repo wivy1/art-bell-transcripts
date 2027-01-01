@@ -1334,7 +1334,7 @@ And in the dream, he told you there would be a total of three tsunamis.
 Three, and the second one will follow the first very shortly. There won't be too much of a time lapse, and it will be worse than the first one. The third one will be a greater distance of time off, and it will be very bad. And what scared him when the tsunami happened is he doesn't normally have dreams of this nature, and it actually occurred. You know.
 
 [01:14:19] Art Bell:  
-Oh, I know that'd be a big convincer if you dream something like this and it occurred, and it makes the second and third prediction all the more worrisome. So the second one-
+Oh, I know that'd be a big convincer if you dream something like this and it occurred, and it makes the second and third prediction all the more worrisome. So the second one follows-
 
 [01:14:29] Caller 18 (Jackie):  
 And I really hope that it's not going to be correct, but-
@@ -3633,7 +3633,13 @@ You want to make it me?
 And you'll be able to see Coast to Coast for a change, from orbit.
 
 [02:53:30] Art Bell:  
-Yeah, that's true. Boy, I'll tell you, that'd be a hell of a show. All right, all right, buddy. Looking forward to it. It's a great way to end the predictions. Thank you so much.
+Yeah, that's true. Boy, I'll tell you, that'd be a hell of a show. All right, all right, buddy.
+
+[02:53:34] Caller 54 (John):  
+Looking forward to it.
+
+[02:53:35] Art Bell:  
+It's a great way to end the predictions. Thank you so much.
 
 [02:53:38] Caller 54 (John):  
 You're very welcome.

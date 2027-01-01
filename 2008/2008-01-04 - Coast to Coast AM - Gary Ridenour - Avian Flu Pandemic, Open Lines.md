@@ -848,7 +848,7 @@ The a good example is that the Pakistanis I was talking about. One gentleman, on
 The first week.
 
 [01:06:03] Gary C. Ridenour:  
-The first week we will not have any caskets. One, the people, the caskets will be used up. As one, two, the people that make the caskets will be dead, sick, or staying home. The supplies for the caskets won't be there. That was one of the problems in 1918. Is that the survivors of the flu had their lifespan reduced by almost 15 years because the amount of damage done to their organs,
+The first week we will not have any caskets. One, the people, the caskets will be used up is one. Two, the people that make the caskets will be dead, sick, or staying home. The supplies for the caskets won't be there. That was one of the problems in 1918. Is that the survivors of the flu had their lifespan reduced by almost 15 years because the amount of damage done to their organs,
 
 [01:06:29] Art Bell:  
 Primarily lungs or what?
@@ -1118,10 +1118,10 @@ Yeah.
 39 days.
 
 [01:28:23] Gary C. Ridenour:  
-So I've you know I got a little remote controlled helicopter this summer from you know shipped to me from China. I'm opening the box up and I'm going like, Good Lord! I wonder if there's something in here. You know? Well,
+So I've you know I got a little remote controlled helicopter this summer from you know shipped to me from China. I'm opening the box up and I'm going like, Good Lord! I wonder if there's something in here. You know, 'cause-
 
 [01:28:34] Art Bell:  
-Gee, a lot of things come from China now, huh?
+Well, gee, a lot of things come from China now, huh?
 
 [01:28:37] Gary C. Ridenour:  
 Oh yeah, 10% of everything that China ships out goes to Walmart. So they and they're of course they claim that there's no the virus is not over there really because if they had a horrible outbreak of the avian flu then communism has failed that that communism is not working because they can't control the health of their other people.
@@ -1981,8 +1981,11 @@ So, in other words, you're blaming these various viruses on vaccines. You're say
 [02:25:23] Caller 26:  
 Exactly, because the vaccines, the earliest Edward Jenner with smallpox and all of those, were they were looking at bacterial infections. Look at all the old diseases. Name one that was a virus. There are none.
 
+[02:25:39] Art Bell:  
+Doctor?
+
 [02:25:39] Gary C. Ridenour:  
-Doctor, well, you know, actually, viruses were here before we were. There's they found virus remnants in fossils that go back three four hundred million years. I know there's a lot of conspiracy theories about the vaccinations and the rise of all kinds of other problems and things. I you know I look very carefully, and in 1917 in Kansas, there were reports of chickens coming down with something they call rule R U L I believe it was, and that was the early sick chickens with the bird flu, and then they continue. Then they went on to pass it on to human beings. So I really can't blame a vaccination for a virus that's been here before we've been here and will probably be here after we're all gone.
+Well, you know, actually, viruses were here before we were. There's they found virus remnants in fossils that go back three four hundred million years. I know there's a lot of conspiracy theories about the vaccinations and the rise of all kinds of other problems and things. I you know I look very carefully, and in 1917 in Kansas, there were reports of chickens coming down with something they call rule R U L I believe it was, and that was the early sick chickens with the bird flu, and then they continue. Then they went on to pass it on to human beings. So I really can't blame a vaccination for a virus that's been here before we've been here and will probably be here after we're all gone.
 
 [02:26:32] Art Bell:  
 Well put. Wildcard line two, you're on the air with Doctor Ridenour. Hi.

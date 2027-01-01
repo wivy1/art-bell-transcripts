@@ -1100,7 +1100,7 @@ Right.
 As far as I know, we have never cured a virus. And when people get AIDS, their T cell count begins to drop. The traditional reaction is to give them AZT. As a matter of fact, there's even been talk in Congress of mandating AZT for a mother who would be pregnant who tests positive.
 
 [01:06:54] Wayne Green:  
-Well, thank you, welcome. That's the company that markets AZT. One of the books you need to read-that's on my list of books-you're crazy if you don't read-is called "Dirty Medicine," and a lot of that is the history of the Welcome Company and their promotion of AZT, which has never shown any sign of helping people with AIDS.
+Well, thank you, Wellcome. That's the company that markets AZT. One of the books you need to read-that's on my list of books-you're crazy if you don't read-is called "Dirty Medicine," and a lot of that is the history of the Wellcome Company and their promotion of AZT, which has never shown any sign of helping people with AIDS.
 
 [01:07:19] Art Bell:  
 All right, I'll tell you, I-
@@ -1190,7 +1190,7 @@ And if you have a pacemaker, it would it might stop your heart, and that would m
 Sure.
 
 [01:13:28] Wayne Green:  
-And they put a little with flannel wrapped around it, tied with silk thread, and soak that in salt water, and use a little strap, one of these elastic straps with Velcro to hold it in place to hold those electrodes over the arteries. And as you turn up the voltage, you can feel it go bump, bump, bump, bump, bump.
+And they put a little wire with flannel wrapped around it, tied with silk thread, and soak that in salt water, and use a little strap, one of these elastic straps with Velcro to hold it in place to hold those electrodes over the arteries. And as you turn up the voltage, you can feel it go bump, bump, bump, bump, bump.
 
 [01:13:51] Art Bell:  
 Wow!

@@ -467,7 +467,13 @@ Sure, and you can get the same kinds of situations if you're hit with an electri
 Well, I mean, you said they were working on this a long time ago, so we can only sort of imagine what the state of technology is.
 
 [01:14:15] Nick Begich:  
-Oh, it's advanced, right now very advanced.
+Oh, it's advanced.
+
+[01:14:17] Art Bell:  
+Right now, very advanced.
+
+[01:14:18] Nick Begich:  
+A lot.
 
 [01:14:18] Art Bell:  
 And so you got to ask yourself, how would they test something like this? Now, just how would they test something? Let's say that you could affect a city-sized area or even a smaller area than a full city-sized area. How would you test this?
@@ -482,7 +488,7 @@ Well, yeah, but since we don't have any current battles, big ones going on, you 
 Well, and that's exactly what has happened historically over time. When you don't have a war environment, then the U.S. tends to become the battleground for the experiments. And you know, in the case of say the Gulf War, there was lots of rumor about infrasound devices that could create a sense of panic and fear and mental distress. This was actually reported after the war in the Scottish media as one of the reasons why you saw the mass panics and just a whole generation of fear that came in the battlefield. In fact, the same technology we found a United States patent dealing with that idea of creating a signal that you could carry on a broadcast of a radio transmission into an area that would carry this sort of signal below the audible level of perception, so that it affected emotional state. And they actually used it.
 
 [01:15:37] Art Bell:  
-So you wouldn't even know it was happening to?
+So you wouldn't even know it was happening to you?
 
 [01:15:39] Nick Begich:  
 Exactly. In fact, the Chinese article that we were talking about being recently released under that Freedom Information Act request talks about an infrasound weapon specifically designed, going back to weapons testing of the '60s and 1970s, that was able to create debilitating effects on humans, including the sense of hysteria and panic, and this could be created by creating a signal from a remote location and generating it into the battlefield environment or carrying it on, say, a radio broadcast, as what was reported to have happened in the Gulf War. The idea of non-lethal weapons. Another thing to remember is the definition, according to some of the people on the military side, is a weapon that kills less than 25% of the time. By that definition,
@@ -536,7 +542,13 @@ Wait a minute, do that again. A lot of people want to look at it.
 4,959,559, and this is a electromagnetic or other directed energy pulse launcher, and it was developed for the Department of Energy. As I said, it was granted in 1990, so it was developed in the late '80s. And essentially, what they have created is a weapon that, if you saw it discharged, it would look like a ball of lightning traveling at near the speed of light, which is 186,000 miles per second. And this ball of energy or this ball of lightning, within the patent, they describe it as like a photon torpedo right out of Star Trek.
 
 [01:21:32] Art Bell:  
-God, you know, I think I've seen one. I think I mentioned this to you before. This thing in Australia. Yeah, have you ever seen that satellite photo?
+God, you know, I think I've seen one. I think I mentioned this to you before. Have you-
+
+[01:21:36] Nick Begich:  
+This thing in Australia.
+
+[01:21:37] Art Bell:  
+Yeah, have you ever seen that satellite photo?
 
 [01:21:39] Nick Begich:  
 I've not. I've not seen it, but I remember we talked about it. We were trying to figure out what it was. Well, it was after that that we tripped over this patent, and it makes a good explanation for what was seen, because that was traveling at this huge velocity, and the only place you could test this is over a huge, vast, open space, because I mean it would be just a fraction of a second that you would actually see something fly by.
@@ -968,7 +980,7 @@ Pretty sad is right. All right, east of the Rockies, you're on the air with Dr. 
 Hello. This is Marie from Hampton Roads, by way of WNIS. My question is, what percentage of the reported cases of panic disorders in America would you suspect could be attributed to electromagnetic pulsing, and could such pulsing permanently render people subject to having anxiety disorders that are irreversible?
 
 [02:00:02] Art Bell:  
-Oh my goodness!
+Oh my. Good question.
 
 [02:00:03] Nick Begich:  
 That's an interesting question. Actually, there's a paper that was it's a paper that was contracted by a number of Ukrainian and Russian scientists, and it was published in 2001 by the Cellular Phone Task Force, and it's called "The Influence of High Frequency Electromagnetic Radiation at Non-Thermal Intensities on the Human Body." And that's a mouthful, but the nut of it is, they really looked at low levels of in terms of intensity of energy at the high frequency ranges and the effect on the human body. And what was what's revealed in this is the idea that the body remembers certain electromagnetic fields in a way that when they come back again, the second time or the third time, it reinforces and takes a weaker and weaker signal to create the same effect.

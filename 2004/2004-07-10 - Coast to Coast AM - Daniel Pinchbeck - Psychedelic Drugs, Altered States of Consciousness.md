@@ -1094,7 +1094,7 @@ Well, I have to say that from my perspective as a messenger,
 Yes.
 
 [01:35:35] Daniel Pinchbeck:  
-And I, you know that in this new book I've been studying the prophecies around 2012.
+And I, you know that in this new book I've been studying the prophecies around 2012, the Mayan calendar.
 
 [01:35:39] Art Bell:  
 Yeah, we're going to talk. We'll talk about that.

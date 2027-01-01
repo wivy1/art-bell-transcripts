@@ -86,7 +86,7 @@ Hello, is this Art?
 That's me.
 
 [00:16:45] Caller 2 (Mike):  
-Hi, Art. My name is Mike. I'm from Evansville. You were talking about the FBI analysis of the lead in the bullet.
+Hi, Art. My name is Mike. I'm from Evansville. You were talking about the FBI analysis of the lead in the bullets.
 
 [00:16:52] Art Bell:  
 That's right.

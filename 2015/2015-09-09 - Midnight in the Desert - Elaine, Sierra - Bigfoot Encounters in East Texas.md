@@ -50,7 +50,7 @@ Yes.
 Okay. All right. I don't know how we begin with all this, Elaine. I guess we begin with how long ago this began.
 
 [00:10:23] Elaine:  
-Well, it began when we moved here in '07. Actually, it was the end of '06 in December, and then January of '07, we were here in the country, but he was already here paroling around the place, but I didn't know it. And in September, I don't know why I remember the date. I just guess I remember it. It was September 17th is when I had the face-to-face encounter.
+Well, it began when we moved here in '07. Actually, it was the end of '06 in December, and then January of '07, we were here in the country, but he was already here prowling around the place, but I didn't know it. And in September, I don't know why I remember the date. I just guess I remember it. It was September 17th is when I had the face-to-face encounter.
 
 [00:10:49] Art Bell:  
 Well, you ought to remember that. Anybody who sees a Bigfoot would mark that day one way or the other.
@@ -89,10 +89,10 @@ Yep,
 I like those. Just so we would have, you know, just so we'd have some light to see what if there was anything out there.
 
 [00:12:40] Art Bell:  
-Oh, I know. I love those things. I've got some.
+Oh, I know. I love those things. I've got some of them.
 
 [00:12:42] Elaine:  
-Yeah. So we were sitting in the living room one night, and something just hit the side of the house. And I looked at my son. I said, "Did you hear that?" And he said, "Yeah." We grabbed the million candlelight and we running out the back door. And I had a beautiful German Shepherd with us, and she didn't show any aggressive signs, and so I didn't think anything was up. My son went to the front of the house. He said, "I'm gonna go check on my truck." Him and the dog went to the front. I stayed at the back, and I was leaning up against the pickup, looking towards the north. And just slowly, slowly, this creature just rose straight up, slowly, slowly, bigger, taller, taller, taller. And I'm standing there, and all I, I was, I was just scared to do or say anything. And I was talking. I said, "Oh my God." That’s all I could get out.
+Yeah. So we were sitting in the living room one night, and something just hit the side of the house. And I looked at my son. I said, "Did you hear that?" And he said, "Yeah." We grabbed the million candlelight and we running out the back door. And I had a beautiful German Shepherd with us, and she didn't show any aggressive signs, and so I didn't think anything was up. My son went to the front of the house. He said, "I'm gonna go check on my truck." Him and the dog went to the front. I stayed at the back, and I was leaning up against the pickup, looking towards the north. And just slowly, slowly, this creature just rose straight up, slowly, slowly, bigger, taller, taller, taller. And I'm standing there, and all I, I was, I was just scared to do or say anything. And I was talking. I said, "Oh my God." That’s all I could get out was -
 
 [00:13:36] Art Bell:  
 Elaine, how tall are you?
@@ -682,10 +682,16 @@ Not-
 Normal people. You know.
 
 [00:47:20] Art Bell:  
-I don't want to hear it at all, Sierra. I wouldn't want to hear that sound outside. I hear coyotes, but boy, nothing like what you sent. And that's what this thing does is scream. Yeah.
+I don't want to hear it at all, Sierra. I wouldn't want to hear that sound outside. I hear coyotes, but boy, nothing like what you sent.
+
+[00:47:29] Sierra:  
+No.
+
+[00:47:29] Art Bell:  
+And that's what this thing does is scream?
 
 [00:47:34] Sierra:  
-And because there's, I'm going to keep looking because I have drives of recordings and there's some where there's roaring like we talk about amidst the chaos. There's roaring and it's like from a movie clip or something. It's like a monstrous yell. And I've got more of those. I think one of them is kind of muffled, but it's there. And So it uses the chaos and either, like the you'll hear the coyotes like you were saying, they go berserk and then it's almost like one of them is struck down and it's all silent instantly, like just instantly silent, and it's really heavy, you know.
+Yeah. And because there's, I'm going to keep looking because I have drives of recordings and there's some where there's roaring like we talk about amidst the chaos. There's roaring and it's like from a movie clip or something. It's like a monstrous yell. And I've got more of those. I think one of them is kind of muffled, but it's there. And So it uses the chaos and either, like the you'll hear the coyotes like you were saying, they go berserk and then it's almost like one of them is struck down and it's all silent instantly, like just instantly silent, and it's really heavy, you know.
 
 [00:48:18] Art Bell:  
 Would you say you've ever been in fear of your life?
@@ -763,7 +769,7 @@ Well, I'll tell you, it's just not easy. And they know when there's cameras and 
 Elaine, I think it is to your credit that you didn't hoax up some Bigfoot picture, and that you don't have one. I guess really is not a surprise to me. Frankly, I give you more credibility for admitting you don't have one, and that you think it avoids them, right?
 
 [00:55:59] Elaine:  
-Well, I'm, I just kind of gave. I work so hard to try to see him and all this, and I put food out there about midnight for him, and I come back in and I watch TV or do whatever I do, and I go to bed. I don't even pay attention to him. Next morning, I go out there. If it's gone and it's a clean area and it just got took fine. If an animal knocked it over and got it, that's fine. But I have had nine years of this, and so I try. I don't pay much attention to him really. If I go out the back door and I smell a smell that smells like a pig pen.
+Well, I'm, I just kind of gave. I work so hard to try to see him and all this, and I put food out there about midnight for him, and I come back in and I watch TV or do whatever I do, and I go to bed. I don't even pay attention to him. Next morning, I go out there. If it's gone and it's a clean area and it just got took fine. If an animal knocked it over and got it, that's fine. But I have had nine years of this, and so I try. I don't pay much attention to him really. If he - if I go out the back door and I smell a smell that smells like a pig pen, or -
 
 [00:56:39] Art Bell:  
 Okay, bingo. That's the next question. That's where I was going to go. A lot of people say there is a distinctive smell about Bigfoot. Many, many say that.
@@ -1231,7 +1237,7 @@ Well, it was at night, and I he just stood there and looked at me. You know, I r
 Okay, and then another question I have is, when you hear them running through the woods, do they sound like they're very like nimble, very careful where they step as they're running quite fast?
 
 [01:26:11] Elaine:  
-You know, in the beginning, he was very more open, and he was around a lot, moving in the woods, and you could hear him stepping on limbs and crackling in the bushes and stuff. But Ken, he don't do that too much anymore. But in the beginning, when we first moved here, there was he was very active, and you could hear him walking through the woods, and it was pretty scary.
+You know, in the beginning, he was very more open, and he was around a lot, moving in the woods, and you could hear him stepping on limbs and crackling in the bushes and stuff. But you can - he don't do that too much anymore. But in the beginning, when we first moved here, there was he was very active, and you could hear him walking through the woods, and it was pretty scary.
 
 [01:26:39] Caller 6:  
 What about his legs?
@@ -1872,10 +1878,10 @@ And could it be that it's above the 20k limit that humans hear, and they're able
 Of course, that could be true, sure.
 
 [02:04:38] Caller 16 (Aaron):  
-And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the '90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one season when we were hunting
+And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the '90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one - this went on all one, all one season when we were hunting.
 
 [02:05:13] Art Bell:  
-Behind us, any direction for me. If I heard that sound, I'd be running the other direction.
+You know, behind us, any direction for me. If I heard that sound, I'd be running the other direction. Whatever -
 
 [02:05:20] Caller 16 (Aaron):  
 Well, you know, we had our guns, and so we you know we worked. We weren't too scared. But what was weird was the next.

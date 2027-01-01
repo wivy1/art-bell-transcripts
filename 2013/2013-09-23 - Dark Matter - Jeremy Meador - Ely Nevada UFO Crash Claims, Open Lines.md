@@ -146,7 +146,7 @@ I think it was. It was pretty much about the same. There's not really much going
 Isn't that? Not many towns do. That's very unusual. So it's always been kind of a just a little town.
 
 [00:24:57] Jeremy Meador:  
-Yeah, they pretty much there's three grocery stores, about a handful of gas stations. I don't think there's any really big name brand department stores there. It's kind of just picture small town America. The best way I could compare it is think of the town on Stephen King's *It*. I hate to say that, but that's what I compare it to.
+Yeah, they pretty much there's three grocery stores, about a handful of gas stations. I don't think there's any really big name brand department stores there. It's kind of just picture small town America. The best way I could compare it is think of the town on Stephen King's *It*, the clowns. I hate to say that, but that's what I compare it to.
 
 [00:25:20] Art Bell:  
 Okay. Any history of UFOs in that area, either prior to or after this event?

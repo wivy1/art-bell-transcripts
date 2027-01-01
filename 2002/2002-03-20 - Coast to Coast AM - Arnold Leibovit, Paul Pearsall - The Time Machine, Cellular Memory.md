@@ -116,7 +116,7 @@ Yes.
 You know, in the original movie, of course, the dress shop was key. You saw the fashions changing as time went by, and the clothes would rip on and off. And as time went by, it was so neat. And you have used that in the new film, right?
 
 [00:13:27] Arnold Leibovit:  
-That's right, and that was something. John Logan, who wrote the script, who was a really a brilliant screenwriter. He did. He was part of Gladiator. He did RKO 281, the HBO film. He's actually going to be writing Steven Spielberg's autobiography film of Abraham Lincoln, and which is going to be upcoming down the road. But that was something a lot of people talked to him about. They said, "Now you're going to write it, but don't forget that scene with the dresses." You know. So that was the interesting thing about Pal. Remember, he was a European filmmaker. He came to America, and his sensibilities were very much of that European place. Everything was very, you know, know, charming and filled with the types of things that we might not normally think of. He picked up on because he was not an American. He grew up there, and then when he came here, he learned to appreciate various things. He didn't even speak English when he came here. But getting back to the film, I think that the decision to make it came about through various circuitous means. I was kind of trying to get it set up here and there and everywhere, and then one day Turner was merged with Warner Brothers, and I was still folded into it. Mrs. Pal let me kind of run with the property, and Ron Howard became interested in directing the movie.
+That's right, and that was something. John Logan, who wrote the script, who was a really a brilliant screenwriter. He did- he wrote part- Gladiator. He did RKO 281, the HBO film. He's actually going to be writing Steven Spielberg's autobiography film of Abraham Lincoln, and which is going to be upcoming down the road. But that was something a lot of people talked to him about. They said, "Now you're going to write it, but don't forget that scene with the dresses." You know. So that was the interesting thing about Pal. Remember, he was a European filmmaker. He came to America, and his sensibilities were very much of that European place. Everything was very, you know, know, charming and filled with the types of things that we might not normally think of. He picked up on because he was not an American. He grew up there, and then when he came here, he learned to appreciate various things. He didn't even speak English when he came here. But getting back to the film, I think that the decision to make it came about through various circuitous means. I was kind of trying to get it set up here and there and everywhere, and then one day Turner was merged with Warner Brothers, and I was still folded into it. Mrs. Pal let me kind of run with the property, and Ron Howard became interested in directing the movie.
 
 [00:15:04] Art Bell:  
 Uh huh.
@@ -1174,13 +1174,13 @@ But she said the mother says got to tell her because you're not sleeping at nigh
 Oh.
 
 [01:20:38] Paul Pearsall:  
-Well, guess what happened? That's how her daughter had been killed.
+Well, guess what happened? That's how her donor had been killed.
 
 [01:20:42] Art Bell:  
 Oh my God.
 
 [01:20:43] Paul Pearsall:  
-That we know now. You're any good scientists out there are saying there's many ways this could have been. This kid might have picked this up. They may have seen it on TV. I don't know. So that case doesn't count. That's just a warm-up case for tonight.
+That we know. Now, you're- any good scientist out there is saying there's many ways this could have been. This kid might have picked this up. They may have seen it on TV. I don't know. So that case doesn't count. That's just a warm-up case for tonight.
 
 [01:20:54] Art Bell:  
 Well, no, it certainly counts for me. Oh my God. So she remembered her death and suffering nightmares from her death.
@@ -1693,10 +1693,10 @@ Yes.
 But then you ask me, "Well, have there been cases like this?" I've only had one, and we could speculate together as to why. Maybe something at death happens.
 
 [01:55:23] Art Bell:  
-Oh, just before you explain that, let's ask you the question: You're on deathbed, your heart's failing, and the only heart available is that of a mass murderer who was just shanked in prison. Knowing what you know, what would you do?
+Oh, just before you explain that, let's ask you the question: You're on death's bed, your heart's failing, and the only heart available is that of a mass murderer who was just shanked in prison. Knowing what you know, what would you do?
 
 [01:55:39] Paul Pearsall:  
-I take it in a New York minute.
+I'd take it in a New York minute.
 
 [01:55:41] Art Bell:  
 Okay.

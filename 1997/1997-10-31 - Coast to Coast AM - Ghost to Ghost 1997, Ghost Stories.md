@@ -1249,7 +1249,7 @@ And I was listening, and you said something about that, and all of a sudden I he
 That's right. That's right. It was all hallow. That's right.
 
 [01:51:31] Caller 13:  
-And I heard creaking, and the lights kind of were starting to like a power surge or something.
+And I heard this creaking, and the lights kind of were starting to like a power surge or something.
 
 [01:51:37] Art Bell:  
 Yes.
@@ -1837,7 +1837,7 @@ Verdunia, exactly. And my dogs were running up a hill, you know. They stop, you 
 Right.
 
 [02:43:07] Caller 19:  
-So me being brave and all, I walk up the hill, you know, and there are six figures, looked like figures, and they were all like real low, low. Hard to hear, like chanting. And to me, they looked so real that I asked them what they were doing, and they turned, they didn't, they just turned to me and looked at me. So, you know, I was really gung-ho, and I said, you know, I told them to leave, you know, since they were on my property, and they didn't-they didn't even move. Like, you know, they were looking at me, but like looking through me, like you know. So the dogs, they ran down the hill because they were-I don't know what they were seeing-but I was getting kind of ticked off, so I let off a round in the air, you know, and that didn't even faze them. You know, a normal person would be running, you know, someone shooting. So I told him one more time to leave, or I'll shoot. So I took aim at one, shot him, and after that, they disappeared. And he like really freaked me out.
+So me being brave and all, I walk up the hill, you know, and there are six figures, looked like figures, and they were all like real low, low. Hardly could hear, like chanting. And to me, they looked so real that I asked them what they were doing, and they turned, they didn't, they just turned to me and looked at me. So, you know, I was really gung-ho, and I said, you know, I told them to leave, you know, since they were on my property, and they didn't-they didn't even move. Like, you know, they were looking at me, but like looking through me, like you know. So the dogs, they ran down the hill because they were-I don't know what they were seeing-but I was getting kind of ticked off, so I let off a round in the air, you know, and that didn't even faze them. You know, a normal person would be running, you know, someone shooting. So I told him one more time to leave, or I'll shoot. So I took aim at one, shot him, and after that, they disappeared. And he like really freaked me out.
 
 [02:44:07] Art Bell:  
 Just like gone, huh?
@@ -1897,7 +1897,7 @@ But we used to play laser tag in the theater part. It was mostly, you know, clos
 Right.
 
 [02:48:35] Caller 20 (Tom):  
-And we'd actually play through the whole area in the lobby area, was somewhat lit up. This is after hours after the bar is closed. This is all the bouncers' staff. And I'd seen one guy. He kind of protected the place.
+And we'd actually play through the whole area in the lobby area, was somewhat lit up. This is after hours after the bar is closed. This is all the bouncing staff. And I'd seen the one guy. He kind of protected the place.
 
 [02:48:46] Art Bell:  
 Yes.
@@ -2602,7 +2602,7 @@ Yes, and it was just it was such a physical thing. I could see, and she had long
 Any resolution? Any any resolution to it yet?
 
 [03:47:29] Caller 28 (Anita):  
-No, not to that. I unfortunately that adoption didn't go through. But I'll tell you something: if it was that baby, then she knew how much I had been working hard, trying to get her, and how much I loved her and wanted her. And it was either a thank you, or it was like I said before,
+No, not to that. I unfortunately that adoption didn't go through. But I'll tell you something: if it was that baby, then she knew how much I had been working towards trying to get her, and how much I loved her and wanted her. And it was either a thank you, or it was like I said before,
 
 [03:47:48] Art Bell:  
 Either that or it was a premonition. Now, when you finally end up adopting, which I bet you will.
@@ -2707,7 +2707,7 @@ You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rocki
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [04:01:53] Art Bell:  
-It is, and we are now going to go back, and we are going to hear the remains, so to speak, of the cremation of Sam McGee. A promise made is a promise that must be kept, and here was this fellow loading the remains of Sam McGee until finally, in the cold and the wind-whipped cold of the Alaska tundra, he found a location where he could cremate, as promised, the remains of Sam McGee, who was terrified of being cold even in death. And so I suggest we pick up the Sam McGee saga at about the crackling point, as he was being cremated. So pick it up there.
+It is, and we are now going to go back, and we are going to hear the remains, so to speak, of the cremation of Sam McGee. A promise made is a promise that must be kept, and here was this fellow lugging the remains of Sam McGee until finally, in the cold and the wind-whipped cold of the Alaska tundra, he found a location where he could cremate, as promised, the remains of Sam McGee, who was terrified of being cold even in death. And so I suggest we pick up the Sam McGee saga at about the crackling point, as he was being cremated. So pick it up there.
 
 [04:02:40] Caller 28 (Anita):  
 Okay. Then I made a hike, for I didn't like to hear him sizzle. So and the heavens scowled, and the huskies howled, and the wind began to blow. It was icy cold, but the hot sweat rolled down my cheeks, and I don't know why. And the greasy smoke in an inky cloak went streaking down the sky. I do not know how long in the snow I wrestled with grisly fear. But the stars came out and they danced about. Ere again I ventured near, I was sick with dread. But I bravely said, "I'll just take a peek inside." I guess he's cooked, and it's time I looked. Then the door I opened wide, and there sat Sam, looking cool and calm in the heat of the furnace roar. And he wore a smile you could see a mile, and he said, "Please close that door. It's fine in here, but I greatly fear that you'll let in the cold and storm. Since I left Plumtree in Tennessee, it's the first time I've been warm. There are strange things done in the midnight sun by the men who moil for gold. The Arctic trails have their secret tales that would make your blood run cold. The northern lights have seen queer sights, but the queerest they've ever did see was the night on the marge of Lake Lebarge. I cremated Sam McGee.
@@ -3037,10 +3037,16 @@ And on one occasion, she walked up the stairs, and we have two cool rocking chai
 Yes.
 
 [04:36:55] Caller 34 (Ken):  
-And she was not receptive to my asking of the question. And my mother never gets that way. And on occasion, my father has worked, and was working one time, as a matter of fact. And it always seems the recurrence of ghosts when my dad's repairing a room or something like that. And he remembers very vividly scraping the paint off the one of the roofs and ceilings, and somebody asking, "What are you doing?" My father threw everything down and looked back and said, "What do you think I'm doing?" And realized that no one was in the home.
+And she was not receptive to my asking of the question. And my mother never gets that way. And on occasion, my father has worked, and was working one time, as a matter of fact. And it always seems the recurrence of ghosts when my dad's repairing a room or something like that. And he remembers very vividly scraping the paint off the one of the roofs and ceilings, and somebody asked him, "What are you doing?" My father threw everything down and looked back and said, "What do you think I'm doing?" And realized that no one was in the home.
 
 [04:37:39] Art Bell:  
-I appreciate the story, sir. Thank you very much. That's from Hawaii, and there are indeed many hauntings in the islands. They have a rich, very rich history. And one Dreamland, we did an entire program on Hawaiian hauntings. It was very good, and we're going to have to repeat it. Wildcard line, you're on the air. Hello.
+I appreciate the story, sir.
+
+[04:37:42] Caller 34 (Ken):  
+Thank you.
+
+[04:37:42] Art Bell:  
+Thank you very much. That's from Hawaii, and there are indeed many hauntings in the islands. They have a rich, very rich history. And one Dreamland, we did an entire program on Hawaiian hauntings. It was very good, and we're going to have to repeat it. Wildcard line, you're on the air. Hello.
 
 [04:38:01] Caller 35 (Ron):  
 Good morning, Art. How are things?

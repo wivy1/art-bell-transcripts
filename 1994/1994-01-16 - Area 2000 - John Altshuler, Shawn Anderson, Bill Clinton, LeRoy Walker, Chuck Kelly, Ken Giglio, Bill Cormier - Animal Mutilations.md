@@ -855,8 +855,12 @@ Yeah. Oh boy. Well, that brings on another question, Doctor. Before I let it sli
 [01:19:00] John Altshuler:  
 You mentioned earlier there seems to be a cyclical phenomenon regarding these events. There also happens to be a geographic frequency that occurs at different times.
 
-For example, Colorado was very heavily hit 20 years ago. Idaho, New Mexico, state of Oregon, Florida, Oklahoma, California, that was going to be next.
+For example, Colorado was very heavily hit 20 years ago. Idaho, New Mexico, state of Oregon, Texas, Florida, Oklahoma, California. Certainly every state in the Union has been involved. But it hasn't been only in this country-
 
+[01:19:39] Art Bell:  
+Well, that was going to be next.
+
+[01:19:41] John Altshuler:  
 Yes, they've been widespread. They've been pandemic. I have had a number of specimens that have been sent to me from British Columbia and from Alberta, Canada. They have been reported all over the world, all over Europe, Asia. It's a pandemic of phenomenon. It is not limited to Colorado. I assure you.
 
 [01:20:01] Art Bell:  

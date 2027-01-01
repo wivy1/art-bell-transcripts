@@ -140,7 +140,7 @@ You're talking about a kind of a feedback loop.
 Yes, that's exactly what it is. It's feedback because the direct warming from doubling of the CO2, and we will reach a point of doubled CO2 sometime late in this century. That is compared to what the CO2 concentration was in the atmosphere, let's say at the beginning of the industrial revolution.
 
 [00:14:29] Art Bell:  
-Well, that's a big change for our atmosphere. Doubling of anything is a big, big change.
+Well, that's a big change for our atmosphere. Doubling of anything is a big, big change, isn't it?
 
 [00:14:34] Roy Spencer:  
 Well, except that two times zero is still zero, so it does make a difference how much there is, and there's very little carbon dioxide in the atmosphere. What my point was going to be is that when you double the CO2, we can compute that the amount of warming that results in is only about one degree Fahrenheit. I mean, it would be fine to live with. In fact, you know, history has shown us that warmer is better for humanity. The question is how much it's going to warm, and that's where we get into the feedbacks that you were talking about, and that's where all the debate is-is in the feedbacks. Will the climate system respond in such a way that it amplifies that warming from the extra CO2, or where it sort of mitigates the warming? And that's where there's a lot of uncertainty, and that's where all the arguments are.
@@ -560,10 +560,10 @@ Yes. Well,
 They help.
 
 [00:50:34] Art Bell:  
-I guess some nice
+I guess some peop-
 
 [00:50:35] Roy Spencer:  
-When they hit you.
+Not nice when they hit you.
 
 [00:50:36] Art Bell:  
 Yeah, they're not. And some people, doctor, would say, well, that's why we're having these really horrible hurricanes because it is warmer and so the air conditioner is cranked up harder. But of course you would say nonsense.

@@ -46,7 +46,7 @@ I've spoken to you. It's been at least a couple years. What a privilege it is to
 Glad you're here. What's up?
 
 [00:18:26] Caller 2 (Marcus):  
-Well, I've spoken to Linda before, and most all your other guests that hosted the show, and specifically, exactly what you're just talking about. I also like to also comment on your guest tonight too. A question about that first. I was on there with Linda a few years back, and I didn't make it a prediction, but I did say on air I was fearful of a nuclear attack on a city of America, and I don't really feel that now. What I'm concerned about now is I knew it when we went into Kuwait, and now we're in Iraq with a lot with our best troops positioned in small areas. Two, maybe three nuclear devices could devastate our army, and that's what I'm concerned about.
+Well, I've spoken to Linda before, and most all your other guests that hosted the show, and specifically, exactly what you're just talking about. I also like to also comment on your guest tonight too. A question about that first. I was on there with Linda a few years back, and I didn't make it a prediction, but I did say on air I was fearful of a nuclear attack on a city of America, and I don't really feel that now. What I'm concerned about now is I knew it when we went into Kuwait, and now we're in Iraq with a lot with our best troops positioned in small areas. Two, maybe three nuclear devices could devastate our army, and that's who I'm concerned about.
 
 [00:19:11] Art Bell:  
 Well, well,
@@ -964,7 +964,7 @@ Got it. Okay. Then let's tackle the traditional old problems associated with tha
 Absolutely. That's what- that's where the fun comes in.
 
 [01:24:00] Art Bell:  
-Well, all right, the old
+Well, all right, the old kill your-
 
 [01:24:02] Fred Alan Wolf:  
 Paradoxes.
