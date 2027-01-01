@@ -1541,10 +1541,16 @@ Oh, this is Don in Honolulu.
 Okay.
 
 [01:38:07] Caller 12 (Don):  
-I just like to ask the twins if they see any problems or conflicts regarding the two careers in the near future. Regarding Korea, regarding the two Koreas, any problems?
+I just like to ask the twins if they see any problems or conflicts regarding the two Koreas in the near future.
 
-[01:38:22] Unknown Speaker 18:  
-Let me ask.
+[01:38:16] Unknown Speaker 18:  
+Regarding Korea?
+
+[01:38:18] Caller 12 (Don):  
+Regarding the two Koreas.
+
+[01:38:21] Unknown Speaker 18:  
+Any problems? Let me ask.
 
 [01:38:25] Caller 12 (Don):  
 Any problems or just conflicts that might be coming up in the future that maybe someone really shouldn't be going there?

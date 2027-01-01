@@ -284,7 +284,13 @@ I don't know if I'm an expert on the pyramids, Art. I'm a documentarian who's ha
 Well, that's a good point. And I guess we are just you know a lot of what we're talking about is conjecture regarding why they're there, how they got there, and what they're for.
 
 [00:43:42] Boris Said:  
-Exactly, I think the thing, the one thing that's at the bottom of all of this is that we've got to look at it. I think that to simply dismiss something that awesome as a tomb and ignore the fact that there are pyramids in England and Japan and China and that and all Central and South America is doing somebody a disservice, doing us ourselves a disservice by not investigating these things.
+Exactly, I think the thing, the one thing that's at the bottom of all of this is that we've got to look at it. I think that to simply dismiss something that awesome as a tomb and ignore the fact that there are pyramids in England and Japan and China and that and-
+
+[00:44:04] Art Bell:  
+Mexico.
+
+[00:44:04] Boris Said:  
+All through Central and South America is doing somebody a disservice, doing us ourselves a disservice by not investigating these things.
 
 [00:44:12] Art Bell:  
 How can you imagine? Since you mentioned that, Boris, that I can certainly imagine in Egypt, for some reason that we might not imagine, they came up with the concept of the pyramids and built them somehow. All right, but the rest of the world, I mean, the rest of the world then was not even connected. So how could pyramids appear across the rest of the face of the globe?

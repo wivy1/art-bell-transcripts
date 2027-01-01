@@ -1963,7 +1963,7 @@ But they would do anything to be successful. They'll get anything.
 I'm sure you've been asked this before, but I mean, do you believe in God, Big G, Creator type God?
 
 [02:02:34] Joseph DeLouise:  
-Well, let me put it this way: my mother raised me as a Catholic. I was born in Italy in the mountains, and that all of my life, my mother told me my patron saint was Saint Joseph. And every time I meditate, I meditate on Saint Joseph. So I have to say, I do believe. I believe. I believe in Christian religion because I've studied all the other ones, I studied Scientology, the Moons. I studied everything, and I feel comfortable with the Catholic religion. And I get it like a trunk of a tree with a lot of branches. There's only one God.
+Well, let me put it this way: my mother raised me as a Catholic. I was born in Italy in the mountains, and that all of my life, my mother told me my patron saint was Saint Joseph. And every time I meditate, I meditate on Saint Joseph. So I have to say, I do believe. I believe. I believe in Christian religion because I've studied all the other ones, I studied Scientology, the Moonies. I studied everything, and I feel comfortable with the Catholic religion. And I get it like a trunk of a tree with a lot of branches. There's only one God.
 
 [02:03:16] Art Bell:  
 So the answer is yes.

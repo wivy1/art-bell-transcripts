@@ -1160,7 +1160,7 @@ So, what happens if you have somebody that is very computer literate that detect
 Well, then, Kevin, like you, they go to jail.
 
 [01:35:56] Kevin Mitnick:  
-Well, what happens if it's a foreign adversary's weapons? You know. You know. I mean, this is a stretch. The Taliban. You know that. You know. I don't think they're. You know, technologically able. You know. I guess. You know, money can buy talent. So depending on their resources, but what this? You know, the problem is there's a high potential for abuse. This Trojan horse, if you will, could simply be discovered, modified slightly, and it could be used by common folk to you know install computer wiretaps on anyone.
+Well, what happens if it's a foreign adversary's? What happens if, you know, you know, I mean, this is a stretch, the Taliban? You know that. You know. I don't think they're. You know, technologically able. You know. I guess. You know, money can buy talent. So depending on their resources, but what this? You know, the problem is there's a high potential for abuse. This Trojan horse, if you will, could simply be discovered, modified slightly, and it could be used by common folk to you know install computer wiretaps on anyone.
 
 [01:36:31] Art Bell:  
 So that you could turn it on them.
@@ -1748,10 +1748,16 @@ Does it give the name?
 It doesn't give a name, but it the number ends in 65.
 
 [02:10:47] Kevin Mitnick:  
-Right. That in fact, if you were in California, it would actually have displayed on your caller ID. FBI.
+Right. That in fact, if you were in California, it would actually have displayed on your caller ID, FBI, U.S. Government.
 
 [02:10:54] Art Bell:  
-Hold on a second. USG FBI. Oh my God! She says it says USG FBI.
+Hold on a second.
+
+[02:10:56] Unknown Speaker 2:  
+USG FBI.
+
+[02:10:58] Art Bell:  
+Oh my God! She says it says USG FBI.
 
 [02:11:03] Kevin Mitnick:  
 Yes, and if you call that number, it's the FBI Los Angeles office.

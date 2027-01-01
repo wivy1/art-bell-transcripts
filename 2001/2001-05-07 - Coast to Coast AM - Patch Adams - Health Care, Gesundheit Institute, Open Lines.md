@@ -1280,7 +1280,7 @@ You know, bless your heart. If you're a professional builder, you know we have a
 Ah, yeah, we've got a link on my website. Yeah,
 
 [01:23:21] Patch Adams:  
-I checked, and it's on the site there. And you know if you really, particularly if you're really interested in helping, at least get the first book that's in type. Read what it is, so that you're a really informed citizen. And if you like it, my address is in there. You can write me. You can make the donation to me directly if you want, and then offer what it is that you are interested in offering in the way of building.
+I checked, and it's on the site there. And you know if you really, particularly if you're really interested in helping, at least get the first book, *Gesundheit!* Read what it is, so that you're a really informed citizen. And if you like it, my address is in there. You can write me. You can make the donation to me directly if you want, and then offer what it is that you are interested in offering in the way of building.
 
 [01:23:48] Caller 3:  
 Not too far from the great state of West Virginia. And what part of West Virginia would it be built in?

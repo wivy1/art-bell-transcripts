@@ -2036,7 +2036,7 @@ It was a different event.
 A different event.
 
 [01:43:22] Jim Dilettoso:  
-So there were a number of events that night. Mitch Stanley looked into his telescope at between 8:20 and 8:40 that night. He saw airplanes, nine of them in a V formation, it was a radical formation. Airplanes do not like to fly. It is not safe to fly. It is not traditional or conventional to fly nine in a V.
+So there were a number of events that night. Mitch Stanley looked into his telescope at between 8:20 and 8:40 that night. If he saw airplanes, nine of them in a V formation, it was a radical formation. Airplanes do not like to fly. It is not safe to fly. It is not traditional or conventional to fly nine in a V.
 
 [01:43:45] Art Bell:  
 Well, not only that, but as far as I know, you don't fly airplanes over a populated area like Phoenix without having a transponder on,

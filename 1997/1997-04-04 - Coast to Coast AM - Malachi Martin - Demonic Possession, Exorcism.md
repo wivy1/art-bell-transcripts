@@ -653,7 +653,7 @@ The person suddenly has the power of levitation.
 Have you seen that with your own eyes?
 
 [00:54:50] Malachi Martin:  
-Oh yes, I've seen levitation, and I've heard the foreign language. Some of them I understood, and some of them I didn't understand. Or else they find the patient saints. The doctor, you've been sleeping with another woman, and she's not your wife. They have a knowledge which has nothing to do with psychology at all.
+Oh yes, I've seen levitation, and I've heard the foreign language. Some of them I understood, and some of them I didn't understand. Or else they find the patient saying to them, "Doctor, you've been sleeping with another woman, and she's not your wife." They have a knowledge which has nothing to do with psychology at all.
 
 [00:55:11] Art Bell:  
 Which generally is true or not?

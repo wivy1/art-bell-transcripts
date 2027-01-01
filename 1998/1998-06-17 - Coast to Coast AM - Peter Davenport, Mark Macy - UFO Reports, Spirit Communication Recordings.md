@@ -1175,7 +1175,7 @@ Wow. All right. Go right ahead.
 He spoke some English while he was still alive, and he speaks English here. Okay, here it goes.
 
 [01:30:00] Konstantin Raudive (recording):  
-I would like to make it clear this time. It's a ZLF receiving converter. Okay. ZLF receiving converter. It's a received radio communication. And yes, that's right, please, you're being out of the broadcast. Yes, hopefully, 1750 meter license repent, and so on. And you can have a converter. You simply connect the VRS converter to your ATF radius antenna input, and you have a suitable VRS antenna. Can ATF radio antenna input. Have a suitable U.S. antenna. Then you convert the entire U.S. band.
+I would like to make it clear this time. It's a VLF receiving converter. Okay. VLF receiving converter. It's a received radio communication. And yes, that's right, please, European LW broadcasts. Yes, hopefully, 1750-meter license-free band, and so on. And you can have a converter. You simply connect the VLF converter to your HF radio antenna input. Have a suitable VLF antenna. Then you convert the entire VLF band, say, 10 kilohertz to 500 kilohertz up to 4010 to 4500 kilohertz, respectively.
 
 [01:31:11] Art Bell:  
 All right. You know, I could hear parts of that, and I could understand parts of that talking about a converter.

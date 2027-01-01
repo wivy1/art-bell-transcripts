@@ -1171,13 +1171,13 @@ Yes. Uh-huh.
 Like what?
 
 [01:24:53] Caller 7 (David):  
-Worse than- Well, there's a cumulative capacity that we've been dumping our pollutants into the water, and they have a multi generational effect. They call them tetragenic mutagens, and you could have walking zombies that are still alive and that are generational mutants. And that's even more frightening than actual dead zombies because
+Worse than- Well, there's assimilative capacity that we've been dumping our pollutants into the water, and they have a multi generational effect. They call them tetragenic mutagens, and you could have walking zombies that are still alive and that are generational mutants. And that's even more frightening than actual dead zombies because
 
 [01:25:21] Art Bell:  
 Well, it's still it's actually pretty close to the case that Jeffrey's making here.
 
 [01:25:26] Caller 7 (David):  
-Exactly, that's what I was just about to say. And when you have a cumulative capacity for pollution dumping, the best place to put it in is the water sources. So, if you're going to be getting these tetragenic mutagens like parabamates, that's herbicides and pesticides. You also have the DDT contamination, but more troubling is the benzene rings, and they're all tetragenic mutagens.
+Exactly, that's what I was just about to say. And when you have assimilative capacity for pollution dumping, the best place to put it in is the water sources. So, if you're going to be getting these tetragenic mutagens like parabamates, that's herbicides and pesticides. You also have the DDT contamination, but more troubling is the benzene rings, and they're all tetragenic mutagens.
 
 [01:25:51] Art Bell:  
 Wonderful.
@@ -1450,22 +1450,25 @@ That's right.
 If you look at what they all have in common, they all have one thing very much in common: every single one.
 
 [01:36:46] Art Bell:  
-Hydrogen sulfide.
+Hydrogen sulfide?
 
 [01:36:47] Caller 10:  
-Investigate enough.
+If you investigate enough.
 
 [01:36:48] Art Bell:  
-Methane.
+Methane?
 
 [01:36:48] Caller 10:  
-Psychiatric drugs, actually.
+No, psychiatric drugs, actually.
 
 [01:36:51] Art Bell:  
-That is an awfully good point. Yeah, you really are right about that.
+That is an awfully good point.
 
-[01:36:55] Caller 10:  
-They all have psychiatric drugs.
+[01:36:52] Caller 10:  
+They're all on psychiatric drugs.
+
+[01:36:53] Art Bell:  
+Yeah, you really are right about that.
 
 [01:36:56] Art Bell:  
 All right, we've got to take a break here. Thank you for the call.

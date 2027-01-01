@@ -2189,7 +2189,13 @@ Good question.
 Yeah, you work on. So far, we've only talked really about the physical ailments of all sorts. But yeah, what about psychological? After all, that's also some sort of cellular difficulty, right?
 
 [02:31:04] Joyce Hawkes:  
-Exactly, biochemistry of the brain. I do work with psychological problems. I am trained as a counselor and registered as one, and have done quite a bit of training in that realm, so that I'm somewhat savvy with disorders that I know I can't touch, I can't work with, and others that I can. I have a number of psychologists that refer to me, so what I often do is work in tandem with them. So they're working with someone coming out of a trauma, for example, and they're doing traditional talk psychotherapy. Person comes to me and I do energy work with it. What we've known, what we see, is that people get well much faster. The work helps depression. It helps move people from post-traumatic stress syndrome. With addictions, I will not work with anybody who is actively using. I ask them to go to treatment and then come for help or to be. Why? Just, I it doesn't work. I've, I haven't been able to help them come out of the addiction without other help. So I ask them to either do AA or go to treatment,
+Exactly, biochemistry of the brain. I do work with psychological problems. I am trained as a counselor and registered as one, and have done quite a bit of training in that realm, so that I'm somewhat savvy with disorders that I know I can't touch, I can't work with, and others that I can. I have a number of psychologists that refer to me, so what I often do is work in tandem with them. So they're working with someone coming out of a trauma, for example, and they're doing traditional talk psychotherapy. Person comes to me and I do energy work with it. What we've known, what we see, is that people get well much faster. The work helps depression. It helps move people from post-traumatic stress syndrome. With addictions, I will not work with anybody who is actively using. I ask them to go to treatment and then come for help or to be-
+
+[02:32:13] Art Bell:  
+Why?
+
+[02:32:16] Joyce Hawkes:  
+Just, I it doesn't work. I've, I haven't been able to help them come out of the addiction without other help. So I ask them to either do AA or go to treatment,
 
 [02:32:30] Art Bell:  
 And then come to you,

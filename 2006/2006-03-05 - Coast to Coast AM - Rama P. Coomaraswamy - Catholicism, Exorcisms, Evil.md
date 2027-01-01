@@ -2198,9 +2198,12 @@ Much better.
 Okay, thank you, sir. Listen, I detect some inaccuracies. Number one, Art, in what you said, it doesn't say in the scripture that that it says no man knows the day or the hour when Jesus will return. It doesn't say no man knows the year.
 
 [02:04:42] Art Bell:  
-Okay.
+Okay. Father?
 
-[02:04:43] Caller 21 (Patrick):  
+[02:04:44] Rama P. Coomaraswamy:  
+I agree.
+
+[02:04:44] Caller 21 (Patrick):  
 And the second thing is with Father Swami there, he says the church is against reincarnation. Now, in one sense, yes, but if you analyze that word to be reincarnated.
 
 [02:05:01] Art Bell:  

@@ -956,7 +956,7 @@ Well, I've seen that.
 The Grays, and that they're a sort of robotic in nature, a sort of a maybe part machine, part biological, and then there's, as you point out, the reptilians, and then what comes after the reptilians?
 
 [01:24:03] Stuart Wilde:  
-Well, the ones that I've seen, I just call watchers, and some of them have unbelievably beautiful faces, and they've got these really amazing eyes. And coming out of the eyes is this sort of beam of light that looks very much what we would understand as laser. And they, for somehow some way, can project information or energy down this beam. So what they're doing and why they're watching, I cannot. I don't know yet. But it's all part of this transdimensional take that we were talking about before when you mentioned.
+Well, the ones that I've seen, I just call watchers, and some of them have unbelievably beautiful faces, and they've got these really amazing eyes. And coming out of the eyes is this sort of beam of light that looks very much what we would understand as laser. And they, for somehow some way, can project information or energy down this beam. So what they're doing and why they're watching, I cannot. I don't know yet. But it's all part of this transdimensional cake that we were talking about before when you mentioned.
 
 [01:24:33] Art Bell:  
 Yeah, and right back to that we go. You know, Stuart, a lot of people have had NDEs, have claimed not only to see dead relatives, but to see creatures like greys and like many other forms of creatures, as though this plane that we're talking about has not just human spirits in it, but all kinds of spirits in it.
@@ -1952,7 +1952,7 @@ Oh sure, it's what's called a integrated, polycentric integrated network. It's a
 Do you agree with that, Stuart?
 
 [02:32:41] Stuart Wilde:  
-Yes, I was certainly influenced by many, many different writers, and also my books are very much laced with Taoist philosophy. And then all of my books have these very strange etheric techniques. So, for example, the book like The Quickening is a good example. There are certain techniques in there that I teach, like turbo thought and so on, which Blavatsky never taught and didn't dream of teaching. So everybody that's written anything about consciousness would be aware of resurrection writings, esoteric writings.
+Yes, I was certainly influenced by many, many different writers, and also my books are very much laced with Taoist philosophy. And then all of my books have these very strange etheric techniques. So, for example, the book like The Quickening is a good example. There are certain techniques in there that I teach, like turbo thought and so on, which Blavatsky never taught and didn't dream of teaching. So everybody that's written anything about consciousness would be aware of Rosicrucian writings, esoteric writings.
 
 [02:33:11] Art Bell:  
 I've got you. Hold on, we'll be right back.

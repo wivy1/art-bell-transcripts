@@ -1247,10 +1247,10 @@ That's right. That's why I'm here talking with you. That's right.
 So you've got to use the very technology that you have so much disdain for to get the message out.
 
 [02:07:20] John Zerzan:  
-Well, it's hard to. It's kind of hard to get around that. That's whether you're just publishing a flyer or a pamphlet or whatever. You're still that involves technology as well. I mean, it's sure does part of it.
+Well, it's hard to. It's kind of hard to get around that. That's whether you're just publishing a flyer or a pamphlet or whatever. You're still that involves technology as well. I mean, it's- we're all part of it.
 
-[02:07:32] Art Bell:  
-As a matter of fact, you've got several books. Let me see, Running on Emptiness. The
+[02:07:31] Art Bell:  
+Sure does. As a matter of fact, you've got several books. Let me see, Running on Emptiness. The
 
 [02:07:37] John Zerzan:  
 That's the brand new one from Feral House.

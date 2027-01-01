@@ -314,7 +314,7 @@ That in itself has disrupted their ability to govern.
 What would you imagine? The emotions are going to be nasty. Yeah, of that million refugees that they're willing to accept, I wonder how many will be jihadists.
 
 [00:38:00] John Batchelor:  
-If someone said to me, and I can't remember exactly where it was, that it isn't the jihadist in hand, it's the one in the future. It's the teenager alienated by a difficult culture with incomplete language and his mom and dad alienated because they can't work. Who's at the mosque? And in the year twenty two or twenty eight is recruited for a single mission. That's the worry.
+If someone said to me, and I can't remember exactly where it was, that it isn't the jihadist in hand, it's the one in the future. It's the teenager alienated by a difficult culture with incomplete language and his mom and dad alienated because they can't work, who's at the mosque and in the year 2022 or 2028 is recruited for a single mission. That's the worry.
 
 [00:38:31] Art Bell:  
 Well said. And we talked about that last half hour as well. And I asked my guests, and I'll ask you. They're doing a lot of recruiting on Twitter, and I wonder if we shouldn't politely ask Twitter and some other social media to stop propagating the damn stuff.
@@ -482,7 +482,13 @@ Heroes rise. Heroes rise from catastrophe, and my thinking is we haven't met tha
 Are you running for office? Give me a name of somebody running currently or not running who is fit or the right person in your view to handle this.
 
 [00:49:41] John Batchelor:  
-There's no one contesting for the presidency right now. No one. Well, other that that that that I that I admire, that I have confidence in for this contest. These are nobody. These are actors. These are actors in a stage drama ongoing. The state takes care of itself.
+There's no one contesting for the presidency right now. No one. Well, other that that that that I that I admire, that I have confidence in for this contest. These are-
+
+[00:49:53] Art Bell:  
+Nobody.
+
+[00:49:54] John Batchelor:  
+These are actors. These are actors in a stage drama ongoing. The state takes care of itself.
 
 [00:50:01] Art Bell:  
 All right, can you stick around a few more minutes, please?
@@ -1672,7 +1678,7 @@ Yes, I'm calling from WQTT 1270 here in Marysville, Ohio.
 That's the way to do it. Thank you,
 
 [01:57:02] Caller 19:  
-And sir, when you go off this evening, one of your proteges I listen to on WTVN 610 talk radio here in Marysville, or actually St. Columbus, with George Noory, so I get the best of both of you.
+And sir, when you go off this evening, one of your proteges I listen to on WTVN 610 radio here in Marysville, or actually it's in Columbus, with George Noory, so I get the best of both of you.
 
 [01:57:19] Art Bell:  
 I see.

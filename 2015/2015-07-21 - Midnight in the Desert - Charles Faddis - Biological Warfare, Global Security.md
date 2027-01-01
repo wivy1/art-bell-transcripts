@@ -104,7 +104,7 @@ It is on.
 Oh man, you should have had that ready to play.
 
 [00:18:19] Caller 1 (Michael):  
-Oh, it's on a video camera from our trip, but I will have it.
+Oh, it's on a video camera from our trip, but I will have it. I can get it to you.
 
 [00:18:24] Art Bell:  
 I'll tell you what. Get it off the camera, put it on audio, and call me back with that.

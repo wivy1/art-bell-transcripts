@@ -521,10 +521,10 @@ Probably something like that. But anyway, it covers approximately the top one si
 Would you drink a big old glass of treated sewage?
 
 [00:36:12] Caller 8:  
-I wouldn't even go swimming. No, no. They say it's quite safe. They suspect that it's viral or bacterial.
+I wouldn't even go swimming. No, no. They say it's quite safe. They suspect that it's viral or bacterial. But they don't know.
 
 [00:36:19] Art Bell:  
-But they don't know. Well, usually the guys who run these sewage treatment plants are the first to deny that it is them, right?
+Well, usually the guys who run these sewage treatment plants are the first to deny that it is them, right?
 
 [00:36:26] Caller 8:  
 Oh, absolutely.
