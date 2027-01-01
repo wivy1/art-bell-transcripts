@@ -2413,7 +2413,7 @@ There was a Cold War on. We didn't want spies copying our goodies, and so you kn
 Sure,
 
 [03:14:45] Stanton Friedman:  
-That Doesn't mean they're alien spacecraft. So I don't know about anything really hot and new? Other than I know when I was down in Brazil and when I was in England and France, that I got asked about Area 51.
+That Doesn't mean they're alien spacecraft. So I don't know about anything really hot and new, other than I know when I was down in Brazil and when I was in England and France, that I got asked about Area 51.
 
 [03:15:01] Art Bell:  
 Sure, I'm sure you did. One more west of the Rockies. You're on the air with Stanton Friedman. Hello,

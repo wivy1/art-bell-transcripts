@@ -434,7 +434,7 @@ But I, you know, I hope I'm making progress. I like to think of myself as a mess
 All right. Souls have seeded Earth in different cycles. What do you think the term "different cycles" is referring to? Cyclic ice ages, cycles of civilization, as in the whole Atlantean business.
 
 [00:41:58] Michael Newton:  
-Well, you know, I've had many clients who've gone back into the Stone Age, and some that have gone back even beyond what we know in terms of fossilized remains, back perhaps as close as 150,000 years. Most of my clients who go back early are somewhere between 20 and 50,000 years old in terms of their experience. So we have cycles on Earth to be sure, but all of the people that I have talked to have been in periods of time that I can definitely use as chronology in terms of what we know as far as human development. Now, I have never had a subject, for example, who's been on Earth 65 million years ago during the dinosaur age? Never,
+Well, you know, I've had many clients who've gone back into the Stone Age, and some that have gone back even beyond what we know in terms of fossilized remains, back perhaps as close as 150,000 years. Most of my clients who go back early are somewhere between 20 and 50,000 years old in terms of their experience. So we have cycles on Earth to be sure, but all of the people that I have talked to have been in periods of time that I can definitely use as chronology in terms of what we know as far as human development. Now, I have never had a subject, for example, who's been on Earth 65 million years ago during the dinosaur age. Never.
 
 [00:42:48] Art Bell:  
 Very interesting.

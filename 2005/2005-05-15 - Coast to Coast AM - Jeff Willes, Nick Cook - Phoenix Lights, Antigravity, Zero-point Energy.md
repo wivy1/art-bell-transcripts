@@ -1831,7 +1831,7 @@ Oh yeah, I mean I've done that, and I wouldn't dream of putting anything in the 
 Right.
 
 [02:51:36] Nick Cook:  
-And I think that what's going to happen is eventually science theory is going to catch up with the hardware and we'll map out what's going on here? But for the moment, we are really, to a very large degree, swimming in the dark.
+And I think that what's going to happen is eventually science theory is going to catch up with the hardware and we'll map out what's going on here. But for the moment, we are really, to a very large degree, swimming in the dark.
 
 [02:51:49] Art Bell:  
 All right. One quick question. I think we have time for. Hello there, West of the Rockies. You're on the air with Nick Cook. Good morning.

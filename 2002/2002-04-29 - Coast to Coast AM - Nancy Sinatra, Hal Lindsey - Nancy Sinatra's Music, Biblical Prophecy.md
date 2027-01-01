@@ -2297,7 +2297,13 @@ Yeah. I mean, their history is certainly older than what Bishop Ussher used to s
 But there are many Christians who believe 6,000 years is it.
 
 [03:47:45] Hal Lindsey:  
-No, there's nothing in the Bible that demands that. There are genealogies, but you know that doesn't necessarily mean there aren't gaps in the tracing of those genealogies? For instance, Jesus is called the son of David. Well, look how many generations are between David and Jesus.
+No, there's nothing in the Bible that-
+
+[03:47:49] Art Bell:  
+Supports that.
+
+[03:47:49] Hal Lindsey:  
+Demands that. There are genealogies, but you know that doesn't necessarily mean there aren't gaps in the tracing of those genealogies. For instance, Jesus is called the son of David. Well, look how many generations are between David and Jesus.
 
 [03:48:10] Art Bell:  
 Indeed. All right, we might have time for one more. First-time caller line, you're on the air with Hal Lindsey. Hello.
