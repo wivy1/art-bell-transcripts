@@ -554,10 +554,10 @@ Okay, well, we were talking about that, and you said you thought the army would 
 Yes, I think that's right.
 
 [00:52:52] Art Bell:  
-Would you think there would be virtually another Saddam? Another? No, no,
+Would you think there would be virtually another Saddam, in other words?
 
-[00:52:57] Andrew Killgore:  
-I don't think so. I think you might have an acceptable regime.
+[00:52:56] Andrew Killgore:  
+No, I- no, I don't think so. I think you might have an acceptable regime.
 
 [00:53:00] Art Bell:  
 Really,

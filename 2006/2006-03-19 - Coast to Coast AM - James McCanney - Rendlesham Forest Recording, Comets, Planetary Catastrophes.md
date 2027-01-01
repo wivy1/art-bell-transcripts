@@ -537,10 +537,10 @@ Just picking up more as you go along the whole area here now.
 Up to seven tenths, or seven, seven units. It's called on the .5 scale. Okay, why don't we do this? Why don't we make a sweep? Here, I got the gloves on now. Let's make a sweep out around the whole area, about ten foot out. Make a perimeter run around it, starting right back here at the corner, back at the first corner where we came in. It's go right back here. Don't let depend on you counting the clicks. Right. Okay, let's. I'm positive it's getting out of. Then I put the light on it and sweep around it. It was
 
 [00:25:44] Rendlesham patrol recording:  
-Flying. Put it on the ground every once in a while. This looks like an abrasion on it.
+Flying. Put it on the ground every once in a while. This looks like an abrasion on the tree.
 
 [00:25:55] Rendlesham patrol recording:  
-Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion point near the center. It is. Landing area. It may be old though. There's some stamp marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it? I don't want to see how carried I'm actually on my ears, but...
+Okay, we'll catch that one way back. It's going around. Hold on, hit it there. I got the interest right over here. It looks like an abrasion pointing into the center. It is. Landing area. It may be old though. There's sap marks or something on it. It's going back around. And... Yeah, this is an awkward thing to use, isn't it? I don't want to see how carried I'm actually on my ears, but...
 
 [00:26:39] Charles Halt (recording):  
 Are we getting any further? I'm going to shut the recorder off until we find something.

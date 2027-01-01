@@ -1505,11 +1505,21 @@ Yeah, what is the question? How does this relate to my guest, sir?
 Well, what I'm saying is, well, you're talking about mind control. As fantastic as it sounds, it's starting to make a little bit of sense to me. I don't know.
 
 [01:09:00] Preston Nichols:  
-This is what a lot of people say because they're completely blind. Completely blind. What's happening? There's a lot going on. Uh huh. In fact,
+This is what a lot of people say, considering-
+
+[01:09:02] Caller 8:  
+I mean, I'm completely blind. Completely blind when I was in Suffolk County.
+
+[01:09:04] Preston Nichols:  
+Considering what's happening, there's a lot going on. Uh huh. In fact,
 
 [01:09:09] Caller 8:  
-We'll fix this. Art was talking about the people just all of a sudden shooting.
+We'll fix this.
 
+[01:09:12] Preston Nichols:  
+Art was talking about the people just all of a sudden shooting.
+
+[01:09:16] Caller 8:  
 It confounds me how I was so blind until I moved out of Suffolk County until I moved off of Long Island really. Now I'm just here.
 
 [01:09:24] Preston Nichols:  
