@@ -914,10 +914,16 @@ That's my choice, Art.
 In other words, if you-
 
 [01:02:05] Courtney Brown:  
-Art and Whitley, listen to this. It- this has had an effect on me. It not only lost my sleep, and it has also affected my whole day. This is not a good day, as far as I'm concerned. But the point is, that is my choice. I am taking responsibility for the fact that some information was slipped to me. The reality is, since it was not something that Farsight actually did, since it was not remote viewing, since it was not something that we actually did, we had no business actually talking about it. We had no business actually even accepting it or mentioning it. It wasn't ours. We made that mistake. I should never. I made the mistake of pressuring Prudence to go on the show and actually talk about it. I made the mistake of actually.
+Art and Whitley, listen to this. It- this has had an effect on me. It not only lost my sleep, and it has also affected my whole day. This is not a good day, as far as I'm concerned. But the point is, that is my choice. I am taking responsibility for the fact that some information was slipped to me. The reality is, since it was not something that Farsight actually did, since it was not remote viewing, since it was not something that we actually did, we had no business actually talking about it. We had no business actually even accepting it or mentioning it. It wasn't ours. We made that mistake. I should never. I made the mistake of pressuring Prudence to go on the show and actually talk about it. I made the mistake of actually-
 
 [01:02:48] Art Bell:  
-Courtney, you got evidence. We've got evidence from this astronomer. Courtney,
+Courtney, Courtney, you- you sup-
+
+[01:02:49] Courtney Brown:  
+calling you and saying, "[inaudible] got evidence. We've got evidence from this astronomer."
+
+[01:02:52] Art Bell:  
+Courtney, you-
 
 [01:02:52] Courtney Brown:  
 I accept that responsibility.
