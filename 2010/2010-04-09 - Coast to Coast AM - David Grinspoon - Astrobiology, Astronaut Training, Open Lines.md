@@ -220,13 +220,13 @@ Yeah, no, it's true. You know, there's no ironclad argument for the safety of th
 Oh yes.
 
 [00:39:11] David Grinspoon:  
-And there's that great speech about if you humans continue your warlike ways, then we will reduce your planet to a burnt out cinder. You know, it's like those guys could be out there, but you know, the counter argument to that is well, it's too late if we're really worried about that because of course we've already made our presence known with our radios, our careless leaking of our radio signals and our TV broadcasts. You know, so we really can't. It's too late to completely hide ourselves from the universe. Now, you know, whether that means we should be screaming out there in the jungle in the middle of the night is an interesting question. It comes down to you know what your view of the universe is. Is it basically hostile or is it basically friendly? And you know I tend to think that it's maybe I'm just a naive optimistic scientist, but I tend to think that really advanced civilizations out there civilizations will be sort of morally advanced as well as technically advanced. That will be how they've managed to survive so long, and that they may even have something to teach us about survival that we may need to pay-
+And there's that great speech about if you humans continue your warlike ways, then we will reduce your planet to a burnt out cinder. You know, it's like those guys could be out there, but you know, the counter argument to that is well, it's too late if we're really worried about that because of course we've already made our presence known with our radios, our careless leaking of our radio signals and our TV broadcasts. You know, so we really can't. It's too late to completely hide ourselves from the universe. Now, you know, whether that means we should be screaming out there in the jungle in the middle of the night is an interesting question. It comes down to you know what your view of the universe is. Is it basically hostile or is it basically friendly? And you know I tend to think that it's maybe I'm just a naive optimistic scientist, but I tend to think that really advanced civilizations out there civilizations will be sort of morally advanced as well as technically advanced. That will be how they've managed to survive so long, and that they may even have something to teach us about survival that we-
 
 [00:40:25] Art Bell:  
 All right, all right. Doctor, break-
 
 [00:40:26] David Grinspoon:  
-attention to.
+we maybe should pay attention to.
 
 [00:40:27] Art Bell:  
 Break point. We've got a break right here. Hold tight, Dave. Look, you know, if aliens are deciding whether or not to squish us based on watching our television, I say to you, prepare to be squished. From Manila in the Philippines, I'm Art Bell. We own the night. We own the night.

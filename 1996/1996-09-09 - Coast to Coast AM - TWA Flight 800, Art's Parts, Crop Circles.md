@@ -3111,10 +3111,10 @@ What do you mean they suck up to Hollywood? There's a lot of people in Hollywood
 One of the theme songs the Democratic National Convention was the stupid Macarena song. Do you know what that song's about? It's about some girl that wants to cheat on her boyfriend, although he's gone away to war or whatever. I mean, the whole party is founded in like immorality.
 
 [02:32:58] Caller 32 (Socialist from Kansas City):  
-Dad, I don't know. I don't even know what you're talking about.
+Dad, I don't know. I don't even know what you're talking about. You aren't talking about the Democratic Party, surely.
 
-[02:33:02] Caller 33 (Ben):  
-You aren't talking about the Democrats. Here's one thing for you. Why don't you try reading a little bit more? Keep yourself informed. Try listening less.
+[02:33:04] Caller 33 (Ben):  
+Here's one thing for you. Why don't you try reading a little bit more? Keep yourself informed. Try listening less to the liberal media who sits up there and spouts things so that people-
 
 [02:33:09] Caller 32 (Socialist from Kansas City):  
 So now it's going to turn into a personal attack. I thought we were talking about government. I'm going to tell you what what government will do. You know, one thing. Government stopped the Nazis. It stopped the communists. It.

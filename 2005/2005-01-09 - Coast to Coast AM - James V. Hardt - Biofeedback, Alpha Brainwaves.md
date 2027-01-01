@@ -1442,7 +1442,7 @@ You know that, but you don't need statistics if you see a big enough, you know, 
 Okay.
 
 [01:14:30] James V. Hardt:  
-And as people get older, their blood vessels become -
+And as people get older, their blood vessels become constricted -
 
 [01:14:32] Art Bell:  
 Constricted, yes.
@@ -1817,7 +1817,7 @@ And during no alpha activity whatsoever, what is the feedback?
 If there's no alpha, then there's no feedback.
 
 [01:33:09] Art Bell:  
-No feedback at all, just dead silence.
+No feedback at all, just dead silence?
 
 [01:33:11] James V. Hardt:  
 Yeah. Well, there's what we call a resting level of the tones, because if it went from total quiet to sound, it would startle people. So when it drops down, there's kind of like a resting level.

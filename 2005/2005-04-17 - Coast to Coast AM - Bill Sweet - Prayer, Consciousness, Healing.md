@@ -1068,10 +1068,10 @@ And that sort of makes you maybe a little unstable psychologically.
 All right, maybe. So these two men moved from the Chicago area to Oregon, and you said that some others followed. That sort of makes it sound a little bit like it might be cultish. Is that an unfair word to use in this case, or are there tinges of truth to that?
 
 [01:46:33] Bill Sweet:  
-Well, it isn't everything subjective and a matter of interpretation.
+Well, isn't everything subjective and a matter of interpretation? The facts of the matter, the fact of the matter is-
 
 [01:46:38] Art Bell:  
-Yes, the matter. The matter. Your opinion.
+Yes, and I'm asking for your opinion.
 
 [01:46:42] Bill Sweet:  
 I would say that they had some people that wanted to, you know, run the Spindrift office and participate in the experiments and help with the publicity. I think anything can be interpreted anyway. I don't see it that way, but people have seen it that way. Because you know, we can. It's just like the brain scan surgery. The brain scan research is going on today. It shows that spirituality may be an illusion in the brain, or spirituality actually may be something that's beneficial to mankind, and there's a reason for it. If you're the skeptic, you take the first view. If you're the believer, you take the second view. So things can be viewed different ways. I would say that it would have been nice if we probably had some more normal experiences at Spindrift rather than all these abnormal and paranormal things happening all the time.

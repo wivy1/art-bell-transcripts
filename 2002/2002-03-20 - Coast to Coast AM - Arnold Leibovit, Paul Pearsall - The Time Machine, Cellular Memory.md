@@ -815,7 +815,7 @@ Oh, that's for sure. Yeah,
 But certainly, at least in a sense, yes, sure. Well,
 
 [00:58:51] Paul Pearsall:  
-It's a continuation, and from a Hawaiian point, they have a word called lōkahi. We are all connected, and as you'll hear tonight, these transplant stories, in some ways, Art. I'm sorry, I published them because some of them are so dramatic, and we'll tell some of them tonight. Okay, that they cause what we call in Hawaii chicken skin. You're just pleasure yourself to get the goosebumps. But
+It's a continuation, and from a Hawaiian point, they have a word called lōkahi. We are all connected, and as you'll hear tonight, these transplant stories, in some ways, Art. I'm sorry, I published them because some of them are so dramatic, and we'll tell some of them tonight. Okay, that they cause what we call in Hawaii chicken skin. You're - just cause yourself to get goosebumps. But
 
 [00:59:11] Art Bell:  
 Well, I know, but it's the only way we're ever really going to understand more about the nature of ourselves, the real nature of ourselves, there's just not enough people looking at these questions.
@@ -1867,13 +1867,13 @@ Yeah, and can you hear the energy he felt from that accident?
 Yes.
 
 [02:11:47] Paul Pearsall:  
-Hear the transplantation seems to be of the event. There is a new energy. He said, "I felt like a 19-year-old again." Got the age right, by the way, by coincidence. I'm sure I got a strong young man's heart, got a woman, because sometimes I can feel like a roar or a surging power coming right at me. Remember the train?
+Hear the transplantation seems to be of the event. "There is a new energy in me," he said. "I felt like a 19-year-old again." Got the age right, by the way, by coincidence. "I'm sure I got a strong young man's heart" - got a woman's - "because sometimes I can feel like a roar or a surging power coming right at me." Remember the train?
 
 [02:12:05] Art Bell:  
 Oh yes.
 
 [02:12:06] Paul Pearsall:  
-I think he was probably a truck driver or something. He was probably hit by a big semi that just smashed him to smithereens.
+"I think he was probably a truck driver or something. He was probably hit by a big semi that just smashed him to smithereens."
 
 [02:12:12] Art Bell:  
 Wow.
@@ -1903,25 +1903,25 @@ This is a 35-year-old female heart transplant recipient. Her donor, unknown to h
 Yes.
 
 [02:13:05] Paul Pearsall:  
-Here's what she said. I never really was all that interested in sex.
+Here's what she said: "I never really was all that interested in sex."
 
 [02:13:09] Art Bell:  
 Yeah.
 
 [02:13:09] Paul Pearsall:  
-I never really thought much about it. Don't get me wrong. My husband and I had a great sex life, but wasn't a very big deal. Now I tire my husband out. I want sex every night, and I masturbate two or three times a day. Sometimes.
+"I never really thought much about it. Don't get me wrong. My husband and I had a great sex life, but wasn't a very big deal. Now I tire my husband out. I want sex every night, and I masturbate two or three times a day sometimes."
 
 [02:13:21] Art Bell:  
 Oh.
 
 [02:13:21] Paul Pearsall:  
-I used to hate X-rated videos, but now I love them.
+"I used to hate X-rated videos, but now I love them."
 
 [02:13:24] Art Bell:  
 Oh.
 
 [02:13:24] Paul Pearsall:  
-I feel like a slut sometimes, and I don't. I do stripteases for my husband when I'm in the mood. I would never have done that before. I'm almost ashamed to tell you. When I told my psychiatrist about this, he said it was a reaction to my drugs, and I needed help. Then I found out that my donor was a young college girl who used to work as a topless dancer. She was also a prostitute.
+"I feel like a slut sometimes, and I don't. I do stripteases for my husband when I'm in the mood. I would never have done that before. I'm almost ashamed to tell you. When I told my psychiatrist about this, he said it was a reaction to my drugs, and I needed help. Then I found out that my donor was a young college girl who used to work as a topless dancer. She was also a prostitute."
 
 [02:13:41] Art Bell:  
 I would imagine the husband, if he heard advice like that, pull her out of therapy so fast.
@@ -2033,7 +2033,7 @@ They mentally lock it out?
 [02:18:28] Paul Pearsall:  
 Yeah, you know, it's mechanical. It's a coincidence. It might happen, but everybody knows if you put a heart cell, no other cell in the body but the heart, in a petri dish, in a medium, and then you take a cell from someone else's heart and put that cell in there, they will fall into sync.
 
-Are you referring to the hundredth monkey phenomenon?
+You've heard of the hundredth monkey phenomenon?
 
 [02:18:45] Art Bell:  
 Oh yes,

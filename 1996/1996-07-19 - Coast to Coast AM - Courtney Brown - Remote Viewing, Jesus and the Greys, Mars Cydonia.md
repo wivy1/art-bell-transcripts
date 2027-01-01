@@ -402,7 +402,7 @@ You, you, before we get away from the military aspect,
 Right?
 
 [00:51:31] Art Bell:  
-I know that you don't want to discuss other people, and I don't think we need to. But I did interview Major Ed Dames, who was involved in the military program, and is now out. Has formed a company called SciTech, and he's what he said to me was very interesting. He said when we were doing the military remote viewing, we were concentrating on very specific espionage-related military targets. It was very, very disciplined. And but a funny thing happened along the way. We began to see some other things. For example, he said we saw looking into the future, we saw babies dying. Now we didn't pay attention to it. We it was seen, it was noted, and it was dismissed because it was not of interest to the military. And then he expanded on that after he left the military, and he has since gone back and done more work in that area, but would you expect that would be true? That a lot of the military people saw things that they simply dismissed. They they simply erased as part of the discipline to get to the target they were after. Yes.
+I know that you don't want to discuss other people, and I don't think we need to. But I did interview Major Ed Dames, who was involved in the military program, and is now out. Has formed a company called SciTech, and he's what he said to me was very interesting. He said, "When we were doing the military remote viewing, we were concentrating on very specific espionage-related military targets. It was very, very disciplined. And but a funny thing happened along the way. We began to see some other things." For example, he said, "We saw, looking into the future, we saw babies dying. Now we didn't pay attention to it. We it was seen, it was noted, and it was dismissed because it was not of interest to the military." And then he expanded on that after he left the military, and he has since gone back and done more work in that area, but would you expect that would be true? That a lot of the military people saw things that they simply dismissed. They they simply erased as part of the discipline to get to the target they were after. Yes.
 
 [00:52:47] Courtney Brown:  
 Yeah. Well, actually, the story that you just said is very interesting, and it literally every single one of the military remote viewers have their special mark in history with regard to this whole thing. And the story that you just said is very interesting because that is exactly what occurred. Many things were happening in the sessions when they were doing it, and things were being observed that they didn't know how to find how to play. For example, they would, for example, be trying to locate Abu Nidal, a terrorist.
@@ -1784,7 +1784,13 @@ Okay.
 And so you know, a tunnel is made. Train tracks are put in through it. I mean, passing in and out with advanced ships may be okay for the Martians, but when it gets to humans, putting people in and out on a processing center, immigration processing center, we're going to want tunnels and you know can you know vehicles that can go in and out normally.
 
 [02:46:52] Art Bell:  
-Okay, since time is short, I want to ask. I've had Graham Hancock on my program, Richard Hoagland on my program, and countless others who would tend to verify a great deal of what you're saying. So I've got to ask you about the pyramids. Wait, wait, wait now, wait now. The pyramids on Mars, the face on Mars, and what we have at Giza, and how it relates to what you've been telling us, if it does.
+Okay, since time is short, I want to ask. I've had Graham Hancock on my program, Richard Hoagland on my program, and countless others who would tend to verify a great deal of what you're saying. So I've got to ask you about the pyramids.
+
+[02:47:09] Courtney Brown:  
+The Cydonia complex.
+
+[02:47:10] Art Bell:  
+Wait, wait, wait now, wait now. The pyramids on Mars, the face on Mars, and what we have at Giza, and how it relates to what you've been telling us, if it does.
 
 [02:47:20] Courtney Brown:  
 Well, the Martian Cydonia complex, where the pyramid is, as well as the face and so on like that. Those are clearly the ruins of an ancient Martian city. We send people there all the time. It's one of our favorite spots to send people because it's such a clear target. We send them back in time to the time when that place was actually active, and in fact, you see people running around, people doing things that you can actually see the city in dismay when a volcano erupts nearby and

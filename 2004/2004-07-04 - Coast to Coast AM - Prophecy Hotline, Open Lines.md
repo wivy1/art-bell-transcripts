@@ -3034,10 +3034,10 @@ Oh, gigantic. Yes, it seems somewhat unlikely given today's atmosphere, but
 I would think so too. But I would suspect that I mean we've got extremists in other religions. There might be the situation. Given, you know, given the issues we've got going on with the world situation, with the war and everything, that perhaps that might also be maybe a backlash.
 
 [02:37:40] Art Bell:  
-Yeah, I can see it. Maybe, as a result of a
+Yeah, I can see it. Maybe.
 
 [02:37:42] Caller 39:  
-Backlash.
+A result of a backlash.
 
 [02:37:43] Art Bell:  
 Well, I guess I can't say I can see it, but I could see how somebody, for example, could introduce such an idea. So we'll put it down, see what happens.

@@ -2029,7 +2029,13 @@ Is it really?
 Yes, it's terrible. When we are Christian bashing is allowed across the country, far and wide. Christian bashing is perfectly legitimate.
 
 [01:19:10] Art Bell:  
-But people, but see, yes, to be honest with you, yes, Christian bashing. I mean, the Jews can be bashed and are. Every religion on earth is bashed in America. Yes, it is. See, there's a different way of looking at it, and that is we have freedom of speech, right? We have freedom to say things that might be disagreeable to other people. We have that freedom.
+But people, but see, yes, to be honest with you, yes, Christian bashing. I mean, the Jews can be bashed and are. Every religion on earth is bashed.
+
+[01:19:21] Caller 28 (Randy):  
+Not in America.
+
+[01:19:23] Art Bell:  
+Yes, it is. See, there's a different way of looking at it, and that is we have freedom of speech, right? We have freedom to say things that might be disagreeable to other people. We have that freedom.
 
 [01:19:36] Caller 28 (Randy):  
 Not exactly, Art.

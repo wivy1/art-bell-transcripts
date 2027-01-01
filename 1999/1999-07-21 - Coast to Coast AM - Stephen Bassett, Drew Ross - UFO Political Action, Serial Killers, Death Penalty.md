@@ -1349,7 +1349,7 @@ In some ways, yes.
 How so?
 
 [02:16:29] Drew Ross:  
-A lot of crimes, as we talked about earlier, are committed by someone who knows a person and involves marital or arguments between sexual partners or friends or gambling or drug deals, etc. What you're talking about is a crime that, as far as we know, is committed on the basis of the membership of a group, a person who hates a different group and who selects this person out entirely because of that
+A lot of crimes, as we talked about earlier, are committed by someone who knows a person and involves marital or arguments between sexual partners or friends or gambling or drug deals, etc. What you're talking about is a crime that, as far as we know, is committed on the basis of the membership of a group, a person who hates a different group and who selects this person out entirely because of that membership.
 
 [02:17:02] Art Bell:  
 Right. Color, skin, religion, whatever.

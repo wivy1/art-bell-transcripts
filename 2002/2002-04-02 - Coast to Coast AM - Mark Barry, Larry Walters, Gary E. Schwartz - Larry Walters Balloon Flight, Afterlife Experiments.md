@@ -2088,7 +2088,7 @@ Last February 11th, little over a year ago, Susy Smith died. Now, Susy Smith was
 Oh.
 
 [01:59:23] Gary E. Schwartz:  
-And also, she describes what she sees happening in the future in my life.
+And also, she describes what she sees happening in the future in my life within the next day.
 
 [01:59:30] Art Bell:  
 All right. So then, obviously, the first important piece of information is they can see us.

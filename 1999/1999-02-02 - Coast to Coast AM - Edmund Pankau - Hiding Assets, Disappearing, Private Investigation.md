@@ -2567,7 +2567,7 @@ Well, that could be done, but again, there's today with the wonderful electronic
 That alone is Wildcard line. You're on the air with Ed Pankau. Hello.
 
 [02:04:34] Caller 17:  
-Oh, oh hi. Let's see. How about if you had a relative who passed away and may have left stocks or money in bank accounts or some real estate in foreign countries or maybe in some of these offshore trusts that the IRS can get a hold of? And then how would you find such assets? Say if they're in the Bahamas or Japan or elsewhere.
+Oh, oh hi. Let's see. How about if you had a relative who passed away and may have left stocks or money in bank accounts or some real estate in foreign countries or maybe in some of these offshore trusts that the IRS can get a hold of? And then how would you find such assets? Say if they're in the Bahamas or Japan or Delaware.
 
 [02:04:58] Edmund Pankau:  
 Well, the first thing you do is go through their house with a fine tooth comb from attic to basement and get every piece of paper, every envelope, every letter, every document, and you may find something that indicates a place. Another thing you do is either get their passport or request under Freedom of Information Act, since they're a relative, a copy of the passport or the foreign travel to see what country they went to. Then you order a credit report on the deceased and see what inquiries and what other accounts did they have. And piece by piece, you pull together what they had, where they went, what they did. And you know this is something that's more sophisticated than the average person can usually do, especially if they've worked at doing this. But that's why I make the big bucks. I do that for a living.
