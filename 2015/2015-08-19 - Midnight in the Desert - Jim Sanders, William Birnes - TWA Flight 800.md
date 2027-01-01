@@ -65,7 +65,7 @@ This person who shot the video was-it was a beautiful night. The sun was setting
 Right.
 
 [00:10:04] William Birnes:  
-And he focuses the camera on that, and he even says it looks like a rocket. And he and his friend are looking at this thing, and then there's an explosion in the distance. And the FBI sees that video, took it from this person, locked it away for 19 years, and it was Jim's ability to wind his way through the system of Freedom of Information Act and mandatory disclosures that eventually pried that video out from the government, and it's sitting right here, and it's declassified.
+And he focuses the camera on that, and he even says it looks like a rocket. And he and his friend are looking at this thing, and then there's an explosion in the distance. And the FBI seized that video, took it from this person, locked it away for 19 years, and it was Jim's ability to wind his way through the system of Freedom of Information Act and mandatory disclosures that eventually pried that video out from the government, and it's sitting right here, and it's declassified.
 
 [00:10:37] Jim Sanders:  
 Yeah.
@@ -404,7 +404,7 @@ I don't think they were supposed to be notified, actually, when you think about 
 Okay. All right. I saw the. Actually, I've seen any number of programs in which they explain standing usually in the center or what's left of the center fuel tank, exactly what happened with some a couple of wires. They say delivering some sort of voltage to you know the fuel that was remaining in there. There was residual amount of fuel, so it really made a big bang. That's their excuse of what happened, right?
 
 [00:32:20] Jim Sanders:  
-And there's not one shred of evidence backing that up. If you read their documentation, the final report in particular, they will say, "Well, if we had found this part, we would be able to prove this, and if we had found that part, we would be able to prove that." And they keep doing that for a while. Then they go, "Therefore, with the evidence we just presented, we declare it to be yeah." And it's
+And there's not one shred of evidence backing that up. If you read their documentation, the final report in particular, they will say, "Well, if we had found this part, we would be able to prove this, and if we had found that part, we would be able to prove that." And they keep doing that for a while. Then they go, "Therefore, with the evidence we just presented, we declare it to be..." Yeah. And it's just total nonsense.
 
 [00:32:40] William Birnes:  
 Yeah. They never found the wires. They never found the wires at all. In fact, years later, we were doing an episode of UFO Hunters out in New Mexico, and there, before the hangar where we were filming, was a 747. Why is a 747 at this old airfield, so there was an engineer there, and I asked him, "What are you doing?" He says, "Well, this is the test. This is one of the test craft for figuring out how the center wing tank blew up on Flight 800."
@@ -506,7 +506,7 @@ There was.
 What was it?
 
 [00:43:02] Jim Sanders:  
-And it was a red residue, and it was from. It took me months after, and I just need to say this, you know, preface this. It took me about six months after the article came out on March 10th, 1997, before I actually knew it was from a thermite warhead. A missile scientist who knew about warheads because he worked on them was the one that he actually called up a lawyer friend of mine. I go to Virginia Beach, Virginia. I sit down and talk to him, and he says, "Sanders, what you got here is a thermite warhead on top of a solid fuel missile. So you're right; it's consistent with solid fuel, but it's 100% consistent with a thermite warhead, and that happens to be unique to the United States Navy in 1996. Nobody else had one. Nobody else could have fired one.
+And it was a red residue, and it was from. It took me months after, and I just need to say this, you know, preface this. It took me about six months after the article came out on March 10th, 1997, before I actually knew it was from a thermite warhead. A missile scientist who knew about warheads because he worked on them was the one that he actually called up a lawyer friend of mine. I go to Virginia Beach, Virginia. I sit down and talk to him, and he says, "Sanders, what you got here is a thermite warhead on top of a solid fuel missile. So you're right; it's consistent with solid fuel, but it's 100% consistent with a thermite warhead." And that happens to be unique to the United States Navy in 1996. Nobody else had one. Nobody else could have fired one.
 
 [00:43:50] Art Bell:  
 Okay. Well, there would have been a unique chemical signature, right?
@@ -863,7 +863,7 @@ Oh yeah.
 If true, the judge ought to be disbarred. There's no way to lose that appeal if what he said is true.
 
 [00:59:52] Jim Sanders:  
-Yeah, it was appealed to the Second Circuit, and amazingly, Judge Sotomayor, before she was in the Supreme Court, Was the only actual member of the Second Circuit there? The other couple retired old guys who were there, and they altered the transcript of the trial.
+Yeah, it was appealed to the Second Circuit, and amazingly, Judge Sotomayor, before she was in the Supreme Court, was the only actual member of the Second Circuit there. The other couple retired old guys who were there, and they altered the transcript of the trial.
 
 [01:00:12] Art Bell:  
 What?
