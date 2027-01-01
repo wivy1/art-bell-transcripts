@@ -352,7 +352,7 @@ Anywhere from private residences to cemeteries to prisons to morticians' homes. 
 Well, we go to locations that we that have reported haunting or ghost activity, and those are the places that we seek out to go and record. You and you can record any time of the day. It can be daylight and get phenomenal voices.
 
 [00:43:11] Art Bell:  
-Right. Another thing that I'd like to urge the audience to do is try it yourself. Whether it's digital or whether it's tape, it doesn't matter. Give this a try yourself. So many people in the audience over the years have taken my challenge up or your challenge and have gone out themselves, and I get these emails back. Oh my God! I tried it and I got it. I really got something. So-
+Right. Another thing that I'd like to urge the audience to do is try it yourself. Whether it's digital or whether it's tape, it doesn't matter. Give this a try yourself. So many people in the audience over the years have taken my challenge up or your challenge and have gone out themselves, and I get these emails back: "Oh my God! I tried it and I got it. I really got something." So-
 
 [00:43:36] Barbara McBeath:  
 Yeah, it-
@@ -804,7 +804,7 @@ It is a very good day to you all from here in Manila. To the north of us, a stor
 [01:16:49] Art Bell:  
 Very interesting, Dwayne. No, not Dwayne. Excuse me, Dennis in Detroit, Michigan.
 
-Now, 99.9% of the fast blasts I'm getting are commenting on what's being said by these entities and/or the GIS or whatever. But Dennis in Detroit is angry, and what he says is pure BS. Now, I'll tell you something. A lot of times, when people are frightened, they get angry, and their reaction to fright, their reaction to being scared, is to simply get angry. It's a defense mechanism. It happens many times when we're discussing. I've noticed that it's an interesting psychology when we're discussing, we're hearing very frightening things on the radio. Some reactions are like that. They're just anger, and that's that is, I believe, some kind of defense mechanism. At any rate, I'm going to now play number six again. We didn't get an opportunity to repeat it, so here it is.
+Now, 99.9% of the fast blasts I'm getting are commenting on what's being said by these entities and/or the GIS or whatever. But Dennis in Detroit is angry, and what he says is, "Pure BS." Now, I'll tell you something. A lot of times, when people are frightened, they get angry, and their reaction to fright, their reaction to being scared, is to simply get angry. It's a defense mechanism. It happens many times when we're discussing. I've noticed that it's an interesting psychology when we're discussing, we're hearing very frightening things on the radio. Some reactions are like that. They're just anger, and that's that is, I believe, some kind of defense mechanism. At any rate, I'm going to now play number six again. We didn't get an opportunity to repeat it, so here it is.
 
 [01:17:54] Jenny Nielsen (recording):  
 Did you just pull the blanket?
@@ -918,7 +918,7 @@ Dot com, and there people can hear many, many, many of these. Many of them done 
 Yes, and but I wanted to mention on these two that we played from the cemetery, just to talk about the difference in quality, both of those were recorded on microcassette recorders, and you can hear the noise in it so loud, and the digital ones are so much clearer. It's just unbelievable in the quality and the difference.
 
 [01:22:50] Art Bell:  
-There's no question about it. Now, I gave you the reaction of a guy from Detroit. He was angry. All he said was pure BS, and he spelled it out all the way. I just obviously won't repeat it here. You get a lot of email, Barbara. How many of them are respond with anger?
+There's no question about it. Now, I gave you the reaction of a guy from Detroit. He was angry. All he said was "pure BS," and he spelled it out all the way. I just obviously won't repeat it here. You get a lot of email, Barbara. How many of them are respond with anger?
 
 [01:23:08] Barbara McBeath:  
 Maybe 2%. Most are very positive. Know, and it's all right for people to be angry. I understand people's fear about this subject. I've got relatives; they won't even listen to the show because it scares them. So I understand people's fear about it. But

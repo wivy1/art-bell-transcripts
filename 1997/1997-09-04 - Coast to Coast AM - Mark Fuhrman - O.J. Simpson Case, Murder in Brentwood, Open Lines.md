@@ -2123,7 +2123,7 @@ I don't think so. I think she met him with friends.
 Well, then I have forgotten it.
 
 [03:26:51] Caller 12 (Dave):  
-Anyway, the only other thing is I wanted to bring up this issue about you got a call the other day, not a call fax, from somebody that worked at Area 51.
+Anyway, the only other thing is I wanted to bring up this issue about you got a call the other day - not a call, a fax - from somebody that worked at Area 51.
 
 [03:27:03] Art Bell:  
 Yes, and you know what? I've had a series now of three calls from this person, and not once has it been a live person. Each time it has been some sort of messaging service, and each time he has said, "Well, I cannot speak yet. I'll call you at such and such a time," and then I get another recording.
