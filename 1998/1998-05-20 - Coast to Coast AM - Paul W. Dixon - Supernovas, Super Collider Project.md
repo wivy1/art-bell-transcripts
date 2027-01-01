@@ -953,10 +953,10 @@ A supernova, which again would certainly quickly vaporize our planet, no problem
 That's correct.
 
 [01:33:06] Art Bell:  
-And this could occur with a small miscalculation, and it could occur, according to what you're saying, oh say perhaps within the year.
+And this could occur with a small miscalculation, and it could occur, according to what you're saying, oh say perhaps within the year?
 
 [01:33:14] Paul W. Dixon:  
-Within the year, right? In the sense that the new Fermilab Bevatron will be coming online, I believe, early in '99.
+Within the year, right. In the sense that the new Fermilab Bevatron will be coming online, I believe, early in '99.
 
 [01:33:24] Art Bell:  
 How many scientists join you in this concern?

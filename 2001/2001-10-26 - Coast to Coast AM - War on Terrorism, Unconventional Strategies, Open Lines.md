@@ -31,7 +31,7 @@ Yeah, but again, define nuke them all.
 Well, just kill everything there is.
 
 [00:13:25] Art Bell:  
-Everything there is.
+Everything there is?
 
 [00:13:26] Caller 1 (Mike):  
 Yeah.
@@ -46,7 +46,13 @@ Definitely.
 Oh, definitely Iraq.
 
 [00:13:33] Caller 1 (Mike):  
-Definitely, all of them. Afghanistan, Lebanon, everybody.
+Definitely, all of them.
+
+[00:13:34] Art Bell:  
+Afghanistan?
+
+[00:13:35] Caller 1 (Mike):  
+Afghanistan, Lebanon, everybody.
 
 [00:13:37] Art Bell:  
 Oh, Lebanon too. Lebanon too. That
