@@ -68,7 +68,7 @@ Right.
 There's motive,
 
 [00:06:36] Candice DeLong:  
-Profit. Yes,
+Revenge, profit. Yes,
 
 [00:06:37] Art Bell:  
 Motive.
@@ -86,7 +86,7 @@ Correct. Serial killers are smarter than the average bear, and this guy's smart.
 Yeah.
 
 [00:07:08] Candice DeLong:  
-This guy does not want to be caught, and he's going to. He's taking pretty good precautions to see to it that he's able to escape after he does his thing after his shooting, and he has no interest in being caught.
+This guy does not want to be caught, and he's going to- he's taking pretty good precautions to see to it that he's able to escape after he does his thing after his shooting, and he has no interest in being caught.
 
 [00:07:23] Art Bell:  
 He left this tarot card with the words, "Dear policeman, I am God," and you know, as you're doing a profile, when you if you get something like that, and by the way, the I should say that the police chief there was pretty angry about that, and I know that a lot of times they don't like to reveal all the details of crime, so that if you actually do get a suspect, you can confirm something the general public doesn't know.
@@ -401,7 +401,7 @@ Yes, for days that was the report now? I am not privy to inside information. Peo
 You probably have people you can talk to.
 
 [00:27:10] Candice DeLong:  
-Well, actually, they're not. They'd be in violation of the law if they were to tell me anything, and if I were to use it, well, I'd be exposing them, wouldn't I? So that's certainly not something I would do. And I don't have the information. However, when a crime like this happens, a very high media case, high profile, there's not a lot of accurate information out there, and you're getting a lot of reports coming in. We don't even know for sure about the white van. Someone says they saw this white panel truck.
+Well, actually, they're not. They'd be in violation of the law if they were to tell me anything, and if I were to use it, well, I'd be exposing them, wouldn't I? So that's certainly not something I would do. And I don't have the information. However, when a crime like this happens, a very high media case, high profile, there's not a lot of accurate information out there, and you're getting a lot of reports coming in. We don't even know for sure about the white van. Someone says they saw this white panel truck speeding.
 
 [00:27:41] Art Bell:  
 Actually, they're beginning to rule that out tonight. They're saying that they actually believe they've interviewed the person who was in that vehicle.

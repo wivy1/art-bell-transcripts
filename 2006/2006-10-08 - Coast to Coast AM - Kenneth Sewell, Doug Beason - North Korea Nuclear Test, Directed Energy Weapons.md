@@ -190,7 +190,7 @@ As leverage, right?
 Ah.
 
 [00:29:12] Kenneth Sewell:  
-You know.
+You know, politics are politics.
 
 [00:29:13] Art Bell:  
 Yeah, that's entirely it's entirely possible. It's entirely possible. And again, putting you in the on the hot spot here, if our president was presented with a deal of that sort, if you were president and the Chinese said, "All right, look, we're with you basically on North Korea. We'll help you if you want to do a blockade. We'll live with that. But we want Taiwan, and we want you to sit back while we take it." What would you say?
@@ -208,7 +208,7 @@ Right now, I think that should be the first thing he orders. I, you know, I woul
 So unilateral action right now.
 
 [00:30:37] Kenneth Sewell:  
-These you know these things don't happen overnight. It takes time to move ships and materials and men into place. But tomorrow, people should be moving.
+These you know these things don't happen overnight. It takes time to move ships and materials and men into place. But tomorrow, people should be moving. He should start getting ready.
 
 [00:30:46] Art Bell:  
 Kenneth, here's another question for you. What you're talking about is a fairly massive, probably naval air force kind of operation to conduct a blockade of that sort. We're stretched a little bit thin right now with what's happening in Iraq and elsewhere in the world. Is it your view? And again, please don't give out anything you ought not give out. But are we strong enough right now to do what you just suggested we should do?
