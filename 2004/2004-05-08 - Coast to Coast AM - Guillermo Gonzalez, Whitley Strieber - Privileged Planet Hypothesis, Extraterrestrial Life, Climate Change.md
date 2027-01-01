@@ -2004,7 +2004,7 @@ And some of them become much stronger and strengthened.
 That's true. That's very, very true.
 
 [02:21:28] Guillermo Gonzalez:  
-Like for example, the heliocentric model of the solar system has only been getting stronger as we have accumulated more evidence that the Earth orbits around the sun. Now that's a trivial example, but there are other examples where theories are getting stronger. The Big Bang theory is getting stronger with time, and it has no competitors today. I mean, ever since the steady state theory was dead, it may be overturned tomorrow. But it's only getting stronger as new evidence.
+Like for example, the heliocentric model of the solar system has only been getting stronger as we have accumulated more evidence that the Earth orbits around the sun. Now that's a trivial example, but there are other examples where theories are getting stronger. The Big Bang theory is getting stronger with time, and it has no competitors today, I mean, ever since the steady state theory was dead. It may be overturned tomorrow, but it's only getting stronger as new evidence.
 
 [02:21:54] Caller 5:  
 And please, I'm not trying to challenge you in a negative way. I just I find your argument very compelling and very interesting, and I want to read your book.
