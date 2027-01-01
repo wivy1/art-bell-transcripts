@@ -389,7 +389,13 @@ However, you do that, taking away their oil revenue would be a huge benefit.
 Okay. Wow, it's a wow. The whole thing is a wow. ISIS is a wow. I've been going nuts now for months, wanting to talk about this phenomenon called ISIS. And tonight we're going to do that. How? I guess my first question to you, Charles, would be: How did ISIS get so big when apparently we weren't watching?
 
 [00:39:30] Charles Faddis:  
-Well, I mean, there are a couple of there are at least two sides to that. I mean, one is what's driving the growth of ISIS, and the other is the issue of are we collecting enough intelligence and are we getting the picture that we need? I mean. So you know, just as kind of a preamble on both, we're not collecting the intelligence that we need. So we weren't looking. Well, we were looking, but not looking closely enough, not looking frequently enough, not looking intensely enough. Whatever, however you want to characterize that, clearly not collecting the information we needed to collect. But then there's another side to this, which is their capacity to grow is driven by fundamental issues in Iraq and Syria, and also by American policy. I mean, they're growing out of this. This thing that we call ISIS is growing out of fissures in Iraq, which is kind of an artificial country, and basically out of the Shia-Sunni divide.
+Well, I mean, there are a couple of there are at least two sides to that. I mean, one is what's driving the growth of ISIS, and the other is the issue of are we collecting enough intelligence and are we getting the picture that we need? I mean. So you know, just as kind of a preamble on both, we're not collecting the intelligence that we need.
+
+[00:39:57] Art Bell:  
+So we weren't looking.
+
+[00:39:59] Charles Faddis:  
+Well, we were looking, but not looking closely enough, not looking frequently enough, not looking intensely enough. Whatever, however you want to characterize that, clearly not collecting the information we needed to collect. But then there's another side to this, which is their capacity to grow is driven by fundamental issues in Iraq and Syria, and also by American policy. I mean, they're growing out of this. This thing that we call ISIS is growing out of fissures in Iraq, which is kind of an artificial country, and basically out of the Shia-Sunni divide.
 
 [00:40:41] Art Bell:  
 Right.

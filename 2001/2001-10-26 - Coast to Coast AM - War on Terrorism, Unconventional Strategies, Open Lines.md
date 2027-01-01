@@ -106,7 +106,7 @@ It would include the target too,
 So they could vote.
 
 [00:14:43] Caller 1 (Mike):  
-Definitely, definitely. I mean, I don't want to make it into a religious thing, you know. If there's more questions or more, whatever, but just and see if the world can go on.
+Definitely, definitely. I mean, I don't want to make it into a religious thing, you know. If there's more Christians or more Islam, whatever, but just and see if the world can go on.
 
 [00:14:53] Art Bell:  
 Uh huh. All right. Well, there we go. You're out of the box, all right. I appreciate your call. You're probably where in New York?
