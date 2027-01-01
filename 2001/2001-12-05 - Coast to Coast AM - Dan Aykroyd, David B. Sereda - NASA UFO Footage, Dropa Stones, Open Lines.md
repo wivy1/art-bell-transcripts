@@ -706,7 +706,13 @@ I always have fun when I work with those guys and Murray and Ramis. It was reall
 When you were, you know, it must be hard. And here's the other thing I wanted to always ask about: when you were firing your weapons, and you did that many times at various apparitions, obviously when you made the movie, you had to sit there firing the weapon without anything really coming out of it. How do you learn to do that?
 
 [00:52:16] Dan Aykroyd:  
-Well, I you know actors can act. They can pretend and believe that there's you know some kind of an entrapment particle beam coming out of the instrument, but for most of it, Ivan would just you know, if there was an apparition we were pointing at, he would he'd be up on a stepladder way up high with a grip spotting him, and he'd be waving a pie plate at us.
+Well, I you know actors can-
+
+[00:52:19] Art Bell:  
+Act.
+
+[00:52:20] Dan Aykroyd:  
+They can pretend and believe that there's you know some kind of an entrapment particle beam coming out of the instrument, but for most of it, Ivan would just you know, if there was an apparition we were pointing at, he would he'd be up on a stepladder way up high with a grip spotting him, and he'd be waving a pie plate at us.
 
 [00:52:39] Art Bell:  
 Ah, that's your apparition.
@@ -718,7 +724,7 @@ Yeah, that was you know, of course he you know it takes direction too. You know,
 And how cool is it later to see the finished product and see how right it all was?
 
 [00:53:08] Dan Aykroyd:  
-Well, it's a miracle how movies get made in the movie place. You have 150 people coming together for three months, all of different trades. It's still a business that hasn't changed since 1928, since sound came in, because you have the picture recorded separately and then the sound recorded separately, and it's all married later. That still hasn't changed. The lighting essentially hasn't changed. There's new types of lights and trucks and that, but basically it's the same technologically really, except there's video assist now and editing is done on video. But the way a movie's shot is essentially the same as it is in 1928. You have this primitive system. You have you know still I believe negatives sometimes are being cut by a negative cutter with white gloves, you know, and you know you have all these different trades contributing. It takes a long time. You have a star actor working for a week or two, and then that actor might go away for a week and come back. You know, you hope nothing happens to them.
+Well, it's a miracle how movies get made in the first place. You have 150 people coming together for three months, all of different trades. It's still a business that hasn't changed since 1928, since sound came in, because you have the picture recorded separately and then the sound recorded separately, and it's all married later. That still hasn't changed. The lighting essentially hasn't changed. There's new types of lights and trucks and that, but basically it's the same technologically really, except there's video assist now and editing is done on video. But the way a movie's shot is essentially the same as it is in 1928. You have this primitive system. You have you know still I believe negatives sometimes are being cut by a negative cutter with white gloves, you know, and you know you have all these different trades contributing. It takes a long time. You have a star actor working for a week or two, and then that actor might go away for a week and come back. You know, you hope nothing happens to them.
 
 [00:54:05] Art Bell:  
 Yeah, yeah.
@@ -1105,7 +1111,7 @@ Well, there is a certain danger, of course, in going public and saying this sort
 Yeah,
 
 [01:21:48] Art Bell:  
-Gigantic things. Stars went away. Moon went away. Almost close encounters. You know,
+Gigantic thing. Stars went away. Moon went away. Almost close encounters. You know,
 
 [01:21:52] Dan Aykroyd:  
 Right?
@@ -1144,7 +1150,7 @@ Mm-hmm.
 Driven is the only word you can use to describe Steven Greer.
 
 [01:22:40] Dan Aykroyd:  
-You know, Ronald Reagan said he saw one in his Beechcraft aircraft plane coming from Sacramento to L.A.
+You know, Ronald Reagan said he saw one in his Beechcraft aircraft plane coming from Sacramento to L.A., or-
 
 [01:22:45] Art Bell:  
 That's right.

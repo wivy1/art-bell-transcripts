@@ -65,10 +65,10 @@ I think it was very well done, very well executed. I'm just not.
 Where was the story?
 
 [00:06:07] Leonard Nimoy:  
-I wasn't blown away with the story.
+I wasn't blown away with the story, exactly.
 
 [00:06:10] Art Bell:  
-Exactly. Let's go back to Star Trek for a second. Did you do you remember the gentleman and I cannot who was originally cast as a captain of the Enterprise, Christopher Pike?
+Let's go back to Star Trek for a second. Did you do you remember the gentleman and I cannot who was originally cast as a captain of the Enterprise, Christopher Pike?
 
 [00:06:20] Leonard Nimoy:  
 Yeah, it was Jeffrey Hunter.
