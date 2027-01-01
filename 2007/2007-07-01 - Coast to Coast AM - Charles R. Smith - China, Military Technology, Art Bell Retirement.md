@@ -392,7 +392,7 @@ Thank you for having me on board. I appreciate it.
 Great to have you. A very timely subject with you know what's going on in Great Britain and so forth right now. I guess maybe I had to ask you this, Charles. Do you think that terrorism is going to be a part of our lives from now on?
 
 [00:41:07] Charles R. Smith:  
-Yes, I do. I believe it's a generational type of thing. We've seen the various groups, individuals, as well as organized sects, pick this up. We'll probably see terrorism for the next 40 or 50 years. I would say, at very least, think of it as an insurgent kind of war at all fronts. Terrorism is not a winning combination. It has to be combined with a political and an informational type of warfare in order to make it a success. And I think a very good example would be the PLO was probably one of the first to take terrorism and combine it with a political and propaganda war to eventually become viewed as a legitimate political force.
+Yes, I do. I believe it's a generational type of thing. We've seen the various groups, individuals, as well as organized sects, pick this up. We'll probably see terrorism for the next 40 or 50 years, I would say, at very least. Think of it as an insurgent kind of war at all fronts. Terrorism is not a winning combination. It has to be combined with a political and an informational type of warfare in order to make it a success. And I think a very good example would be the PLO was probably one of the first to take terrorism and combine it with a political and propaganda war to eventually become viewed as a legitimate political force.
 
 [00:42:09] Art Bell:  
 Right, they did do that. It's a good point. Is what is China selling to the Taliban?
