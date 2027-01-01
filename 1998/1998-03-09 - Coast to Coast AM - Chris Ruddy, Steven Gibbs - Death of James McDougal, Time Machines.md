@@ -275,7 +275,7 @@ So does that mean that I'm saying it's murder because they didn't do some of the
 I mean, I know you've been over all this a million times with me. I have no argument with that, and I agree with you. There are many, many anomalies. But what I'm saying is, you all but say it.
 
 [00:15:40] Chris Ruddy:  
-No, I disagree completely with that. My job is to report the facts as a reporter, if two of the paramedics are reported officially in their reports that Foster was murdered, that is a story the public should know about. If Webster Hubbell on the night of the death was indicating it, that is a story the public should know about. If there's no explanation of where Foster was on the afternoon of his death, I think that's a gaping hole that the authorities should fill in for us. Foster was the deputy White House Counsel, one of the highest officials in this country, and the cavalier way that they treated that investigation,
+No, I disagree completely with that. My job is to report the facts as a reporter. If two of the paramedics, Art, reported officially in their reports that Foster was murdered, that is a story the public should know about. If Webster Hubbell on the night of the death was indicating it, that is a story the public should know about. If there's no explanation of where Foster was on the afternoon of his death, I think that's a gaping hole that the authorities should fill in for us. Foster was the deputy White House Counsel, one of the highest officials in this country, and the cavalier way that they treated that investigation,
 
 [00:16:19] Art Bell:  
 I know,

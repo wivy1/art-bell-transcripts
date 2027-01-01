@@ -337,7 +337,7 @@ Call Art Bell. He's at one three. This is the CBC Radio Network.
 It was the subject story on sixty. Survey and indeed, his motivation for doing what he did may have been revenge for Waco. I think that's clearly probable. Again, his method was nearly identical to that method described in your book, where I believe a militia member, white militia member, drove a truck full of fertilizer bombs or a big bomb under an FBI building in Washington, D.C., and blew it to smithereens. Even according to Mike Wallace, down to the mix of the fertilizer. That close. I mean, that's pretty close.
 
 [00:39:49] William Pierce:  
-Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? 1984. It was a truck bomb which was used to blow up the World Trade Center.
+Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? 1984? It was a truck bomb which was used to blow up the World Trade Center.
 
 [00:40:13] Art Bell:  
 Oh, yes.

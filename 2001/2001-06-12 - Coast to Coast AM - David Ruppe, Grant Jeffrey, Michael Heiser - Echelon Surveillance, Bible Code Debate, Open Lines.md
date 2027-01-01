@@ -1614,10 +1614,10 @@ What do you mean by code meaning?
 Code meaning, in other words, if you could come up with a code as significant as the 22 words and find that in two different translations, would that give you pause?
 
 [02:18:07] Michael Heiser:  
-Well, if you could eliminate the two and three letter words from this, this is 22 letters.
+Well, if you could eliminate the two and three letter words from this, this is 22 letters, seven words.
 
 [02:18:12] Art Bell:  
-You came up with the same meanings in two different translations, two different languages.
+If you came up with the same meanings in two different translations, two different languages.
 
 [02:18:16] Michael Heiser:  
 All the words in this sequence, and you can look at this if you go to my website. All of the words, there's seven words. All of them have at least two of the most common Hebrew letters in them, except for "az." That's only a two-letter word.
@@ -1784,7 +1784,7 @@ Closest-
 To the inspiration.
 
 [02:37:38] Grant Jeffrey:  
-It's closest in time, yes. But certainly, many Bible scholars would not agree that the Dead Sea Scroll text is always to be to preferred to any other text. The Orthodox Jews, and in fact Jews throughout the world who use the Jewish scriptures, they use the Masoretic text that is used by virtually all the Bible code researchers, without exception. And most of them would find, I think they would find kind of a puzzling argument that Michael uses because they believe that the text they use in their Bibles is the inspired word of God, and this was certainly until 1947. In the discovery of the Dead Sea Scrolls, I think virtually all Christian scholars would have said that the text that you know was used by the King James and subsequent, you know, they felt that was inspired word of God.
+It's closest in time, yes. But certainly, many Bible scholars would not agree that the Dead Sea Scroll text is always to be to preferred to any other text. The Orthodox Jews, and in fact Jews throughout the world who use the Jewish scriptures, they use the Masoretic text that is used by virtually all the Bible code researchers, without exception. And most of them would find, I think they would find kind of a puzzling argument that Michael uses because they believe that the text they use in their Bibles is the inspired word of God, and this was certainly until 1947 and the discovery of the Dead Sea Scrolls, I think virtually all Christian scholars would have said that the text that you know was used by the King James and subsequent, you know, they felt that was inspired word of God.
 
 [02:38:29] Art Bell:  
 How many of those? How many of those scholars would say that now?

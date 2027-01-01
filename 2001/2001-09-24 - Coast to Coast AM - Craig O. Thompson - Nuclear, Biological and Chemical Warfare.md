@@ -1724,7 +1724,7 @@ They have to be a signal has to be sent from Moscow. So these nukes will have to
 Right, if in fact he does have them, and then there's a high probability that he could, because of the money that he has available to access. It's not only hashish and opium and cocaine. You know, he's got all of that as his access. Because that's pretty much all that comes out of Afghanistan anymore. It's highly possible that that could happen. Yes, the codes would have to be changed. He has the money to find the experts, and there are a lot of starving people in the old Soviet Union that would be willing to be bought for that.
 
 [02:30:40] Art Bell:  
-You have to wonder why they buy them without the codes.
+You have to wonder why they'd buy them without the codes.
 
 [02:30:43] Craig O. Thompson:  
 Well, I think obviously the technology is there. If they wait long enough and play long enough with it, that possibly they can make it work. Obviously, if they play with it the wrong way, they believe they'll be with Allah.

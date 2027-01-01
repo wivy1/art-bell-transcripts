@@ -189,7 +189,7 @@ Or you can attack the ground relay stations that carry the signals from the sate
 I have indeed.
 
 [00:16:42] Jeffrey Nyquist:  
-He has stuff in that in his book, and I've talked to him about this too. They would put 7,000 Spetsnaz commandos in this country before they would attack, and their prime targets would be to blind our radars, so that we would- all we would know is that our radars weren't working and that there was some kind of terrorism in the United States, and we would not. So they would not launch, so we would see it. They would be sure to make sure we couldn't see it, and all you have to do is create 30 minutes of confusion, and you can get the attack in. Now, as far as us firing back at them, Russia has extensive underground shelters for their people.
+He has stuff in that in his book, and I've talked to him about this too. They would put 7,000 Spetsnaz commandos in this country before they would attack, and their prime targets would be to blind our radars, so that we would- all we would know is that our radars weren't working and that there was some kind of terrorism in the United States, and we would not- so they would not launch so we would see it. They would be sure to make sure we couldn't see it, and all you have to do is create 30 minutes of confusion, and you can get the attack in. Now, as far as us firing back at them, Russia has extensive underground shelters for their people.
 
 [00:17:21] Art Bell:  
 So I have heard. Hold on, right where you are, Jeffrey. It's going to be a long night with lots to say. I'm Art Bell. This-

@@ -485,7 +485,7 @@ Right, and for those who think I've got a crushing ego, and there are many out t
 Well, that's what I have.
 
 [00:26:26] Art Bell:  
-Oh, is it? Okay. Now, the reason I led you through all this is because way back when, when I spent all my years on the island of Okinawa operating as KR6BK, I came home. Finally, decided I had to come home to the United States if I wanted my career to proceed, and so I did. And when I got back here, I found out that the ARRL, or the American Radio Relay League, which is the I guess the largest organization that represents hams, they say.
+Oh, is it? Okay. Now, the reason I led you through all this is because way back when, when I spent all my years on the island of Okinawa operating as KR6BK, I came home. Finally, decided I had to come home to the United States if I wanted my career to proceed, and so I did. And when I got back here, I found out that the ARRL, or the Amateur Radio Relay League, which is the I guess the largest organization that represents hams, they say.
 
 [00:26:54] Wayne Green:  
 Oh, by far,

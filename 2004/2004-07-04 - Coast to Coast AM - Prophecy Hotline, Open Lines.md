@@ -985,7 +985,7 @@ Are you absolutely certain about that?
 Oh, I'm absolutely certain. That's angel's word. Angel's word. Pass through the veil.
 
 [01:03:49] Art Bell:  
-All right. I had to know. I've been asking myself that ever since John Lear. So there you have it officially. Even though John says he quotes Whitley, I think is saying no. It's the dark. The angel says no. It's the light.
+All right. I had to know. I've been asking myself that ever since John Lear. So there you have it officially. Even though John says - he quotes Whitley, I think, as saying, "No, it's the dark." The angel says, "No, it's the light."
 
 [01:05:23] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

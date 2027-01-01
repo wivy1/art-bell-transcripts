@@ -858,7 +858,7 @@ Yep.
 Any, anything at all.
 
 [01:09:32] Michael Horn:  
-Well, let me. Here we go. I got it, and I think we'll be able to control it from here on out. All right. Ozone. This is written by Joel Greenberg, the science editor at the L.A. Times, and it says ozone hole damages food chain. Now this is 1992. 17 years later, the expanding hole in the ozone layer above the South Pole is significantly reducing the growth of phytoplankton, minute floating plants that form the foundation of the Antarctic food chain. Researchers reported last week, 17 years after Meier was told this, the effect is the first direct evidence that the abnormally high levels of ultraviolet light coming through the ozone hole is having an impact on Antarctic populations. Said geographer Raymond C. Smith of UC Santa Barbara, who headed the team, and it goes on to just elaborate on this.
+Well, let me. Here we go. I got it, and I think we'll be able to control it from here on out. All right. Ozone. This is written by Joel Greenberg, the science editor at the L.A. Times, and it says ozone hole damages food chain. Now this is 1992, 17 years later. "The expanding hole in the ozone layer above the South Pole is significantly reducing the growth of phytoplankton, minute floating plants that form the foundation of the Antarctic food chain, researchers reported last week." 17 years after Meier was told this. "The effect is the first direct evidence that the abnormally high levels of ultraviolet light coming through the ozone hole is having an impact on Antarctic populations," said geographer Raymond C. Smith of UC Santa Barbara, who headed the team, and it goes on to just elaborate on this.
 
 [01:10:29] Art Bell:  
 Okay.

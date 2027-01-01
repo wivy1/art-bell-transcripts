@@ -387,7 +387,7 @@ I disagree with you completely.
 How's that?
 
 [00:26:26] Art Bell:  
-Well, the people, ma'am, that attacked us. Finally today, I heard someone come out and say it was Gephardt. As a matter of fact, Representative Gephardt said that this attack was worse than Pearl Harbor, and I've been saying that since the very beginning. It's worse than Pearl Harbor because at least the Japanese targeted, went after primarily military targets to try to stop us. Even though it was a surprise, horrible attack from projecting power into the Pacific. Right.
+Well, the people, ma'am, that attacked us. Finally today, I heard someone come out and say- it was Gephardt, as a matter of fact. Representative Gephardt said that this attack was worse than Pearl Harbor, and I've been saying that since the very beginning. It's worse than Pearl Harbor because at least the Japanese targeted, went after primarily military targets to try to stop us. Even though it was a surprise, horrible attack from projecting power into the Pacific. Right.
 
 [00:26:54] Caller 8:  
 Correct.
@@ -2149,7 +2149,13 @@ We'll see.
 You know, if it came down to the same old one guy did it, assisted by nobody, I'd be there with you, maybe.
 
 [02:33:15] Caller 41:  
-There's a telltale sign in this in finding out if it is a new world. And what would that be? And that would be, look at the people who normally would be, who would have been in that building, who were not there, and is there a common thread?
+There's a telltale sign in this in finding out if it is a New World Order plot.
+
+[02:33:19] Art Bell:  
+And what would that be?
+
+[02:33:21] Caller 41:  
+And that would be, look at the people who normally would be, who would have been in that building, who were not there, and is there a common thread?
 
 [02:33:29] Art Bell:  
 Well, okay, I suppose people could look at that, but I don't think that's going anywhere. I don't think that one has legs at all. Not at all. Again, if this had been the sole perpetrator's story, you know, no connections. Oh, no conspiracy. None of that baloney. Then I might be getting on that. I'm tempted to get on that bandwagon with you, but this is a very different. With as many as what are they saying, 50 people. And if you listen carefully to what the administration is saying, it's obvious that they now believe pretty firmly that it was Bin Laden and company. But a gigantic conspiracy, many, many people involved. At this point, that seems very clear. Of course, I'll be cautious. I'll be. I'm willing to be cautious and keep an open mind. I'm just going on all the available evidence thus far. East of the Rockies, you're on the air. Hello.

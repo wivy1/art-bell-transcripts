@@ -2294,7 +2294,7 @@ They're talking, though, about transporting high-level nuclear waste by truck, s
 Well, that's different. That's not explosive.
 
 [01:30:41] Art Bell:  
-Well, it's not different in the sense that if a weapons-grade plutonium were to get loose, it would kill millions of people.
+Well, it's not different in the sense that if pure weapons-grade plutonium were to get loose, it would kill millions of people.
 
 [01:30:49] Caller 29 (Pete):  
 Well, yeah, that's true. But the weapons themselves are never transported by ground.

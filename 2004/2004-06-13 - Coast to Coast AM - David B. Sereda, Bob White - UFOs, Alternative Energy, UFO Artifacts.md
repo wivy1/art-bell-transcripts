@@ -2924,7 +2924,7 @@ Requires the energy, what's called the negative energy of every sun in our galax
 But some of what we observe with UFOs almost seems paranormal because you've said it yourself of the apparent disappearances and that sort of thing. Well, if they were, if there were time travelers, and if they were here observing or interacting in whatever way might be possible, given the rules of time travel, whatever they turn out to be, well, they might be time travelers. Have you thought that one over?
 
 [02:46:56] David B. Sereda:  
-Oh, see that again. I believe it's absolutely possible because what I'm saying is that every event has already happened, and instead of moving at the speed of light or faster to manipulate time, I believe you move on the time wave itself. It has its own wave, and therefore, yeah, you can move forward and backwards in time. Apparently, there was a guy you had on your show who was a time travel expert, and he just vanished after he did your show. I can't remember his name.
+Oh, see that again. I believe it's absolutely possible because what I'm saying is if every event has already happened, and instead of moving at the speed of light or faster to manipulate time, I believe you move on the time wave itself. It has its own wave, and therefore, yeah, you can move forward and backwards in time. Apparently, there was a guy you had on your show who was a time travel expert, and he just vanished after he did your show. I can't remember his name.
 
 [02:47:22] Art Bell:  
 Oh, actually-
