@@ -2473,10 +2473,10 @@ Sure.
 There's a thermometer.
 
 [02:46:31] Art Bell:  
-See if it's still. Through
+See if it's still...
 
 [02:46:32] Jonathan Reed:  
-The door.
+Hooked to the door.
 
 [02:46:32] Art Bell:  
 Yep.

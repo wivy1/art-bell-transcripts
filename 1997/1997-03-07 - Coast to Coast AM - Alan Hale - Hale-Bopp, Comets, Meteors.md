@@ -1642,7 +1642,7 @@ No.
 No.
 
 [01:46:41] Alan Hale:  
-I've seen a lot of very interesting phenomena. Just a couple mornings ago, I was actually looking at Hale-Bopp, and over in which was in the north northeast and over in the northwest, there was this brilliant spear of light coming up from the horizon, disappearing into the sky, and leaving a large trail of material behind it, which got all twisted and everything. It was a rocket launch from White Sands Missile Range, which is not too far from me.
+I've seen a lot of very interesting phenomena. Just a couple mornings ago, I was actually looking at Hale-Bopp, and over in... which was in the northwe- northeast, and over in the northwest, there was this brilliant spear of light coming up from the horizon, disappearing into the sky, and leaving a large trail of material behind it, which got all twisted and everything. It was a rocket launch from White Sands Missile Range, which is not too far from me.
 
 [01:47:10] Art Bell:  
 Yes, we see something just like that from Vandenberg here,

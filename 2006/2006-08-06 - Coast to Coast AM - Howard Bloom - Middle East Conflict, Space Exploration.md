@@ -916,7 +916,7 @@ No, they really don't. But the fact is that you've got fundamentalist groups in 
 I know.
 
 [01:06:09] Howard Bloom:  
-No wonder it's called an African Holocaust. But the slave trade in East Africa and Asia and the Middle East, the trade in slaves from Africa, was 120 million lives uprooted and far more killed. Because again, there is a military code to Islam. There is a military strategy to Islam, and the example Muhammad set is kill the men, take the women and children as slaves. That is your right under the Islamic or under the fundamentalist interpretation of Islam, there are many Muslims who would not accept that for a minute. Who would not agree with that for a minute?
+No wonder it's called an African Holocaust. But the slave trade in East Africa and Asia and the Middle East, the trade in slaves from Africa, was 120 million lives uprooted and far more killed. Because again, there is a military code to Islam. There is a military strategy to Islam, and the example Muhammad set is kill the men, take the women and children as slaves. That is your right under the Islamic or under the fundamentalist interpretation of Islam. There are many Muslims who would not accept that for a minute, who would not agree with that for a minute.
 
 [01:06:54] Art Bell:  
 Right. Well, the key is how many. I'm really trying to figure that out because the size of our enemy is certainly relevant. Let me try this one out on you. Right now, Israel's pounding the hell out of southern Lebanon and actually well well above southern Lebanon. How successful, in your opinion, are they being in crippling? Obviously, they're not going to get rid of Hezbollah, but in crippling Hezbollah for a significant amount of time and setting up ultimately some kind of buffer zone?

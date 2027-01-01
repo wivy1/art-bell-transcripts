@@ -984,7 +984,7 @@ We have, if the eyewitness testimony that we've gathered over the last year and 
 Disappearing and then reappearing like a jump,
 
 [01:15:06] Colm A. Kelleher:  
-And that is pretty impressive technology. And these are separate eyewitness descriptions, pretty compelling eyewitness description in the January 2000 sighting in Illinois from two separate police officers described the same thing that this object seemed to be right close to him at one minute at one second and then a couple of seconds later was a few miles down the way, and that is a repetitive feature of these descriptions. So we're pretty confident that the eyewitness descriptions are corroborative. So if it is a non-acknowledged aircraft, we have some very advanced technology.
+And that is pretty impressive technology. And these are separate eyewitness descriptions, pretty compelling eyewitness description in the January 2000 sighting in Illinois from two separate police officers described the same thing that this object seemed to be right close to him at one min- at one second and then a couple of seconds later was a few miles down the way, and that is a repetitive feature of these descriptions. So we're pretty confident that the eyewitness descriptions are corroborative. So if it is a non-acknowledged aircraft, we have some very advanced technology.
 
 [01:15:47] Art Bell:  
 Indeed. In fact, I was going to say, if we have learned how to defy gravity, or take a craft of the mass and size that I saw and fly it utterly silently above your head, so you could hear. I was listening to crickets a quarter mile away as this thing came over my head, and it didn't even make a whisper not even a shh, nothing. We'll be right back, Colm. Hold it right there, okay?

@@ -122,7 +122,7 @@ Well, yeah, it was. It was all of a sudden. It just seemed like it got really, r
 Oh, in the ground.
 
 [00:25:47] Caller 3:  
-Yeah, it sounded like it was tapping in the ground, and you know, I kind of got like really frightened about it, you know, and I thought, wow, what is this?
+Yeah, it felt like it was tapping in the ground, and you know, I kind of got like really frightened about it, you know, and I thought, wow, what is this?
 
 [00:25:57] Art Bell:  
 Well, I'm with you. Ground sounds are really weird. This area, as well as in New Mexico, we've actually had it here. I had a friend across town. I've told this story previously. A very good friend across town here, and we've had this humming sound, not a tap, but a hum, kind of like the Taos Hum going on, and my friend had built a porch, and in doing so, he had sunk a couple of very large, I don't know, two by sixes or whatever they are, way into the ground, and it was so bad at night, it disrupted the house in his sleep so badly at night that he actually had to tear the porch down. So I have no idea what we're doing underground in this area, or what might be going on in New Mexico, but there's something under our feet moving. It's doing something. I can imagine that our government has all kinds of projects that burrow into the ground at various depths, and perhaps parallel at some point, and if they're going under you, you're definitely going to feel it. Now, what they're doing down there and why they're doing it, I have not the slightest. West of the Rockies, you're on the air.

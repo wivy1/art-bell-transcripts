@@ -2771,7 +2771,7 @@ Went into the Marine Corps at 20. Fought in the Gulf War. After the Gulf War in 
 Okay, was this before or after the deal?
 
 [01:44:19] Caller 29 (James):  
-After, after. I was a young kid.
+After, after. I was a young kid when I made the- cut the deal.
 
 [01:44:21] Art Bell:  
 It doesn't work that way.

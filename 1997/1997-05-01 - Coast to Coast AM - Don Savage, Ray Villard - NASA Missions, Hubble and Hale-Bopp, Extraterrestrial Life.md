@@ -116,10 +116,13 @@ These are pictures of the Hale-Bopp nucleus. Is that what you're saying?
 Yes, yes, sir.
 
 [00:14:41] Ray Villard:  
-Claiming that we had a sharper picture but we degraded it.
+Claiming that we had a sharper picture but we degraded it?
+
+[00:14:45] Art Bell:  
+Yes, sir.
 
 [00:14:45] Ray Villard:  
-Yes, sir. Yeah, no, that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other astronomers, and they represent Hubble at its peak performance.
+Yeah, no, that's pretty far-fetched, sir. We our astronomers go to great deal, great effort to try and extract as much sharpness. I can't imagine any reason why one would want to go out of the way to do that. These pictures are worked on very hard by Dr. Weaver and other astronomers, and they represent Hubble at its peak performance.
 
 [00:15:10] Art Bell:  
 All right, Don. Let me address a question to you.

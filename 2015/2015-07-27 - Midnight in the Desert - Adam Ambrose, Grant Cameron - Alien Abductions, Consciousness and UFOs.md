@@ -150,7 +150,13 @@ I saw it land about 30 feet away from me, and it hovered, and then it didn't tou
 Okay, excuse me. You're using two terms. You say it hovered and it landed. Landing implies to most people it touched the ground.
 
 [00:14:32] Adam Ambrose:  
-No, I meant I think. Well, what I was saying was that just before it landed is that it hovered close to the ground, and simultaneously I saw legs start to protrude from the bottom of it. So it was very gently coming down, like it just stopped above the ground, and then just enough so that these legs could come out. And I remember just standing there, transfixed, watching the legs come out and touch the ground.
+No, I meant I think. Well, what I was saying was that just before it landed is that-
+
+[00:14:41] Art Bell:  
+It hovered.
+
+[00:14:41] Adam Ambrose:  
+It hovered close to the ground, and simultaneously I saw legs start to protrude from the bottom of it. So it was very gently coming down, like it just stopped above the ground, and then just enough so that these legs could come out. And I remember just standing there, transfixed, watching the legs come out and touch the ground.
 
 [00:15:03] Art Bell:  
 Actually, in shock. I've had a big close sighting, and it puts you in shock.

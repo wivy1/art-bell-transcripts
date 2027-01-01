@@ -1109,6 +1109,9 @@ He couldn't see it. And I haven't gone back to that. I even told my husband, "I'
 [02:00:41] Art Bell:  
 Ken,
 
+[02:00:42] Caller 10 (Ryan):  
+And I believe it was a shapeshifter.
+
 [02:00:42] Ken Gerhard:  
 Wow, yeah, well, very indicative of the stories of the Kushtaka, you know the Kushtaka is from Southeast Alaska. The Tlingit people talk about its ability, or you know, its desire to lure you out into the wilderness. And one of the ways that it does this is by assimilating or taking the form of someone that you know. So when you said that this thing looked like your father, but you know, you could tell that it wasn't instinctively, and that it was attempting to lead you into the wilderness. That sounds pretty much like the stories that I heard about the Kushtaka. That's what they do. Pretty, pretty creepy stuff.
 

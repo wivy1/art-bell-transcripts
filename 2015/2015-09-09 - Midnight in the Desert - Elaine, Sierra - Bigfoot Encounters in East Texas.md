@@ -2193,7 +2193,7 @@ Right?
 Right.
 
 [02:21:02] Elaine:  
-I don't know where he came from, if he's albino or if he came here. I know there's been another sighting in a town nearby that a lady saw a white one, but I couldn't really tell when I looked at him. I don't know if their eyes are yellow when the light shines on them, and this is the only one I saw. The brown one I saw, I didn't see his eyes, or was that close to him? But I don't know if he was albino or not.
+I don't know where he came from, if he's albino or if he came here. I know there's been another sighting in a town nearby that a lady saw a white one, but I couldn't really tell when I looked at him. I don't know if their- I haven't- Their eyes are yellow when the light shines on them, and this is the only one I saw. The brown one I saw, I didn't see his eyes or was that close to him. But I don't know if he was albino or not.
 
 [02:21:33] Art Bell:  
 Okay, caller.
