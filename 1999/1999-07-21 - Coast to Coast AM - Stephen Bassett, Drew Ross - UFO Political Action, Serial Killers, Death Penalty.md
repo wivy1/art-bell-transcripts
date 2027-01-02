@@ -413,7 +413,7 @@ What's it feel like?
 Do you- Yeah. Do you come away? I mean, I just read, for example, model prisoner, model prisoner. Now all of a sudden, a lot of these people on death row seem to suddenly embrace the Lord and the Bible, and they get religion. And you know, what's it like? Are there - have you ever, for example, interviewed somebody totally unrepentant? I've seen interviews with Manson. He's not at all repentant.
 
 [00:51:18] Drew Ross:  
-Oh, there's definitely people that are unrepentant, and that just offer no remorse. Blame the victim. It was the victim's fault. The victim basically signed their own death warrant by messing with this person or by disobeying whatever street rules that killer believes in. There's definitely people that are just boldly unrepentant, and almost perhaps more frightening, are the people that appear to be remorseful, but their remorse is only, you know, is only into the ears of the people that they want to hear it. That they don't act remorseful. They don't. They're not really remorseful, but they're trying to.
+Oh, there's definitely people that are unrepentant, and that just offer no remorse, blame the victim: it was the victim's fault; the victim basically signed their own death warrant by messing with this person or by disobeying whatever street rules that killer believes in. There's definitely people that are just boldly unrepentant, and almost perhaps more frightening, are the people that appear to be remorseful, but their remorse is only, you know, is only into the ears of the people that they want to hear it. That they don't act remorseful. They don't. They're not really remorseful, but they're trying to.
 
 [00:52:02] Art Bell:  
 The parole board, most likely.

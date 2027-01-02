@@ -1265,7 +1265,7 @@ Mm-hmm. Established in 1776.
 And the Illuminati controls everything?
 
 [01:26:12] Caller 11 (Steve):  
-No, the Illuminati are like what you would think of as in-between go-betweens, between the Pleiadians and the Freemasons. Who the Freemasons are located in London, actually their main headquarters, our world headquarters, and then that would make the United States from 1815 onward like a province of Great Britain for all practical purposes. And everyone knows this. That's elected president, and there will be documents released in the 21st century to even prove this. That's one of the things they've got classified above top secret now.
+No, the Illuminati are like what you would think of as in-between go-betweens, between the Pleiadians and the Freemasons. Who the Freemasons are located in London, actually their main headquarters, our world headquarters, and then that would make the United States from 1815 onward like a province of Great Britain for all practical purposes. And everyone knows this that's elected president, and there will be documents released in the 21st century to even prove this. That's one of the things they've got classified above top secret now.
 
 [01:26:52] Art Bell:  
 There is something that I wish to ask you about.

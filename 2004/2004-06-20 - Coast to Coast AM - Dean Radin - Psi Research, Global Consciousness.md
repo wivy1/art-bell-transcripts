@@ -1698,7 +1698,7 @@ Well, I don't think we would learn anything if we actually tried to dissect peop
 And of course, the program at the time was classified, and so it was very unlikely that anybody would find out for a long time. So I think something like that might appeal to some people who are skilled and would be interested in using their skills to help keep us all safe.
 
 [01:44:38] Art Bell:  
-Safe, yes. A Conway in Deer Park, Texas, writes: This is very interesting. Very interesting. If your assumption is correct, then we're done for. There are millions of Muslims praying at least three times a day, just as hard for the destruction of the United States. Due to this mass melding of minds, we have no defense. Well, I don't know whether that part is true or not, but there are at least a very large number of people who would wish us ill and would pray for that. I mean, intensely concentrate and pray for something bad to happen to us.
+Safe, yes. A Conway in Deer Park, Texas, writes: This is very interesting. Very interesting. "If your assumption is correct, then we're done for. There are millions of Muslims praying at least three times a day, just as hard for the destruction of the United States. Due to this mass melding of minds, we have no defense." Well, I don't know whether that part is true or not, but there are at least a very large number of people who would wish us ill and would pray for that. I mean, intensely concentrate and pray for something bad to happen to us.
 
 [01:45:23] Dean Radin:  
 Well, we've looked in the Global Consciousness Project to see where the large effects occur, since we have 174 events of different types.
