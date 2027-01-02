@@ -1,8 +1,8 @@
 **Program:** Coast to Coast AM  
 **Date:** 1999-05-05  
 **Host:** Art Bell  
-**Guest:** Bonnie Crystal  
-**Topics:** Cave Exploration, Underground Communications  
+**Guests:** Bonnie Crystal, Linda Moulton Howe  
+**Topics:** Tornadoes and Global Warming, Cave Exploration, Underground Communications  
 
 [00:00:29] Art Bell:  
 From the high desert and the Great American Southwest, I bid you all good evening or good morning, wherever you may be across this great land of ours. All these time zones stretching from the exotic Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet, thanks to `Broadcast.com` and also Intel. Don't forget, folks, G2. Go get the G2 program. It is free, F-R-E-E, free. Come back to my website, click on streaming video, and there I will be doing the program in almost TV. That's what I- It really is almost TV. And you see movement, you see me moving around. You see whatever it is that a talking head does. Pretty much just talk, but it's a lot of fun to see the video of the program. I would suggest to those of you with computers that you check my website immediately for the first item under the latest headlines. I repeat the first item under the latest headlines. We've got a link up to a very interesting web page that may clear a few things up for you.
