@@ -1,6 +1,8 @@
 # Art Bell Transcripts
 
-This repository contains full and partial transcripts of [Art Bell](https://en.wikipedia.org/wiki/Art_Bell)'s radio broadcasts, covering 1539 episodes of [Coast to Coast AM](https://en.wikipedia.org/wiki/Coast_to_Coast_AM), Area 2000, [Dreamland](https://en.wikipedia.org/wiki/Coast_to_Coast_AM#Dreamland), [Dark Matter](https://en.wikipedia.org/wiki/Art_Bell%27s_Dark_Matter), and [Midnight in the Desert](https://en.wikipedia.org/wiki/Art_Bell#Midnight_in_the_Desert_radio_show) from the years 1992-2016.
+This repository contains full and partial transcripts of [Art Bell](https://en.wikipedia.org/wiki/Art_Bell)'s radio broadcasts, covering 1540 episodes of [Coast to Coast AM](https://en.wikipedia.org/wiki/Coast_to_Coast_AM), Area 2000, [Dreamland](https://en.wikipedia.org/wiki/Coast_to_Coast_AM#Dreamland), [Dark Matter](https://en.wikipedia.org/wiki/Art_Bell%27s_Dark_Matter), and [Midnight in the Desert](https://en.wikipedia.org/wiki/Art_Bell#Midnight_in_the_Desert_radio_show) from the years 1992-2016.
+
+The [October 23, 1998 return announcement](1998/1998-10-23%20-%20Coast%20to%20Coast%20AM%20-%20Art%20Bell%27s%20Return%20Announcement.md) is a 1:42 recording of Art Bell, not the full broadcast hosted by Hilly Rose.
 
 ## Motivation
 
