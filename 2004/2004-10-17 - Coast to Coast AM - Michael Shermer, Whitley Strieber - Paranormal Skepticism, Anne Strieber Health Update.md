@@ -1184,7 +1184,7 @@ At this point, I would be shocked if it turned out there's a god and an afterlif
 Really?
 
 [01:12:38] Michael Shermer:  
-Yeah, I'd be sitting there going, "Oh my God, I can't believe it." Well, you know, great. I'm very fortunate. I'm happy that there's an afterlife, and you know I hope that God is a good God and doesn't.
+Yeah, I'd be sitting there going, "Oh my God, I can't believe it. Well, you know, great. I'm very fortunate. I'm happy that there's an afterlife, and you know I hope that God is a good God and doesn't."
 
 [01:12:48] Art Bell:  
 But you don't believe for one second there is, do you?
