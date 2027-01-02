@@ -2378,7 +2378,7 @@ The details of all this. Some of them have to be in there. It's just that import
 What's a tremendous for me a privilege is that you actually take the time to not only ask the questions and to really listen to the answers and then come to your own conclusion about the data, and that's very reassuring actually for your listenership and, you know, for the public at large.
 
 [02:18:45] Art Bell:  
-At large. No, well, it's the only way I know to do it. Anyway, this is extremely significant. It deserves large national publicity. What do you think? This is sort of a social question. What do you think the effect would be on us socially if the country suddenly embraced the hard science of life after death? I mean, if there was appeared to be incontrovertible evidence, and you get, in my estimation, real close to that, incontrovertible evidence, there is life after death. How would that affect society?
+At large. No, well, it's the only way I know to do it. Anyway, this is extremely significant. It deserves large national publicity. What do you think? This is sort of a social question. What do you think the effect would be on us socially if the country suddenly embraced the hard science of life after death? I mean, if there was-appeared to be incontrovertible evidence-and you get, in my estimation, real close to that-incontrovertible evidence there's life after death, how would that affect society?
 
 [02:19:28] Gary E. Schwartz:  
 Well, you know, that's that is a profound question,
