@@ -1001,7 +1001,7 @@ Just amazing things. There have been people that have been reading the book and 
 Really?
 
 [00:49:03] Kathleen A. Keating:  
-Really. People have gotten the book in bookstores. They've placed it in a bag. They walked out to the car, and the bag would be empty. They'd go back into the store, and two clerks would say, "Yes, we put the book in there." I saw this lady do it, and I helped her, and they had to give the person another book. They've disappeared off of car seats, dining room tables.
+Really. People have gotten the book in bookstores. They've placed it in a bag. They walked out to the car, and the bag would be empty. They'd go back into the store, and two clerks would say, "Yes, we put the book in there. I saw this lady do it, and I helped her," and they had to give the person another book. They've disappeared off of car seats, dining room tables.
 
 [00:49:26] Art Bell:  
 This is downright weird, Kathleen.
